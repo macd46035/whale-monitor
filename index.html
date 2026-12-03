@@ -934,6 +934,8 @@
       </div>
       <div class="ch-controls">
         <div class="seg mini" role="group" aria-label="차트 주기">
+          <button type="button" data-tf="1m" aria-pressed="false">1m</button>
+          <button type="button" data-tf="5m" aria-pressed="false">5m</button>
           <button type="button" data-tf="15m" aria-pressed="false">15m</button>
           <button type="button" data-tf="1h" aria-pressed="true">1h</button>
           <button type="button" data-tf="4h" aria-pressed="false">4h</button>
@@ -1108,7 +1110,7 @@
         <li><b>바이낸스 고래 롱 비율</b> = BTCUSDT 상위 20% 트레이더의 롱/숏 비율. <code>data/binance_ls.json</code>에 2021-12-01 부터 담아 두고(5분 값 → 봉 마감 값), 50% 위는 초록·아래는 빨강. 2022년은 바이낸스가 상위 트레이더 값을 공개하지 않은 구간이라 비어 있습니다. 1h·4h 가격 캔들은 최근 구간만 있어서, 바이낸스 패널을 축소하면 가격선보다 더 과거의 비율을 볼 수 있습니다.</li>
         <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC·ETH 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
         <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC·ETH 순노출 부호).</li>
-        <li><b>차트</b> 캔들은 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
+        <li><b>차트</b> 캔들은 1m 약 3.5일 · 5m 약 17일 · 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
         <li><b>1시간 스냅샷</b> GitHub Actions가 매시 정각 <code>data/snapshots.json</code>에 지갑 20곳의 BTC 롱/숏 노출을 기록하면, 대시보드가 복원이 닿지 않는 구간을 그 값으로 채웁니다.</li>
         <li><b>상세</b> 카드를 누르면 누적 손익 곡선(전체·30일·7일·24시간) · 리더보드 누적 손익 순위 · 포지션 상세 · 최근 체결 60건이 열립니다.</li>
         <li><b>기준</b> 계좌가치는 <code>marginSummary.accountValue</code>, 익스포저는 포지션 평가액(절대값) 합산입니다. 교차 마진 계정은 청산가가 매우 멀게 계산되어 “원거리”로 표시됩니다.</li>
@@ -3108,13 +3110,15 @@
   /* 주기별 설정
      - Hyperliquid candleSnapshot은 요청 1회에 최대 5,000봉, 보관도 봉당 5,000개 수준이라
        startTime=0으로 한 번에 받을 수 있는 가장 깊은 구간을 그대로 사용합니다.
-       (15m ≈ 52일 · 1h ≈ 7개월 · 4h ≈ 2.3년 · 1d는 2020-08-19부터 전체)
+       (1m ≈ 3.5일 · 5m ≈ 17일 · 15m ≈ 52일 · 1h ≈ 7개월 · 4h ≈ 2.3년 · 1d는 2020-08-19부터 전체)
      - viewBars: 처음 화면에 보여 줄 최근 봉 수(‘전체 구간’을 누르면 불러온 전부) */
   var CHART_TF = {
-    "15m": { interval: "15m", ms: 9e5, viewBars: 640 },
-    "1h": { interval: "1h", ms: 36e5, viewBars: 760 },
-    "4h": { interval: "4h", ms: 144e5, viewBars: 760 },
-    "1d": { interval: "1d", ms: 864e5, viewBars: 540 }
+    "1m":  { interval: "1m",  ms: 6e4,   viewBars: 480 },
+    "5m":  { interval: "5m",  ms: 3e5,   viewBars: 560 },
+    "15m": { interval: "15m", ms: 9e5,   viewBars: 640 },
+    "1h":  { interval: "1h",  ms: 36e5,  viewBars: 760 },
+    "4h":  { interval: "4h",  ms: 144e5, viewBars: 760 },
+    "1d":  { interval: "1d",  ms: 864e5, viewBars: 540 }
   };
 
   var KST_FMT = (function () {
@@ -3394,7 +3398,9 @@
 
     var b = BN.tfs[tf] || {}, start = Number(b.start) || 0;
     if (!start || !last) {
-      chel.bnCov.innerHTML = BN.state === "ok" ? '<span class="warn">자료 없음</span>' : "—";
+      chel.bnCov.innerHTML = BN.state === "ok"
+        ? (BN.tfs[tf] ? '<span class="warn">자료 없음</span>' : '15m~1d 제공')
+        : "—";
     } else {
       var yrs = ((last - start) / 86400) / 365;
       var live = BN.liveTf === tf ? " · 실시간" : "";
@@ -3407,7 +3413,9 @@
       if (!has) {
         chel.bnMask.innerHTML = BN.state === "error"
           ? '바이낸스 롱 비율 자료를 불러오지 못했습니다 — 가격·고래 차트는 그대로 동작합니다.'
-          : '바이낸스 고래 롱 비율을 불러오는 중입니다…';
+          : (BN.state === "ok"
+              ? '바이낸스 고래 롱 비율은 15m~1d 주기에서 제공됩니다 — 가격·고래 차트는 그대로 동작합니다.'
+              : '바이낸스 고래 롱 비율을 불러오는 중입니다…');
       }
     }
   }
