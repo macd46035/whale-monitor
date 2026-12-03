@@ -940,6 +940,7 @@
           <button type="button" data-tf="1d" aria-pressed="false">1d</button>
         </div>
         <button class="btn small ghost" id="chFitBtn" type="button" title="불러온 전체 구간을 보여줍니다">전체 구간</button>
+        <button class="btn small ghost" id="chResetBtn" type="button" title="가격·시간 스케일 초기화 (Alt+R)">초기화</button>
       </div>
     </div>
     <div class="chart-box" id="priceChart"></div>
@@ -3138,7 +3139,7 @@
     foot: $("chFoot"),
     indTitle: $("indTitle"), indLast: $("indLast"), indNet: $("indNet"), indCov: $("indCov"),
     indMask: $("indMask"),
-    fitBtn: $("chFitBtn")
+    fitBtn: $("chFitBtn"), resetBtn: $("chResetBtn")
   };
 
   function ub(arr, v) {
@@ -3660,6 +3661,18 @@
       if (bad && tries < 3) setTimeout(function () { fitRange(tries + 1, all); }, 240);
       else setTimeout(function () { CH.fitting = false; }, 120);
     } catch (e) { CH.fitting = false; }
+  }
+
+  /* 트레이딩뷰 Alt+R 과 동일하게 가격 스케일 자동맞춤(autoScale) + 시간축 기본 보기 복원 */
+  function resetChartView() {
+    if (!CH.ready) return;
+    CH.userMoved = false;
+    try {
+      if (chChart.top) chChart.top.priceScale("right").applyOptions({ autoScale: true });
+      if (chChart.bottom) chChart.bottom.priceScale("right").applyOptions({ autoScale: true });
+    } catch (e) {}
+    fitRange(0, false);
+    syncScaleWidth();
   }
 
   function fmtHours(ms) {
@@ -4426,6 +4439,19 @@
   if (chel.fitBtn) {
     chel.fitBtn.addEventListener("click", function () { fitRange(0, true); });
   }
+  /* 차트 스케일 초기화 (버튼 및 Alt+R 단축키, 한글 자판 KeyR 포함) */
+  if (chel.resetBtn) {
+    chel.resetBtn.addEventListener("click", resetChartView);
+  }
+  document.addEventListener("keydown", function (e) {
+    if (!e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : "";
+    if (tag === "input" || tag === "textarea" || tag === "select" || (e.target && e.target.isContentEditable)) return;
+    if (e.code === "KeyR" || (e.key && e.key.toLowerCase() === "r")) {
+      e.preventDefault();
+      resetChartView();
+    }
+  });
 
   document.addEventListener("visibilitychange", function () {
     if (!document.hidden && CH.ready && !CH.loading) {
