@@ -1039,7 +1039,7 @@
       <div class="net-head">
         <div class="nt">
           <b>Hyperliquid Whales Net Position (BTC)</b>
-          <span>BTC perpetual positions, long minus short, daily mean</span>
+          <span>Large accounts, (long − short) ÷ BTC close, daily · 3개월</span>
         </div>
         <div class="nl" aria-label="범례">
           <span class="s"><i></i>Net Short</span>
@@ -1047,8 +1047,8 @@
           <span class="p"><i></i>BTC Price</span>
         </div>
         <div class="nv">
-          <span>일평균 <b id="netDayVal">—</b></span>
-          <span>현재 1h <b id="netHourVal">—</b></span>
+          <span>최근 일별 <b id="netDayVal">—</b></span>
+          <span>현재 1h · 20곳 <b id="netHourVal">—</b></span>
         </div>
         <button class="btn small ghost" id="netResetBtn" type="button" title="차트 스케일 초기화 (Alt+R)">초기화</button>
       </div>
@@ -1188,7 +1188,7 @@
       <summary>계산 기준 · 한도 · 주의</summary>
       <ul>
         <li><b>지표</b> BTC 롱 비율 = 고래들의 BTC 롱 포지션 평가액 ÷ (롱 + 숏). 1시간 스냅샷도 BTC 기준입니다.</li>
-        <li><b>순포지션</b> BTC 순포지션 = (롱 평가액 − 숏 평가액) ÷ 해당 시각 BTC 가격. 1시간 스냅샷·체결 복원값을 BTC 수량으로 환산해 일평균으로 그립니다. 오른쪽 축은 BTC 가격(일봉 종가)입니다.</li>
+        <li><b>순포지션</b> BTC 순포지션 = (롱 평가액 − 숏 평가액) ÷ 해당 시각 BTC 가격. <b>메인 일별 선</b>은 bykaranteli.com의 <a href="https://bykaranteli.com/data" target="_blank" rel="noopener">Hyperliquid whales daily</a>(2026-09-02~)에서 BTC 행만 받아 그날 BTC 일봉 종가로 나눈 BTC 수량입니다(대형 계좌 전체 기준, 2026-11-21에 계좌 범위 확대로 수준이 한 단계 올라감). <b>원형 인셋과 ‘현재 1h’</b>는 이 대시보드가 기록하는 지갑 20곳 1시간 값(체결 복원·스냅샷)의 4시간 이동평균입니다. 오른쪽 축은 BTC 가격(일봉 종가)입니다.</li>
         <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC·ETH 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
         <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC·ETH 순노출 부호).</li>
         <li><b>차트</b> 캔들은 1m 약 3.5일 · 5m 약 17일 · 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
@@ -3230,6 +3230,31 @@
   var EXT_URL = "./data/snapshots.json";
   var EXT = { list: [], at: 0, state: "idle", err: "" };
 
+  /* ── 3개월 일별 대형 계좌 데이터 (bykaranteli.com → data/hl_whales_daily.json) ──
+     'BTC 순포지션' 메인 일별 차트의 원천입니다. 하이퍼리퀴드 대형 계좌 전체
+     ($250k+ 및 상위 1,000곳)의 일별 롱/숏 노셔널을 그날 BTC 일봉 종가로 나눈
+     BTC 수량(netBtc)이 날짜별로 들어 있습니다. 지갑 20곳 1시간 값과는 계좌 범위가
+     달라 한 선에 섞지 않습니다. */
+  var EXT_DAILY_URL = "./data/hl_whales_daily.json";
+  var EXT_DAILY = { rows: [], meta: null, at: 0, err: "" };
+
+  function fetchExtDaily() {
+    if (EXT_DAILY.at && Date.now() - EXT_DAILY.at < 6 * 36e5) return Promise.resolve(EXT_DAILY.rows);
+    return fetch(EXT_DAILY_URL, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (j) {
+      EXT_DAILY.rows = (j && j.rows) || [];
+      EXT_DAILY.meta = (j && j.meta) || null;
+      EXT_DAILY.at = Date.now();
+      EXT_DAILY.err = "";
+      return EXT_DAILY.rows;
+    }).catch(function (e) {
+      EXT_DAILY.err = String((e && e.message) || e);
+      return EXT_DAILY.rows;
+    });
+  }
+
   var IND_NAME = "BTC 롱 비율";
   var chel = {
     priceChart: $("priceChart"), indChart: $("indChart"),
@@ -4629,11 +4654,12 @@
     if (!force && fresh) { netBuild(); netRender(); return; }
     NET.fetching = true;
     if (!NET.dayPts.length) netMask("BTC 캔들과 1시간 스냅샷을 불러오는 중입니다…");
-    Promise.all([fetchCandles("BTC", "1d"), fetchCandles("BTC", "1h")]).then(function (res) {
+    Promise.all([fetchCandles("BTC", "1d"), fetchCandles("BTC", "1h"), fetchExtDaily()]).then(function (res) {
       NET.fetching = false;
       NET.fetchedAt = Date.now();
       if (res[0] && res[0].length) NET.daily = res[0];
       if (res[1] && res[1].length) NET.hourly = res[1];
+      if (res[2] && res[2].length) NET.dailyExt = res[2];
       NET.err = "";
       netBuild(); netRender();
     }).catch(function (e) {
@@ -4645,7 +4671,8 @@
   }
 
   function netBuild() {
-    if (!NET.hourly.length) return false;
+    var extRows = EXT_DAILY.rows || [];
+    if (!NET.hourly.length && !extRows.length) return false;
     var i, j, k;
     var now = Date.now();
     var lastC = NET.hourly[NET.hourly.length - 1];
@@ -4666,7 +4693,7 @@
     }
 
     /* ① 체결 복원 → 시간 버킷별 순노출(USD) */
-    var pts = computePoints(NET.hourly, "btc");
+    var pts = NET.hourly.length ? computePoints(NET.hourly, "btc") : [];
     var map = {};
     for (i = 0; i < pts.length; i++) {
       k = Math.floor(pts[i].t / 36e5);
@@ -4714,17 +4741,32 @@
     NET.hours = hours;
     NET.snapN = snapN; NET.fillN = fillN; NET.partN = partN;
 
-    var dkeys = [];
-    for (k in dayMap) if (Object.prototype.hasOwnProperty.call(dayMap, k)) dkeys.push(Number(k));
-    dkeys.sort(function (a, b) { return a - b; });
     var dOut = [], pOut = [];
-    for (i = 0; i < dkeys.length; i++) {
-      var arr = dayMap[dkeys[i]];
-      var sum = 0;
-      for (j = 0; j < arr.length; j++) sum += arr[j];
-      dOut.push({ time: dkeys[i] * 86400, value: Math.round((sum / arr.length) * 100) / 100 });
-      var pv = netDayPrice(dkeys[i]);
-      if (pv > 0) pOut.push({ time: dkeys[i] * 86400, value: Math.round(pv * 100) / 100 });
+    if (extRows.length) {
+      /* 메인 일별 차트 = 3개월 대형 계좌 데이터(EXT_DAILY).
+         일관된 시계열이 목적이므로 지갑 20곳 1시간 값(hours)은 여기에 섞지 않고,
+         원형 인셋(72시간)과 '현재 1h · 20곳' 표시에만 씁니다. */
+      for (i = 0; i < extRows.length; i++) {
+        var er = extRows[i];
+        if (er == null || er.netBtc == null || !isFinite(er.netBtc)) continue;
+        var ed = Date.parse(er.date + "T00:00:00Z") / 1000;
+        if (!isFinite(ed)) continue;
+        dOut.push({ time: ed, value: Math.round(er.netBtc * 100) / 100 });
+        if (er.btcClose > 0) pOut.push({ time: ed, value: Math.round(er.btcClose * 100) / 100 });
+      }
+    } else {
+      /* 파일을 못 받았을 때의 예전 경로: 1시간 값을 UTC 하루 단위로 평균 */
+      var dkeys = [];
+      for (k in dayMap) if (Object.prototype.hasOwnProperty.call(dayMap, k)) dkeys.push(Number(k));
+      dkeys.sort(function (a, b) { return a - b; });
+      for (i = 0; i < dkeys.length; i++) {
+        var arr = dayMap[dkeys[i]];
+        var sum = 0;
+        for (j = 0; j < arr.length; j++) sum += arr[j];
+        dOut.push({ time: dkeys[i] * 86400, value: Math.round((sum / arr.length) * 100) / 100 });
+        var pv = netDayPrice(dkeys[i]);
+        if (pv > 0) pOut.push({ time: dkeys[i] * 86400, value: Math.round(pv * 100) / 100 });
+      }
     }
     NET.dayPts = dOut;
     NET.pricePts = pOut;
@@ -4811,17 +4853,20 @@
     if (!E.foot) return;
     var d = NET.dayPts, h = NET.hours, parts = [];
     if (d.length) {
-      parts.push("일평균 <b>" + d.length + "일</b> " + netDayShort(d[0].time) + "~" + netDayShort(d[d.length - 1].time));
+      var hasFile = (EXT_DAILY.rows && EXT_DAILY.rows.length) > 0;
+      parts.push("일별 <b>" + d.length + "일</b> " + netDayShort(d[0].time) + "~" + netDayShort(d[d.length - 1].time) +
+        (hasFile ? ' · <b>Hyperliquid 대형 계좌 전체</b>' : ''));
     }
     if (h.length) {
-      parts.push("1시간 샘플 <b>" + h.length.toLocaleString("en-US") + "개</b> (스냅샷 " +
+      parts.push("인셋· 현재 1h: 지갑 20곳 1시간 샘플 <b>" + h.length.toLocaleString("en-US") + "개</b> (스냅샷 " +
         NET.snapN.toLocaleString("en-US") + " · 체결 복원 " + NET.fillN.toLocaleString("en-US") + ")");
     }
     if (NET.partN) parts.push("부분 커버리지 " + NET.partN.toLocaleString("en-US") + "시간 제외");
+    if (EXT_DAILY.err) parts.push('<span class="warn">3개월 파일 실패: ' + esc(EXT_DAILY.err) + "</span>");
     if (NET.err) parts.push('<span class="warn">불러오기 실패: ' + esc(NET.err) + "</span>");
     else if (NET.fetching) parts.push("캔들 불러오는 중…");
     E.foot.innerHTML = (parts.length ? parts.join(" · ") : "데이터를 불러오는 중입니다…") +
-      '<br><span style="opacity:.78">일평균은 UTC 하루 단위 · 순포지션은 그 시각 BTC 가격으로 나눈 수량이라 USD 평가액 추이와 다를 수 있습니다. 전 지갑이 반영된 시간만 집계합니다.</span>';
+      '<br><span style="opacity:.78">메인 일별 선 = (롱 − 숏 평가액) ÷ 그날 BTC 일봉 종가(BTC 수량), UTC 하루 단위. 출처 <a href="https://bykaranteli.com/data" target="_blank" rel="noopener">bykaranteli.com</a> — 하이퍼리퀴드 대형 계좌(2026-09-30까지 상위 300곳 → 2026-11-21까지 상위 1,000곳 → 이후 $250k+ 및 상위 1,000곳)이므로 <b>2026-11-21</b>에 수준이 한 단계 올라갑니다. 원형 인셋·현재 1h는 이 대시보드가 1시간마다 기록하는 지갑 20곳 기준입니다.</span>';
   }
 
   function netRender() {
@@ -4921,7 +4966,7 @@
     var fs = Math.max(8, Math.min(11, r * 0.11));
     ctx.font = "600 " + fs.toFixed(1) + "px Pretendard, -apple-system, sans-serif";
     ctx.fillStyle = "#8a97aa"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.fillText("Hourly · 4-hour mean", cx, cy - r * 0.70);
+    ctx.fillText("Hourly · 4h mean · 20 wallets", cx, cy - r * 0.70);
 
     var sm = netInsetData();
     if (!sm || sm.length < 2) { ctx.restore(); return; }
