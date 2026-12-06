@@ -548,6 +548,71 @@
   .ch-foot b{color:var(--muted);font-weight:600}
   .ch-foot .warn{color:var(--warn)}
 
+  /* ── 차트 보기 탭 (BTC 롱 비율 ↔ BTC 순포지션) ─────── */
+  .ctabs{
+    display:flex;align-items:center;gap:4px;flex-wrap:wrap;
+    padding:9px 14px 0;border-bottom:1px solid var(--line-soft);
+    background:linear-gradient(180deg,rgba(24,34,49,.72),rgba(17,24,35,0));
+  }
+  .ctabs button{
+    appearance:none;border:1px solid transparent;border-bottom:none;background:transparent;
+    color:var(--muted);font-family:inherit;font-size:12px;font-weight:650;letter-spacing:-.1px;
+    padding:6px 12px 7px;border-radius:9px 9px 0 0;cursor:pointer;position:relative;top:1px;
+    transition:color .15s,background .15s,border-color .15s,box-shadow .15s;
+  }
+  .ctabs button:hover{color:var(--text)}
+  .ctabs button:focus-visible{outline:2px solid rgba(91,140,255,.6);outline-offset:-2px}
+  .ctabs button[aria-selected="true"]{
+    color:var(--text);background:var(--panel);border-color:var(--line);
+    box-shadow:inset 0 2px 0 var(--accent);
+  }
+  .ctabs .ct-note{margin-left:auto;padding-bottom:7px;font-size:10.5px;color:var(--muted-2);white-space:nowrap}
+
+  /* ── 순포지션 보기 ─────────────────────────────── */
+  #netView{display:none}
+  .chartpanel[data-vm="net"] > .chart-head,
+  .chartpanel[data-vm="net"] > #priceChart,
+  .chartpanel[data-vm="net"] > #indSplit,
+  .chartpanel[data-vm="net"] > .ind-head,
+  .chartpanel[data-vm="net"] > .chart-wrap,
+  .chartpanel[data-vm="net"] > .ch-foot{display:none}
+  .chartpanel[data-vm="net"] #netView{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
+  .net-head{
+    display:flex;align-items:flex-start;gap:8px 20px;flex-wrap:wrap;
+    padding:12px 16px 10px;border-bottom:1px solid var(--line-soft);
+  }
+  .net-head .nt{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .net-head .nt b{font-size:14.5px;font-weight:700;letter-spacing:-.2px}
+  .net-head .nt span{font-size:11.5px;color:var(--muted-2)}
+  .net-head .nl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-left:auto;padding-top:3px;font-size:11.5px;color:var(--muted)}
+  .net-head .nl i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
+  .net-head .nl .s i{background:var(--short);box-shadow:0 0 8px rgba(255,92,120,.45)}
+  .net-head .nl .l i{background:var(--long);box-shadow:0 0 8px rgba(31,212,143,.45)}
+  .net-head .nl .p i{background:#c7d2e3}
+  .net-head .nv{display:flex;flex-direction:column;gap:2px;text-align:right;font-size:10.5px;color:var(--muted-2)}
+  .net-head .nv b{font-variant-numeric:tabular-nums;font-size:12.5px;font-weight:700;color:var(--text);letter-spacing:-.1px}
+  .net-head .btn{margin-left:2px}
+  .net-wrap{position:relative;width:100%;min-width:0;flex:1 1 auto;min-height:0}
+  #netChart{width:100%;height:342px}
+  .net-inset{
+    position:absolute;top:10px;right:max(15%,92px);width:clamp(118px,23%,202px);aspect-ratio:1/1;
+    border-radius:50%;pointer-events:none;z-index:3;
+    filter:drop-shadow(0 10px 22px rgba(0,0,0,.55));
+  }
+  .net-inset canvas{display:block;width:100%;height:100%}
+  @media (min-width:760px){
+    .net-wrap{display:flex;flex-direction:column}
+    #netChart{height:auto;flex:1 1 auto;min-height:300px}
+  }
+  @media (max-width:520px){
+    .net-head{padding:11px 12px 9px;gap:6px 12px}
+    .net-head .nl{margin-left:0;flex-basis:100%;gap:12px}
+    .net-head .nv{text-align:left}
+    .net-head .nt b{font-size:13.5px}
+    .net-inset{right:10px;width:112px}
+    #netChart{height:308px}
+  }
+
   /* ── desktop dashboard grid (기본은 세로 배치) ──── */
   .dash-main{display:block}
   .dash-main-primary{min-width:0}
@@ -923,7 +988,13 @@
     <div class="dash-main-primary">
 
   <!-- BTC 캔들 차트 + 고래 롱/숏 지표 -->
-  <section class="panel chartpanel" id="chartPanel" aria-label="BTC 차트와 고래 롱 숏 지표">
+  <section class="panel chartpanel" id="chartPanel" data-vm="ratio" aria-label="BTC 차트와 고래 롱 숏 지표">
+    <!-- 보기 탭: BTC 롱 비율 ↔ BTC 순포지션 -->
+    <div class="ctabs" role="tablist" aria-label="차트 보기">
+      <button type="button" role="tab" id="ctabRatio" data-cv="ratio" aria-selected="true" aria-controls="priceChart">BTC 롱 비율</button>
+      <button type="button" role="tab" id="ctabNet" data-cv="net" aria-selected="false" aria-controls="netView">BTC 순포지션</button>
+      <span class="ct-note">고래 20곳 · BTC 무기한</span>
+    </div>
     <div class="chart-head">
       <div class="ch-title">
         <span class="sym">BTC<small>USDC 무기한</small></span>
@@ -962,6 +1033,32 @@
       <div class="chart-mask" id="indMask">지표를 그리는 중입니다…</div>
     </div>
     <div class="ch-foot" id="chFoot">차트를 불러오는 중입니다…</div>
+
+    <!-- BTC 순포지션 (Net Position) — 롱 비율과 탭 전환 -->
+    <div id="netView" role="tabpanel" aria-labelledby="ctabNet" aria-label="Hyperliquid 고래 BTC 순포지션">
+      <div class="net-head">
+        <div class="nt">
+          <b>Hyperliquid Whales Net Position (BTC)</b>
+          <span>BTC perpetual positions, long minus short, daily mean</span>
+        </div>
+        <div class="nl" aria-label="범례">
+          <span class="s"><i></i>Net Short</span>
+          <span class="l"><i></i>Net Long</span>
+          <span class="p"><i></i>BTC Price</span>
+        </div>
+        <div class="nv">
+          <span>일평균 <b id="netDayVal">—</b></span>
+          <span>현재 1h <b id="netHourVal">—</b></span>
+        </div>
+        <button class="btn small ghost" id="netResetBtn" type="button" title="차트 스케일 초기화 (Alt+R)">초기화</button>
+      </div>
+      <div class="net-wrap">
+        <div class="chart-box" id="netChart"></div>
+        <div class="net-inset" aria-hidden="true"><canvas id="netInsetCv"></canvas></div>
+        <div class="chart-mask" id="netMask">순포지션을 계산하는 중입니다…</div>
+      </div>
+      <div class="ch-foot" id="netFoot">데이터를 불러오는 중입니다…</div>
+    </div>
   </section>
 
     </div><!-- /dash-main-primary -->
@@ -1091,6 +1188,7 @@
       <summary>계산 기준 · 한도 · 주의</summary>
       <ul>
         <li><b>지표</b> BTC 롱 비율 = 고래들의 BTC 롱 포지션 평가액 ÷ (롱 + 숏). 1시간 스냅샷도 BTC 기준입니다.</li>
+        <li><b>순포지션</b> BTC 순포지션 = (롱 평가액 − 숏 평가액) ÷ 해당 시각 BTC 가격. 1시간 스냅샷·체결 복원값을 BTC 수량으로 환산해 일평균으로 그립니다. 오른쪽 축은 BTC 가격(일봉 종가)입니다.</li>
         <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC·ETH 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
         <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC·ETH 순노출 부호).</li>
         <li><b>차트</b> 캔들은 1m 약 3.5일 · 5m 약 17일 · 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
@@ -3665,6 +3763,7 @@
 
   /* 트레이딩뷰 Alt+R 과 동일하게 가격 스케일 자동맞춤(autoScale) + 시간축 기본 보기 복원 */
   function resetChartView() {
+    if (NET.on) { netReset(); return; }
     if (!CH.ready) return;
     CH.userMoved = false;
     try {
@@ -3897,6 +3996,7 @@
     }
     draw();
     updateLabels();
+    if (NET.on) netLive();   /* 순포지션 탭도 5초 갱신 */
   }
 
   /* 지표(%) 세로축: 보이는 구간의 값에 맞춰 그리되, 변동이 작을 때 과장되지 않도록
@@ -4421,6 +4521,7 @@
   function chartReload() {
     if (!CH.ready) return;
     load();
+    if (NET.on) netLive(true);   /* 지갑 목록이 바뀌면 순포지션도 다시 계산 */
   }
 
   Array.prototype.forEach.call(document.querySelectorAll("[data-tf]"), function (b) {
@@ -4458,6 +4559,492 @@
       CH.points = buildPoints(CHART_TF[CH.tf].ms);
       draw(); updateLabels();
     }
+  });
+
+  /* ═════════════ BTC 순포지션 (Net Position) 탭 ═════════════
+     재료: ① data/snapshots.json 1시간 스냅샷의 btc.netUsd
+           ② 각 지갑 체결 사슬을 거슬러 복원한 1시간 순노출(USD)
+     둘 다 그 시각 BTC 가격으로 나눠 BTC 수량으로 환산하고, UTC 하루 단위로 평균(일평균)을 냅니다.
+     왼쪽 축 = Net position (BTC) · 0선 위 초록(Net Long) / 아래 빨강(Net Short)
+     오른쪽 축 = BTC 가격(일봉 종가) — 같은 시간축에 겹쳐 그립니다. */
+  var NET = {
+    on: false, chart: null, netS: null, priceS: null,
+    daily: [], hourly: [], hTimes: [], hClose: [], dClose: {},
+    dayPts: [], pricePts: [], hours: [],
+    fetching: false, fetchedAt: 0, ttl: 6e5, fitted: false,
+    buildAt: 0, err: "", snapN: 0, fillN: 0, partN: 0
+  };
+  var NEL = null;
+  var netRszT = null;
+
+  function netEls() {
+    if (NEL) return NEL;
+    NEL = {
+      view: $("netView"), box: $("netChart"), mask: $("netMask"), foot: $("netFoot"),
+      day: $("netDayVal"), hour: $("netHourVal"), reset: $("netResetBtn"), cv: $("netInsetCv")
+    };
+    return NEL;
+  }
+
+  function netBtcTxt(v, signed) {
+    if (v == null || !isFinite(v)) return "—";
+    var a = Math.abs(v);
+    var body = a.toLocaleString("en-US", { maximumFractionDigits: a < 100 ? 2 : 0 });
+    var sign = v < 0 ? "−" : (signed ? "+" : "");
+    return sign + body + " BTC";
+  }
+
+  /* 그 시각의 BTC 가격 (1시간 캔들) */
+  function netPxHour(t) {
+    var a = NET.hTimes, c = NET.hClose;
+    if (!a.length) return 0;
+    var i = ub(a, t);
+    if (i < a.length && a[i] === t) return c[i] || 0;
+    if (i > 0) return c[i - 1] || 0;
+    return c[0] || 0;
+  }
+  function netDayPrice(dk) {
+    var v = NET.dClose[dk];
+    if (v > 0) return v;
+    return netPxHour(dk * 864e5 + 86399999);
+  }
+  function netDayShort(sec) {
+    var d = new Date(sec * 1000);
+    var p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return p(d.getUTCMonth() + 1) + "." + p(d.getUTCDate());
+  }
+
+  function netMask(html) {
+    var E = netEls();
+    if (!E.mask) return;
+    if (html) { E.mask.hidden = false; E.mask.innerHTML = html; }
+    else E.mask.hidden = true;
+  }
+
+  /* 1시간·일봉 BTC 캔들 (탭당 10분 상자) */
+  function netLoad(force) {
+    if (!NET.on) return;
+    if (NET.fetching) return;
+    var fresh = NET.hourly.length && (Date.now() - NET.fetchedAt < NET.ttl);
+    if (!force && fresh) { netBuild(); netRender(); return; }
+    NET.fetching = true;
+    if (!NET.dayPts.length) netMask("BTC 캔들과 1시간 스냅샷을 불러오는 중입니다…");
+    Promise.all([fetchCandles("BTC", "1d"), fetchCandles("BTC", "1h")]).then(function (res) {
+      NET.fetching = false;
+      NET.fetchedAt = Date.now();
+      if (res[0] && res[0].length) NET.daily = res[0];
+      if (res[1] && res[1].length) NET.hourly = res[1];
+      NET.err = "";
+      netBuild(); netRender();
+    }).catch(function (e) {
+      NET.fetching = false;
+      NET.err = String((e && e.message) || e);
+      netFootMsg();
+      if (!NET.dayPts.length) netMask("BTC 캔들을 불러오지 못했습니다. 잠시 뒤 탭을 다시 열어 주세요.");
+    });
+  }
+
+  function netBuild() {
+    if (!NET.hourly.length) return false;
+    var i, j, k;
+    var now = Date.now();
+    var lastC = NET.hourly[NET.hourly.length - 1];
+    var pxNow = markOf("BTC");
+    if (pxNow > 0 && lastC && Math.floor(now / 36e5) * 36e5 === lastC.t) {
+      lastC.c = String(pxNow);
+      if (pxNow > parseFloat(lastC.h)) lastC.h = String(pxNow);
+      if (pxNow < parseFloat(lastC.l)) lastC.l = String(pxNow);
+    }
+    NET.hTimes = []; NET.hClose = []; NET.dClose = {};
+    for (i = 0; i < NET.hourly.length; i++) {
+      NET.hTimes.push(NET.hourly[i].t);
+      NET.hClose.push(parseFloat(NET.hourly[i].c) || 0);
+    }
+    for (i = 0; i < NET.daily.length; i++) {
+      var dp = parseFloat(NET.daily[i].c);
+      if (isFinite(dp) && dp > 0) NET.dClose[Math.floor(NET.daily[i].t / 864e5)] = dp;
+    }
+
+    /* ① 체결 복원 → 시간 버킷별 순노출(USD) */
+    var pts = computePoints(NET.hourly, "btc");
+    var map = {};
+    for (i = 0; i < pts.length; i++) {
+      k = Math.floor(pts[i].t / 36e5);
+      map[k] = pts[i];
+    }
+
+    /* ② 1시간 스냅샷 병합 — 커버리지가 더 좋을 때만 덮어씀 */
+    for (i = 0; i < EXT.list.length; i++) {
+      var e = EXT.list[i];
+      if (e.bnet == null || !isFinite(e.bnet)) continue;
+      k = Math.floor(e.t / 36e5);
+      var cur = map[k];
+      var eq = e.tot ? Math.min(e.cov || 0, e.tot) / e.tot : 0;
+      var fq = (cur && cur.tot) ? cur.cov / cur.tot : 0;
+      if (!cur) { cur = { t: k * 36e5, net: 0, cov: 0, tot: 0 }; map[k] = cur; }
+      if (eq < fq) continue;
+      cur.net = e.bnet;
+      cur.snap = true;
+      if (e.tot) { cur.cov = Math.min(e.cov || 0, e.tot); cur.tot = e.tot; }
+    }
+
+    var keys = [];
+    for (k in map) if (Object.prototype.hasOwnProperty.call(map, k)) keys.push(Number(k));
+    keys.sort(function (a, b) { return a - b; });
+
+    /* 전 지갑이 반영된 시간만 씀(일부만 반영된 시간은 일평균을 왜곡하므로 제외) */
+    var hours = [], dayMap = {}, snapN = 0, fillN = 0, partN = 0;
+    for (i = 0; i < keys.length; i++) {
+      var q = map[keys[i]];
+      if (!q) continue;
+      var full = q.snap ? true : (q.tot ? q.cov >= q.tot : false);
+      if (!full) { if (q.cov > 0) partN++; continue; }
+      var pr = netPxHour(q.t);
+      if (!(pr > 0)) continue;
+      var v = q.net / pr;
+      if (!isFinite(v)) continue;
+      hours.push({ t: Math.floor(q.t / 1000), v: v });
+      var dk = Math.floor(q.t / 864e5);
+      (dayMap[dk] || (dayMap[dk] = [])).push(v);
+      if (q.snap) snapN++; else fillN++;
+    }
+    NET.hours = hours;
+    NET.snapN = snapN; NET.fillN = fillN; NET.partN = partN;
+
+    var dkeys = [];
+    for (k in dayMap) if (Object.prototype.hasOwnProperty.call(dayMap, k)) dkeys.push(Number(k));
+    dkeys.sort(function (a, b) { return a - b; });
+    var dOut = [], pOut = [];
+    for (i = 0; i < dkeys.length; i++) {
+      var arr = dayMap[dkeys[i]];
+      var sum = 0;
+      for (j = 0; j < arr.length; j++) sum += arr[j];
+      dOut.push({ time: dkeys[i] * 86400, value: Math.round((sum / arr.length) * 100) / 100 });
+      var pv = netDayPrice(dkeys[i]);
+      if (pv > 0) pOut.push({ time: dkeys[i] * 86400, value: Math.round(pv * 100) / 100 });
+    }
+    NET.dayPts = dOut;
+    NET.pricePts = pOut;
+    NET.buildAt = Date.now();
+    return dOut.length > 0;
+  }
+
+  /* 이중 축 차트: 왼쪽 = Net position(BTC), 오른쪽 = BTC 가격 */
+  function netEnsure() {
+    if (NET.chart) return true;
+    var E = netEls();
+    var LWC = window.LightweightCharts;
+    if (!E.box || !LWC) return false;
+    try {
+      NET.chart = LWC.createChart(E.box, {
+        autoSize: true,
+        layout: { background: { type: "solid", color: "transparent" }, textColor: "#8a97aa", fontSize: 11, attributionLogo: true },
+        grid: { vertLines: { color: "rgba(31,42,58,.30)" }, horzLines: { color: "rgba(31,42,58,.48)" } },
+        leftPriceScale: { visible: true, borderColor: "#1f2a3a", minimumWidth: 78, scaleMargins: { top: 0.12, bottom: 0.1 } },
+        rightPriceScale: { visible: true, borderColor: "#1f2a3a", minimumWidth: 84, scaleMargins: { top: 0.12, bottom: 0.1 } },
+        timeScale: {
+          borderColor: "#1f2a3a", timeVisible: false, secondsVisible: false,
+          rightOffset: 2, barSpacing: 16, minBarSpacing: 0.4, tickMarkFormatter: kstTick
+        },
+        localization: { locale: "ko-KR", timeFormatter: kstFull },
+        crosshair: {
+          mode: 0,
+          vertLine: { color: "rgba(138,151,170,.45)", width: 1, style: 2, labelBackgroundColor: "#243248" },
+          horzLine: { color: "rgba(138,151,170,.45)", width: 1, style: 2, labelBackgroundColor: "#243248" }
+        },
+        handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
+        handleScale: { axisPressedMouseMove: true, mouseWheel: true, pinch: true }
+      });
+      /* 0 기준선: 위(Net Long) 초록 · 아래(Net Short) 빨강 */
+      NET.netS = NET.chart.addBaselineSeries({
+        baseValue: { type: "price", price: 0 },
+        topLineColor: "rgba(31,212,143,.95)",
+        topFillColor1: "rgba(31,212,143,.36)",
+        topFillColor2: "rgba(31,212,143,.05)",
+        bottomLineColor: "rgba(255,92,120,.95)",
+        bottomFillColor1: "rgba(255,92,120,.05)",
+        bottomFillColor2: "rgba(255,92,120,.36)",
+        lineWidth: 2,
+        priceScaleId: "left",
+        priceLineVisible: false, lastValueVisible: true,
+        crosshairMarkerVisible: true, crosshairMarkerRadius: 3,
+        priceFormat: {
+          type: "custom", minMove: 0.01,
+          formatter: function (v) {
+            var a = Math.abs(v);
+            if (a >= 100) return (v < 0 ? "−" : "") + Math.round(a).toLocaleString("en-US");
+            return (v < 0 ? "−" : "") + a.toFixed(a < 10 ? 2 : 1);
+          }
+        }
+      });
+      try {
+        NET.netS.createPriceLine({ price: 0, color: "rgba(233,238,247,.24)", lineWidth: 1, lineStyle: 2, axisLabelVisible: false, title: "" });
+      } catch (e0) {}
+      /* BTC 가격선 (오른쪽 축, 같은 시간축) */
+      NET.priceS = NET.chart.addLineSeries({
+        priceScaleId: "right",
+        color: "#c7d2e3", lineWidth: 2,
+        priceLineVisible: false, lastValueVisible: true,
+        crosshairMarkerVisible: true, crosshairMarkerRadius: 3,
+        priceFormat: {
+          type: "custom", minMove: 1,
+          formatter: function (v) {
+            var a = Math.abs(v);
+            if (a >= 10000) return "$" + Math.round(a / 1000) + "k";
+            if (a >= 1000) return "$" + (a / 1000).toFixed(1) + "k";
+            return "$" + Math.round(a);
+          }
+        }
+      });
+    } catch (e) {
+      NET.chart = null; NET.netS = null; NET.priceS = null;
+      return false;
+    }
+    return true;
+  }
+
+  function netFootMsg() {
+    var E = netEls();
+    if (!E.foot) return;
+    var d = NET.dayPts, h = NET.hours, parts = [];
+    if (d.length) {
+      parts.push("일평균 <b>" + d.length + "일</b> " + netDayShort(d[0].time) + "~" + netDayShort(d[d.length - 1].time));
+    }
+    if (h.length) {
+      parts.push("1시간 샘플 <b>" + h.length.toLocaleString("en-US") + "개</b> (스냅샷 " +
+        NET.snapN.toLocaleString("en-US") + " · 체결 복원 " + NET.fillN.toLocaleString("en-US") + ")");
+    }
+    if (NET.partN) parts.push("부분 커버리지 " + NET.partN.toLocaleString("en-US") + "시간 제외");
+    if (NET.err) parts.push('<span class="warn">불러오기 실패: ' + esc(NET.err) + "</span>");
+    else if (NET.fetching) parts.push("캔들 불러오는 중…");
+    E.foot.innerHTML = (parts.length ? parts.join(" · ") : "데이터를 불러오는 중입니다…") +
+      '<br><span style="opacity:.78">일평균은 UTC 하루 단위 · 순포지션은 그 시각 BTC 가격으로 나눈 수량이라 USD 평가액 추이와 다를 수 있습니다. 전 지갑이 반영된 시간만 집계합니다.</span>';
+  }
+
+  function netRender() {
+    if (!NET.on) return;
+    var E = netEls();
+    if (!netEnsure()) {
+      netMask("차트 라이브러리를 불러오지 못했습니다.");
+      netFootMsg();
+      return;
+    }
+    var has = NET.dayPts.length > 0;
+    if (E.mask) E.mask.hidden = has;
+    if (!has) {
+      netMask(NET.fetching ? "BTC 캔들과 1시간 스냅샷을 불러오는 중입니다…" : "아직 그릴 순포지션 값이 없습니다.");
+      netFootMsg();
+      return;
+    }
+    try {
+      NET.netS.setData(NET.dayPts);
+      NET.priceS.setData(NET.pricePts);
+    } catch (e) { NET.err = String(e && e.message); }
+    if (!NET.fitted) { NET.fitted = true; setTimeout(netReset, 80); }
+
+    var lastD = NET.dayPts[NET.dayPts.length - 1];
+    if (E.day) {
+      E.day.textContent = netBtcTxt(lastD.value, true);
+      E.day.style.color = lastD.value >= 0 ? "var(--long)" : "var(--short)";
+    }
+    var lastH = NET.hours.length ? NET.hours[NET.hours.length - 1] : null;
+    if (E.hour) {
+      E.hour.textContent = lastH ? netBtcTxt(lastH.v, true) : "—";
+      if (lastH) E.hour.style.color = lastH.v >= 0 ? "var(--long)" : "var(--short)";
+    }
+    netFootMsg();
+    netDrawInset();
+  }
+
+  function netReset() {
+    if (!NET.chart) return;
+    try {
+      NET.chart.priceScale("left").applyOptions({ autoScale: true });
+      NET.chart.priceScale("right").applyOptions({ autoScale: true });
+      NET.chart.timeScale().fitContent();
+    } catch (e) {}
+  }
+
+  function netLive(force) {
+    if (!NET.on || !NET.hourly.length) return;
+    if (!force && Date.now() - NET.buildAt < 1500) return;
+    netBuild(); netRender();
+  }
+
+  /* 원형 인셋 — 최근 3일 1시간 값의 4시간 이동평균 + BTC 가격 */
+  function netInsetData() {
+    var h = NET.hours;
+    if (!h || h.length < 2) return null;
+    var end = h[h.length - 1].t;
+    var from = end - 72 * 3600;
+    var arr = [], i, j;
+    for (i = 0; i < h.length; i++) if (h[i].t >= from) arr.push(h[i]);
+    if (arr.length < 2) return null;
+    var out = [];
+    for (i = 0; i < arr.length; i++) {
+      var a = Math.max(0, i - 3), s = 0, c = 0;
+      for (j = a; j <= i; j++) { s += arr[j].v; c++; }
+      out.push({ t: arr[i].t, v: s / c, p: netPxHour(arr[i].t * 1000) });
+    }
+    return out;
+  }
+
+  function netDrawInset() {
+    var E = netEls();
+    var cv = E.cv;
+    if (!cv || !NET.on) return;
+    var rect = cv.getBoundingClientRect();
+    var w = Math.round(rect.width), h = Math.round(rect.height);
+    if (w < 40 || h < 40) return;
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    var bw = Math.round(w * dpr), bh = Math.round(h * dpr);
+    if (cv.width !== bw || cv.height !== bh) { cv.width = bw; cv.height = bh; }
+    var ctx = cv.getContext("2d");
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+
+    var cx = w / 2, cy = h / 2, r = Math.min(w, h) / 2 - 1.5;
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(13,19,28,.97)"; ctx.fill();
+    ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(42,58,82,.95)"; ctx.stroke();
+
+    ctx.save();
+    ctx.beginPath(); ctx.arc(cx, cy, Math.max(0, r - 0.6), 0, Math.PI * 2); ctx.clip();
+
+    var fs = Math.max(8, Math.min(11, r * 0.11));
+    ctx.font = "600 " + fs.toFixed(1) + "px Pretendard, -apple-system, sans-serif";
+    ctx.fillStyle = "#8a97aa"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillText("Hourly · 4-hour mean", cx, cy - r * 0.70);
+
+    var sm = netInsetData();
+    if (!sm || sm.length < 2) { ctx.restore(); return; }
+
+    var x0 = cx - r * 0.80, x1 = cx + r * 0.80;
+    var y0 = cy - r * 0.50, y1 = cy + r * 0.62;
+    var vmin = 0, vmax = 0, i;
+    for (i = 0; i < sm.length; i++) {
+      if (sm[i].v < vmin) vmin = sm[i].v;
+      if (sm[i].v > vmax) vmax = sm[i].v;
+    }
+    if (vmax - vmin < 1) { vmin -= 1; vmax += 1; }
+    var padN = (vmax - vmin) * 0.10;
+    vmin -= padN; vmax += padN;
+    var yNet = function (v) { return y1 - (v - vmin) / (vmax - vmin) * (y1 - y0); };
+    var yz = yNet(0);
+
+    var xs = [], ys = [];
+    for (i = 0; i < sm.length; i++) {
+      xs.push(x0 + (i / (sm.length - 1)) * (x1 - x0));
+      ys.push(yNet(sm[i].v));
+    }
+    var areaPath = function () {
+      var j;
+      ctx.beginPath();
+      ctx.moveTo(xs[0], yz);
+      for (j = 0; j < xs.length; j++) ctx.lineTo(xs[j], ys[j]);
+      ctx.lineTo(xs[xs.length - 1], yz);
+      ctx.closePath();
+    };
+
+    ctx.save();
+    ctx.beginPath(); ctx.rect(x0 - 2, y0 - 2, (x1 - x0) + 4, Math.max(0, yz - y0 + 2)); ctx.clip();
+    areaPath(); ctx.fillStyle = "rgba(31,212,143,.40)"; ctx.fill();
+    ctx.restore();
+    ctx.save();
+    ctx.beginPath(); ctx.rect(x0 - 2, yz, (x1 - x0) + 4, Math.max(0, y1 - yz + 2)); ctx.clip();
+    areaPath(); ctx.fillStyle = "rgba(255,92,120,.40)"; ctx.fill();
+    ctx.restore();
+
+    ctx.beginPath(); ctx.moveTo(x0 - 2, yz); ctx.lineTo(x1 + 2, yz);
+    ctx.strokeStyle = "rgba(233,238,247,.22)"; ctx.lineWidth = 1; ctx.stroke();
+
+    var linePath = function () {
+      var j;
+      ctx.beginPath();
+      for (j = 0; j < xs.length; j++) { if (j) ctx.lineTo(xs[j], ys[j]); else ctx.moveTo(xs[j], ys[j]); }
+    };
+    ctx.lineWidth = 1.4; ctx.lineJoin = "round";
+    ctx.save();
+    ctx.beginPath(); ctx.rect(x0 - 2, y0 - 2, (x1 - x0) + 4, Math.max(0, yz - y0 + 2)); ctx.clip();
+    linePath(); ctx.strokeStyle = "rgba(31,212,143,.95)"; ctx.stroke();
+    ctx.restore();
+    ctx.save();
+    ctx.beginPath(); ctx.rect(x0 - 2, yz, (x1 - x0) + 4, Math.max(0, y1 - yz + 2)); ctx.clip();
+    linePath(); ctx.strokeStyle = "rgba(255,92,120,.95)"; ctx.stroke();
+    ctx.restore();
+
+    /* BTC 가격선 (인셋 전용 스케일) */
+    var pmin = Infinity, pmax = -Infinity, pv = 0;
+    for (i = 0; i < sm.length; i++) {
+      pv = sm[i].p;
+      if (pv > 0) { if (pv < pmin) pmin = pv; if (pv > pmax) pmax = pv; }
+    }
+    if (isFinite(pmin) && pmax > pmin) {
+      var pp = (pmax - pmin) * 0.14; pmin -= pp; pmax += pp;
+      ctx.beginPath();
+      var first = true;
+      for (i = 0; i < sm.length; i++) {
+        if (!(sm[i].p > 0)) { first = true; continue; }
+        var yp = y1 - (sm[i].p - pmin) / (pmax - pmin) * (y1 - y0);
+        if (first) { ctx.moveTo(xs[i], yp); first = false; } else ctx.lineTo(xs[i], yp);
+      }
+      ctx.strokeStyle = "rgba(199,210,227,.55)"; ctx.lineWidth = 1.1; ctx.stroke();
+    }
+
+    /* 날짜 눈금 */
+    ctx.font = "500 " + Math.max(7.5, fs * 0.92).toFixed(1) + "px Pretendard, -apple-system, sans-serif";
+    ctx.fillStyle = "rgba(138,151,170,.92)"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    var ty = cy + r * 0.80;
+    var t0 = sm[0].t, t1 = sm[sm.length - 1].t;
+    var firstDay = Math.ceil(t0 / 86400) * 86400;
+    for (var ds = firstDay; ds <= t1; ds += 86400) {
+      var xm = x0 + ((ds - t0) / Math.max(1, t1 - t0)) * (x1 - x0);
+      if (xm < x0 + 4 || xm > x1 - 4) continue;
+      ctx.fillText(netDayShort(ds), xm, ty);
+    }
+    ctx.restore();
+  }
+
+  function setChartView(v) {
+    var panel = $("chartPanel");
+    if (!panel) return;
+    var isNet = v === "net";
+    NET.on = isNet;
+    panel.setAttribute("data-vm", isNet ? "net" : "ratio");
+    Array.prototype.forEach.call(document.querySelectorAll(".ctabs [data-cv]"), function (b) {
+      var sel = b.getAttribute("data-cv") === (isNet ? "net" : "ratio");
+      b.setAttribute("aria-selected", sel ? "true" : "false");
+      b.setAttribute("tabindex", sel ? "0" : "-1");
+    });
+    if (isNet) {
+      netEls();
+      netEnsure();
+      netRender();
+      setTimeout(function () { netLoad(false); }, 40);
+    } else {
+      setTimeout(function () { try { if (CH.ready) sizeCharts(); } catch (e) {} }, 60);
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".ctabs [data-cv]"), function (b) {
+    b.addEventListener("click", function () { setChartView(b.getAttribute("data-cv")); });
+    b.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      e.preventDefault();
+      var other = b.getAttribute("data-cv") === "ratio" ? "net" : "ratio";
+      setChartView(other);
+      var el2 = $(other === "net" ? "ctabNet" : "ctabRatio");
+      if (el2) el2.focus();
+    });
+  });
+  if ($("netResetBtn")) $("netResetBtn").addEventListener("click", netReset);
+  window.addEventListener("resize", function () {
+    clearTimeout(netRszT);
+    netRszT = setTimeout(function () { if (NET.on) netRender(); }, 160);
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden && NET.on) netLive(true);
   });
 
   /* ───────────── boot ───────────── */
