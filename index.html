@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a0d12" />
 <link rel="preconnect" href="https://unpkg.com" crossorigin />
 <link rel="preconnect" href="https://api.hyperliquid.xyz" crossorigin />
-<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC·ETH 포지션과 BTC 롱 비율을 5초마다 갱신하는 대시보드입니다." />
+<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC·ETH 포지션과 BTC 롱 비율·순포지션 차트를 5초마다 갱신하는 대시보드입니다." />
 <title>고래 포지션 모니터 · 하이퍼리퀴드 실시간</title>
 <style>
   :root{
@@ -4992,7 +4992,7 @@
         var yp = y1 - (sm[i].p - pmin) / (pmax - pmin) * (y1 - y0);
         if (first) { ctx.moveTo(xs[i], yp); first = false; } else ctx.lineTo(xs[i], yp);
       }
-      ctx.strokeStyle = "rgba(199,210,227,.55)"; ctx.lineWidth = 1.1; ctx.stroke();
+      ctx.strokeStyle = "rgba(199,210,227,.72)"; ctx.lineWidth = 1.2; ctx.stroke();
     }
 
     /* 날짜 눈금 */
@@ -5003,7 +5003,7 @@
     var firstDay = Math.ceil(t0 / 86400) * 86400;
     for (var ds = firstDay; ds <= t1; ds += 86400) {
       var xm = x0 + ((ds - t0) / Math.max(1, t1 - t0)) * (x1 - x0);
-      if (xm < x0 + 4 || xm > x1 - 4) continue;
+      if (xm < x0 + 16 || xm > x1 - 16) continue;
       ctx.fillText(netDayShort(ds), xm, ty);
     }
     ctx.restore();
