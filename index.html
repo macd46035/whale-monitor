@@ -4571,7 +4571,7 @@
     on: false, chart: null, netS: null, priceS: null,
     daily: [], hourly: [], hTimes: [], hClose: [], dClose: {},
     dayPts: [], pricePts: [], hours: [],
-    fetching: false, fetchedAt: 0, ttl: 6e5, fitted: false,
+    fetching: false, fetchedAt: 0, ttl: 6e5, fitted: false, fitN: 0,
     buildAt: 0, err: "", snapN: 0, fillN: 0, partN: 0
   };
   var NEL = null;
@@ -4843,7 +4843,10 @@
       NET.netS.setData(NET.dayPts);
       NET.priceS.setData(NET.pricePts);
     } catch (e) { NET.err = String(e && e.message); }
-    if (!NET.fitted) { NET.fitted = true; setTimeout(netReset, 80); }
+    if (!NET.fitted || NET.fitN !== NET.dayPts.length) {
+      NET.fitted = true; NET.fitN = NET.dayPts.length;
+      setTimeout(netReset, 80);   /* 날짜가 하나 늘어나면 새 구간까지 한 번에 보여줍니다 */
+    }
 
     var lastD = NET.dayPts[NET.dayPts.length - 1];
     if (E.day) {
