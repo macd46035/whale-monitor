@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T23:17:26.860Z",
+  "updated": "2026-12-08T00:25:35.995Z",
   "wallets": [
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
     "0x7fdafde5cfb5465924316eced2d3715494c517d1",
@@ -10632,7 +10632,41 @@
           "total": 20
         }
       }
+    },
+    {
+      "ts": 1796689535995,
+      "iso": "2026-12-08T00:25:35.995Z",
+      "btcEth": {
+        "netLongPct": 18.4,
+        "longUsd": 87210871.87,
+        "shortUsd": 386774878.47,
+        "netUsd": -299564006.6,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.54,
+        "longUsd": 20767285.91,
+        "shortUsd": 254515337.17,
+        "netUsd": -233748051.27,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      }
     }
   ],
-  "count": 312
+  "count": 313
 }
