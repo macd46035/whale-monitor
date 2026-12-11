@@ -26,6 +26,2946 @@
   "scope": "BTC",
   "snapshots": [
     {
+      "ts": 1788220800000,
+      "iso": "2026-09-01T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.83,
+        "longUsd": 3633216.07,
+        "shortUsd": 194452831.63,
+        "netUsd": -190819615.56,
+        "accounts": {
+          "long": 1,
+          "short": 12,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.83,
+        "longUsd": 3633216.07,
+        "shortUsd": 194452831.63,
+        "netUsd": -190819615.56,
+        "accounts": {
+          "long": 1,
+          "short": 12,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788307200000,
+      "iso": "2026-09-02T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.72,
+        "longUsd": 3579810.22,
+        "shortUsd": 204069932.25,
+        "netUsd": -200490122.03,
+        "accounts": {
+          "long": 1,
+          "short": 12,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.72,
+        "longUsd": 3579810.22,
+        "shortUsd": 204069932.25,
+        "netUsd": -200490122.03,
+        "accounts": {
+          "long": 1,
+          "short": 12,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788393600000,
+      "iso": "2026-09-03T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.76,
+        "longUsd": 4590768.88,
+        "shortUsd": 161927952.56,
+        "netUsd": -157337183.69,
+        "accounts": {
+          "long": 2,
+          "short": 11,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.76,
+        "longUsd": 4590768.88,
+        "shortUsd": 161927952.56,
+        "netUsd": -157337183.69,
+        "accounts": {
+          "long": 2,
+          "short": 11,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788480000000,
+      "iso": "2026-09-04T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.88,
+        "longUsd": 5793802.86,
+        "shortUsd": 112840316.71,
+        "netUsd": -107046513.85,
+        "accounts": {
+          "long": 2,
+          "short": 10,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.88,
+        "longUsd": 5793802.86,
+        "shortUsd": 112840316.71,
+        "netUsd": -107046513.85,
+        "accounts": {
+          "long": 2,
+          "short": 10,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788566400000,
+      "iso": "2026-09-05T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 6.68,
+        "longUsd": 8030040.92,
+        "shortUsd": 112095637.88,
+        "netUsd": -104065596.96,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 6.68,
+        "longUsd": 8030040.92,
+        "shortUsd": 112095637.88,
+        "netUsd": -104065596.96,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788652800000,
+      "iso": "2026-09-06T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.2,
+        "longUsd": 5113508.2,
+        "shortUsd": 116524363.49,
+        "netUsd": -111410855.29,
+        "accounts": {
+          "long": 2,
+          "short": 11,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.2,
+        "longUsd": 5113508.2,
+        "shortUsd": 116524363.49,
+        "netUsd": -111410855.29,
+        "accounts": {
+          "long": 2,
+          "short": 11,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788739200000,
+      "iso": "2026-09-07T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.86,
+        "longUsd": 17971720.1,
+        "shortUsd": 111723109.59,
+        "netUsd": -93751389.5,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.86,
+        "longUsd": 17971720.1,
+        "shortUsd": 111723109.59,
+        "netUsd": -93751389.5,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788825600000,
+      "iso": "2026-09-08T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 30.89,
+        "longUsd": 34523708.91,
+        "shortUsd": 77222178.78,
+        "netUsd": -42698469.87,
+        "accounts": {
+          "long": 5,
+          "short": 8,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 30.89,
+        "longUsd": 34523708.91,
+        "shortUsd": 77222178.78,
+        "netUsd": -42698469.87,
+        "accounts": {
+          "long": 5,
+          "short": 8,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788912000000,
+      "iso": "2026-09-09T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.39,
+        "longUsd": 16155452.68,
+        "shortUsd": 104534310.64,
+        "netUsd": -88378857.96,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.39,
+        "longUsd": 16155452.68,
+        "shortUsd": 104534310.64,
+        "netUsd": -88378857.96,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1788998400000,
+      "iso": "2026-09-10T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 23.16,
+        "longUsd": 30137619.24,
+        "shortUsd": 99968796.0,
+        "netUsd": -69831176.77,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 23.16,
+        "longUsd": 30137619.24,
+        "shortUsd": 99968796.0,
+        "netUsd": -69831176.77,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789084800000,
+      "iso": "2026-09-11T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 19.6,
+        "longUsd": 26370671.47,
+        "shortUsd": 108157067.67,
+        "netUsd": -81786396.21,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 19.6,
+        "longUsd": 26370671.47,
+        "shortUsd": 108157067.67,
+        "netUsd": -81786396.21,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789171200000,
+      "iso": "2026-09-12T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 34.3,
+        "longUsd": 52881452.34,
+        "shortUsd": 101292806.24,
+        "netUsd": -48411353.9,
+        "accounts": {
+          "long": 4,
+          "short": 8,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 34.3,
+        "longUsd": 52881452.34,
+        "shortUsd": 101292806.24,
+        "netUsd": -48411353.9,
+        "accounts": {
+          "long": 4,
+          "short": 8,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789257600000,
+      "iso": "2026-09-13T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 36.77,
+        "longUsd": 61247105.36,
+        "shortUsd": 105313113.66,
+        "netUsd": -44066008.3,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 36.77,
+        "longUsd": 61247105.36,
+        "shortUsd": 105313113.66,
+        "netUsd": -44066008.3,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789344000000,
+      "iso": "2026-09-14T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 17.62,
+        "longUsd": 23188647.34,
+        "shortUsd": 108427435.17,
+        "netUsd": -85238787.83,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 17.62,
+        "longUsd": 23188647.34,
+        "shortUsd": 108427435.17,
+        "netUsd": -85238787.83,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789430400000,
+      "iso": "2026-09-15T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 9.9,
+        "longUsd": 16326815.04,
+        "shortUsd": 148640705.37,
+        "netUsd": -132313890.34,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 9.9,
+        "longUsd": 16326815.04,
+        "shortUsd": 148640705.37,
+        "netUsd": -132313890.34,
+        "accounts": {
+          "long": 3,
+          "short": 10,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789516800000,
+      "iso": "2026-09-16T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.5,
+        "longUsd": 22534338.33,
+        "shortUsd": 144371097.34,
+        "netUsd": -121836759.01,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.5,
+        "longUsd": 22534338.33,
+        "shortUsd": 144371097.34,
+        "netUsd": -121836759.01,
+        "accounts": {
+          "long": 4,
+          "short": 9,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789603200000,
+      "iso": "2026-09-17T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 19.81,
+        "longUsd": 33048278.7,
+        "shortUsd": 133773222.8,
+        "netUsd": -100724944.1,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 19.81,
+        "longUsd": 33048278.7,
+        "shortUsd": 133773222.8,
+        "netUsd": -100724944.1,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789689600000,
+      "iso": "2026-09-18T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 3.59,
+        "longUsd": 5987048.58,
+        "shortUsd": 160992965.16,
+        "netUsd": -155005916.58,
+        "accounts": {
+          "long": 2,
+          "short": 12,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 3.59,
+        "longUsd": 5987048.58,
+        "shortUsd": 160992965.16,
+        "netUsd": -155005916.58,
+        "accounts": {
+          "long": 2,
+          "short": 12,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789776000000,
+      "iso": "2026-09-19T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.27,
+        "longUsd": 3741507.41,
+        "shortUsd": 290122360.33,
+        "netUsd": -286380852.92,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.27,
+        "longUsd": 3741507.41,
+        "shortUsd": 290122360.33,
+        "netUsd": -286380852.92,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789862400000,
+      "iso": "2026-09-20T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.28,
+        "longUsd": 3758846.97,
+        "shortUsd": 290523990.51,
+        "netUsd": -286765143.54,
+        "accounts": {
+          "long": 1,
+          "short": 15,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.28,
+        "longUsd": 3758846.97,
+        "shortUsd": 290523990.51,
+        "netUsd": -286765143.54,
+        "accounts": {
+          "long": 1,
+          "short": 15,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1789948800000,
+      "iso": "2026-09-21T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.06,
+        "longUsd": 3755564.01,
+        "shortUsd": 350799244.0,
+        "netUsd": -347043679.99,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.06,
+        "longUsd": 3755564.01,
+        "shortUsd": 350799244.0,
+        "netUsd": -347043679.99,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790035200000,
+      "iso": "2026-09-22T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 1.09,
+        "longUsd": 4007149.49,
+        "shortUsd": 364455271.87,
+        "netUsd": -360448122.38,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 1.09,
+        "longUsd": 4007149.49,
+        "shortUsd": 364455271.87,
+        "netUsd": -360448122.38,
+        "accounts": {
+          "long": 1,
+          "short": 14,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790121600000,
+      "iso": "2026-09-23T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.1,
+        "longUsd": 5534126.74,
+        "shortUsd": 258412319.23,
+        "netUsd": -252878192.49,
+        "accounts": {
+          "long": 2,
+          "short": 12,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.1,
+        "longUsd": 5534126.74,
+        "shortUsd": 258412319.23,
+        "netUsd": -252878192.49,
+        "accounts": {
+          "long": 2,
+          "short": 12,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790208000000,
+      "iso": "2026-09-24T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 18.03,
+        "longUsd": 27427749.46,
+        "shortUsd": 124662676.82,
+        "netUsd": -97234927.36,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 18.03,
+        "longUsd": 27427749.46,
+        "shortUsd": 124662676.82,
+        "netUsd": -97234927.36,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790294400000,
+      "iso": "2026-09-25T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 7.93,
+        "longUsd": 13373957.82,
+        "shortUsd": 155188154.05,
+        "netUsd": -141814196.22,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.93,
+        "longUsd": 13373957.82,
+        "shortUsd": 155188154.05,
+        "netUsd": -141814196.22,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790380800000,
+      "iso": "2026-09-26T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.46,
+        "longUsd": 24701509.57,
+        "shortUsd": 158822026.34,
+        "netUsd": -134120516.77,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.46,
+        "longUsd": 24701509.57,
+        "shortUsd": 158822026.34,
+        "netUsd": -134120516.77,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790467200000,
+      "iso": "2026-09-27T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 8.68,
+        "longUsd": 16097218.1,
+        "shortUsd": 169348364.55,
+        "netUsd": -153251146.45,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 8.68,
+        "longUsd": 16097218.1,
+        "shortUsd": 169348364.55,
+        "netUsd": -153251146.45,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790553600000,
+      "iso": "2026-09-28T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 14.46,
+        "longUsd": 26273779.97,
+        "shortUsd": 155399577.95,
+        "netUsd": -129125797.97,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 14.46,
+        "longUsd": 26273779.97,
+        "shortUsd": 155399577.95,
+        "netUsd": -129125797.97,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790640000000,
+      "iso": "2026-09-29T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 16.24,
+        "longUsd": 27790825.44,
+        "shortUsd": 143343060.79,
+        "netUsd": -115552235.35,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 16.24,
+        "longUsd": 27790825.44,
+        "shortUsd": 143343060.79,
+        "netUsd": -115552235.35,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790726400000,
+      "iso": "2026-09-30T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 9.81,
+        "longUsd": 15761886.26,
+        "shortUsd": 144922520.61,
+        "netUsd": -129160634.35,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 9.81,
+        "longUsd": 15761886.26,
+        "shortUsd": 144922520.61,
+        "netUsd": -129160634.35,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790812800000,
+      "iso": "2026-10-01T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 11.87,
+        "longUsd": 21355221.34,
+        "shortUsd": 158577660.3,
+        "netUsd": -137222438.96,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 11.87,
+        "longUsd": 21355221.34,
+        "shortUsd": 158577660.3,
+        "netUsd": -137222438.96,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790899200000,
+      "iso": "2026-10-02T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.5,
+        "longUsd": 23518634.63,
+        "shortUsd": 150642545.77,
+        "netUsd": -127123911.13,
+        "accounts": {
+          "long": 6,
+          "short": 10,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.5,
+        "longUsd": 23518634.63,
+        "shortUsd": 150642545.77,
+        "netUsd": -127123911.13,
+        "accounts": {
+          "long": 6,
+          "short": 10,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1790985600000,
+      "iso": "2026-10-03T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 11.89,
+        "longUsd": 20182431.01,
+        "shortUsd": 149522925.24,
+        "netUsd": -129340494.24,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 11.89,
+        "longUsd": 20182431.01,
+        "shortUsd": 149522925.24,
+        "netUsd": -129340494.24,
+        "accounts": {
+          "long": 5,
+          "short": 10,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791072000000,
+      "iso": "2026-10-04T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 8.81,
+        "longUsd": 16005636.2,
+        "shortUsd": 165753565.2,
+        "netUsd": -149747929.0,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 8.81,
+        "longUsd": 16005636.2,
+        "shortUsd": 165753565.2,
+        "netUsd": -149747929.0,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791158400000,
+      "iso": "2026-10-05T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 7.59,
+        "longUsd": 14314843.3,
+        "shortUsd": 174187882.55,
+        "netUsd": -159873039.25,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.59,
+        "longUsd": 14314843.3,
+        "shortUsd": 174187882.55,
+        "netUsd": -159873039.25,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791244800000,
+      "iso": "2026-10-06T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 7.09,
+        "longUsd": 14937002.17,
+        "shortUsd": 195760171.66,
+        "netUsd": -180823169.5,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.09,
+        "longUsd": 14937002.17,
+        "shortUsd": 195760171.66,
+        "netUsd": -180823169.5,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791331200000,
+      "iso": "2026-10-07T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 7.27,
+        "longUsd": 15152006.51,
+        "shortUsd": 193136408.26,
+        "netUsd": -177984401.76,
+        "accounts": {
+          "long": 4,
+          "short": 13,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.27,
+        "longUsd": 15152006.51,
+        "shortUsd": 193136408.26,
+        "netUsd": -177984401.76,
+        "accounts": {
+          "long": 4,
+          "short": 13,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791417600000,
+      "iso": "2026-10-08T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 8.84,
+        "longUsd": 15210644.9,
+        "shortUsd": 156831073.63,
+        "netUsd": -141620428.73,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 8.84,
+        "longUsd": 15210644.9,
+        "shortUsd": 156831073.63,
+        "netUsd": -141620428.73,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791504000000,
+      "iso": "2026-10-09T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 18.32,
+        "longUsd": 32171219.44,
+        "shortUsd": 143471339.58,
+        "netUsd": -111300120.14,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 18.32,
+        "longUsd": 32171219.44,
+        "shortUsd": 143471339.58,
+        "netUsd": -111300120.14,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791590400000,
+      "iso": "2026-10-10T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 19.78,
+        "longUsd": 35395577.67,
+        "shortUsd": 143514173.82,
+        "netUsd": -108118596.15,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 19.78,
+        "longUsd": 35395577.67,
+        "shortUsd": 143514173.82,
+        "netUsd": -108118596.15,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791676800000,
+      "iso": "2026-10-11T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 20.88,
+        "longUsd": 37845636.98,
+        "shortUsd": 143443155.55,
+        "netUsd": -105597518.57,
+        "accounts": {
+          "long": 7,
+          "short": 10,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 20.88,
+        "longUsd": 37845636.98,
+        "shortUsd": 143443155.55,
+        "netUsd": -105597518.57,
+        "accounts": {
+          "long": 7,
+          "short": 10,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791763200000,
+      "iso": "2026-10-12T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 16.18,
+        "longUsd": 25848974.99,
+        "shortUsd": 133920658.78,
+        "netUsd": -108071683.79,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 16.18,
+        "longUsd": 25848974.99,
+        "shortUsd": 133920658.78,
+        "netUsd": -108071683.79,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791849600000,
+      "iso": "2026-10-13T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 18.14,
+        "longUsd": 33593923.98,
+        "shortUsd": 151553513.06,
+        "netUsd": -117959589.08,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 18.14,
+        "longUsd": 33593923.98,
+        "shortUsd": 151553513.06,
+        "netUsd": -117959589.08,
+        "accounts": {
+          "long": 6,
+          "short": 11,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1791936000000,
+      "iso": "2026-10-14T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 10.14,
+        "longUsd": 18938926.1,
+        "shortUsd": 167821616.82,
+        "netUsd": -148882690.72,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 10.14,
+        "longUsd": 18938926.1,
+        "shortUsd": 167821616.82,
+        "netUsd": -148882690.72,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792022400000,
+      "iso": "2026-10-15T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 10.69,
+        "longUsd": 22085416.29,
+        "shortUsd": 184577696.08,
+        "netUsd": -162492279.79,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 10.69,
+        "longUsd": 22085416.29,
+        "shortUsd": 184577696.08,
+        "netUsd": -162492279.79,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792108800000,
+      "iso": "2026-10-16T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 10.66,
+        "longUsd": 22204331.07,
+        "shortUsd": 186098720.33,
+        "netUsd": -163894389.26,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 10.66,
+        "longUsd": 22204331.07,
+        "shortUsd": 186098720.33,
+        "netUsd": -163894389.26,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792195200000,
+      "iso": "2026-10-17T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.44,
+        "longUsd": 28045416.05,
+        "shortUsd": 180676544.55,
+        "netUsd": -152631128.5,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.44,
+        "longUsd": 28045416.05,
+        "shortUsd": 180676544.55,
+        "netUsd": -152631128.5,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792281600000,
+      "iso": "2026-10-18T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 17.43,
+        "longUsd": 35882676.78,
+        "shortUsd": 169975578.7,
+        "netUsd": -134092901.92,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 17.43,
+        "longUsd": 35882676.78,
+        "shortUsd": 169975578.7,
+        "netUsd": -134092901.92,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792368000000,
+      "iso": "2026-10-19T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 11.44,
+        "longUsd": 22009823.66,
+        "shortUsd": 170329368.8,
+        "netUsd": -148319545.14,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 11.44,
+        "longUsd": 22009823.66,
+        "shortUsd": 170329368.8,
+        "netUsd": -148319545.14,
+        "accounts": {
+          "long": 4,
+          "short": 11,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792454400000,
+      "iso": "2026-10-20T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 6.07,
+        "longUsd": 13777560.35,
+        "shortUsd": 213338521.23,
+        "netUsd": -199560960.88,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 6.07,
+        "longUsd": 13777560.35,
+        "shortUsd": 213338521.23,
+        "netUsd": -199560960.88,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792540800000,
+      "iso": "2026-10-21T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 7.98,
+        "longUsd": 19878414.05,
+        "shortUsd": 229269998.32,
+        "netUsd": -209391584.26,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 7.98,
+        "longUsd": 19878414.05,
+        "shortUsd": 229269998.32,
+        "netUsd": -209391584.26,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792627200000,
+      "iso": "2026-10-22T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 6.75,
+        "longUsd": 17333250.0,
+        "shortUsd": 239282416.03,
+        "netUsd": -221949166.03,
+        "accounts": {
+          "long": 4,
+          "short": 13,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 6.75,
+        "longUsd": 17333250.0,
+        "shortUsd": 239282416.03,
+        "netUsd": -221949166.03,
+        "accounts": {
+          "long": 4,
+          "short": 13,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792713600000,
+      "iso": "2026-10-23T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.67,
+        "longUsd": 7824496.31,
+        "shortUsd": 285699249.3,
+        "netUsd": -277874752.99,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.67,
+        "longUsd": 7824496.31,
+        "shortUsd": 285699249.3,
+        "netUsd": -277874752.99,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792800000000,
+      "iso": "2026-10-24T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.79,
+        "longUsd": 15324904.92,
+        "shortUsd": 304750595.02,
+        "netUsd": -289425690.1,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.79,
+        "longUsd": 15324904.92,
+        "shortUsd": 304750595.02,
+        "netUsd": -289425690.1,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792886400000,
+      "iso": "2026-10-25T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 10.95,
+        "longUsd": 29449790.06,
+        "shortUsd": 239381151.34,
+        "netUsd": -209931361.28,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 10.95,
+        "longUsd": 29449790.06,
+        "shortUsd": 239381151.34,
+        "netUsd": -209931361.28,
+        "accounts": {
+          "long": 4,
+          "short": 10,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1792972800000,
+      "iso": "2026-10-26T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 11.96,
+        "longUsd": 34930544.58,
+        "shortUsd": 257054648.14,
+        "netUsd": -222124103.57,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 11.96,
+        "longUsd": 34930544.58,
+        "shortUsd": 257054648.14,
+        "netUsd": -222124103.57,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793059200000,
+      "iso": "2026-10-27T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 8.79,
+        "longUsd": 25388839.71,
+        "shortUsd": 263568743.76,
+        "netUsd": -238179904.05,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 8.79,
+        "longUsd": 25388839.71,
+        "shortUsd": 263568743.76,
+        "netUsd": -238179904.05,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793145600000,
+      "iso": "2026-10-28T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 5.84,
+        "longUsd": 17340660.94,
+        "shortUsd": 279484711.02,
+        "netUsd": -262144050.08,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 5.84,
+        "longUsd": 17340660.94,
+        "shortUsd": 279484711.02,
+        "netUsd": -262144050.08,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793232000000,
+      "iso": "2026-10-29T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.95,
+        "longUsd": 15419225.41,
+        "shortUsd": 296380939.72,
+        "netUsd": -280961714.31,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.95,
+        "longUsd": 15419225.41,
+        "shortUsd": 296380939.72,
+        "netUsd": -280961714.31,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793318400000,
+      "iso": "2026-10-30T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.27,
+        "longUsd": 12876060.71,
+        "shortUsd": 288685021.48,
+        "netUsd": -275808960.77,
+        "accounts": {
+          "long": 3,
+          "short": 13,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.27,
+        "longUsd": 12876060.71,
+        "shortUsd": 288685021.48,
+        "netUsd": -275808960.77,
+        "accounts": {
+          "long": 3,
+          "short": 13,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793404800000,
+      "iso": "2026-10-31T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 3.24,
+        "longUsd": 10957394.91,
+        "shortUsd": 326864112.65,
+        "netUsd": -315906717.74,
+        "accounts": {
+          "long": 3,
+          "short": 14,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 3.24,
+        "longUsd": 10957394.91,
+        "shortUsd": 326864112.65,
+        "netUsd": -315906717.74,
+        "accounts": {
+          "long": 3,
+          "short": 14,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793491200000,
+      "iso": "2026-11-01T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 3.7,
+        "longUsd": 12303389.17,
+        "shortUsd": 320425583.6,
+        "netUsd": -308122194.43,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 3.7,
+        "longUsd": 12303389.17,
+        "shortUsd": 320425583.6,
+        "netUsd": -308122194.43,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793577600000,
+      "iso": "2026-11-02T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 4.48,
+        "longUsd": 13879281.53,
+        "shortUsd": 296119303.31,
+        "netUsd": -282240021.78,
+        "accounts": {
+          "long": 3,
+          "short": 14,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 4.48,
+        "longUsd": 13879281.53,
+        "shortUsd": 296119303.31,
+        "netUsd": -282240021.78,
+        "accounts": {
+          "long": 3,
+          "short": 14,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793664000000,
+      "iso": "2026-11-03T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 9.93,
+        "longUsd": 29690551.96,
+        "shortUsd": 269370227.5,
+        "netUsd": -239679675.55,
+        "accounts": {
+          "long": 5,
+          "short": 12,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 9.93,
+        "longUsd": 29690551.96,
+        "shortUsd": 269370227.5,
+        "netUsd": -239679675.55,
+        "accounts": {
+          "long": 5,
+          "short": 12,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793750400000,
+      "iso": "2026-11-04T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 15.54,
+        "longUsd": 45448374.24,
+        "shortUsd": 246990727.29,
+        "netUsd": -201542353.05,
+        "accounts": {
+          "long": 7,
+          "short": 10,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 15.54,
+        "longUsd": 45448374.24,
+        "shortUsd": 246990727.29,
+        "netUsd": -201542353.05,
+        "accounts": {
+          "long": 7,
+          "short": 10,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793836800000,
+      "iso": "2026-11-05T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 5.19,
+        "longUsd": 13947357.66,
+        "shortUsd": 254596480.67,
+        "netUsd": -240649123.01,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 5.19,
+        "longUsd": 13947357.66,
+        "shortUsd": 254596480.67,
+        "netUsd": -240649123.01,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1793923200000,
+      "iso": "2026-11-06T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.76,
+        "longUsd": 8769314.37,
+        "shortUsd": 309269986.84,
+        "netUsd": -300500672.47,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.76,
+        "longUsd": 8769314.37,
+        "shortUsd": 309269986.84,
+        "netUsd": -300500672.47,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794009600000,
+      "iso": "2026-11-07T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 3.75,
+        "longUsd": 12124452.53,
+        "shortUsd": 310833037.5,
+        "netUsd": -298708584.97,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 3.75,
+        "longUsd": 12124452.53,
+        "shortUsd": 310833037.5,
+        "netUsd": -298708584.97,
+        "accounts": {
+          "long": 3,
+          "short": 12,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794096000000,
+      "iso": "2026-11-08T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.9,
+        "longUsd": 9788616.08,
+        "shortUsd": 327902305.16,
+        "netUsd": -318113689.08,
+        "accounts": {
+          "long": 2,
+          "short": 14,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.9,
+        "longUsd": 9788616.08,
+        "shortUsd": 327902305.16,
+        "netUsd": -318113689.08,
+        "accounts": {
+          "long": 2,
+          "short": 14,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794182400000,
+      "iso": "2026-11-09T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 2.74,
+        "longUsd": 8171686.43,
+        "shortUsd": 290374901.9,
+        "netUsd": -282203215.48,
+        "accounts": {
+          "long": 2,
+          "short": 14,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 2.74,
+        "longUsd": 8171686.43,
+        "shortUsd": 290374901.9,
+        "netUsd": -282203215.48,
+        "accounts": {
+          "long": 2,
+          "short": 14,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794268800000,
+      "iso": "2026-11-10T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 3.39,
+        "longUsd": 9857201.22,
+        "shortUsd": 281144791.76,
+        "netUsd": -271287590.54,
+        "accounts": {
+          "long": 3,
+          "short": 13,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 3.39,
+        "longUsd": 9857201.22,
+        "shortUsd": 281144791.76,
+        "netUsd": -271287590.54,
+        "accounts": {
+          "long": 3,
+          "short": 13,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794355200000,
+      "iso": "2026-11-11T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 5.3,
+        "longUsd": 15025217.17,
+        "shortUsd": 268574925.56,
+        "netUsd": -253549708.39,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 5.3,
+        "longUsd": 15025217.17,
+        "shortUsd": 268574925.56,
+        "netUsd": -253549708.39,
+        "accounts": {
+          "long": 4,
+          "short": 12,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794441600000,
+      "iso": "2026-11-12T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 10.01,
+        "longUsd": 27588850.68,
+        "shortUsd": 247908889.21,
+        "netUsd": -220320038.53,
+        "accounts": {
+          "long": 5,
+          "short": 12,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 10.01,
+        "longUsd": 27588850.68,
+        "shortUsd": 247908889.21,
+        "netUsd": -220320038.53,
+        "accounts": {
+          "long": 5,
+          "short": 12,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794528000000,
+      "iso": "2026-11-13T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 6.5,
+        "longUsd": 16122526.4,
+        "shortUsd": 231761359.6,
+        "netUsd": -215638833.2,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 6.5,
+        "longUsd": 16122526.4,
+        "shortUsd": 231761359.6,
+        "netUsd": -215638833.2,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794614400000,
+      "iso": "2026-11-14T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 9.21,
+        "longUsd": 25170748.65,
+        "shortUsd": 247982515.56,
+        "netUsd": -222811766.91,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 9.21,
+        "longUsd": 25170748.65,
+        "shortUsd": 247982515.56,
+        "netUsd": -222811766.91,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794700800000,
+      "iso": "2026-11-15T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 13.52,
+        "longUsd": 42221970.42,
+        "shortUsd": 269978088.97,
+        "netUsd": -227756118.55,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 13.52,
+        "longUsd": 42221970.42,
+        "shortUsd": 269978088.97,
+        "netUsd": -227756118.55,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794787200000,
+      "iso": "2026-11-16T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 15.95,
+        "longUsd": 50362303.91,
+        "shortUsd": 265450466.63,
+        "netUsd": -215088162.72,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 15.95,
+        "longUsd": 50362303.91,
+        "shortUsd": 265450466.63,
+        "netUsd": -215088162.72,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794873600000,
+      "iso": "2026-11-17T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 16.14,
+        "longUsd": 51426214.44,
+        "shortUsd": 267124330.4,
+        "netUsd": -215698115.97,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 16.14,
+        "longUsd": 51426214.44,
+        "shortUsd": 267124330.4,
+        "netUsd": -215698115.97,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1794960000000,
+      "iso": "2026-11-18T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 15.71,
+        "longUsd": 52898532.58,
+        "shortUsd": 283924186.99,
+        "netUsd": -231025654.41,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 15.71,
+        "longUsd": 52898532.58,
+        "shortUsd": 283924186.99,
+        "netUsd": -231025654.41,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1795046400000,
+      "iso": "2026-11-19T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 16.81,
+        "longUsd": 54492652.0,
+        "shortUsd": 269629217.36,
+        "netUsd": -215136565.36,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 16.81,
+        "longUsd": 54492652.0,
+        "shortUsd": 269629217.36,
+        "netUsd": -215136565.36,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1795132800000,
+      "iso": "2026-11-20T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 20.8,
+        "longUsd": 62240869.73,
+        "shortUsd": 237030091.61,
+        "netUsd": -174789221.89,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 20.8,
+        "longUsd": 62240869.73,
+        "shortUsd": 237030091.61,
+        "netUsd": -174789221.89,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1795219200000,
+      "iso": "2026-11-21T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 28.12,
+        "longUsd": 97174957.22,
+        "shortUsd": 248343329.52,
+        "netUsd": -151168372.3,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 28.12,
+        "longUsd": 97174957.22,
+        "shortUsd": 248343329.52,
+        "netUsd": -151168372.3,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1795305600000,
+      "iso": "2026-11-22T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 30.01,
+        "longUsd": 107673614.2,
+        "shortUsd": 251136408.12,
+        "netUsd": -143462793.92,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 30.01,
+        "longUsd": 107673614.2,
+        "shortUsd": 251136408.12,
+        "netUsd": -143462793.92,
+        "accounts": {
+          "long": 6,
+          "short": 12,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
+      "ts": 1795392000000,
+      "iso": "2026-11-23T00:00:00.000Z",
+      "btcEth": {
+        "netLongPct": 29.25,
+        "longUsd": 103234568.66,
+        "shortUsd": 249648003.89,
+        "netUsd": -146413435.22,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 29.25,
+        "longUsd": 103234568.66,
+        "shortUsd": 249648003.89,
+        "netUsd": -146413435.22,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "src": "funding-daily"
+    },
+    {
       "ts": 1795408056165,
       "iso": "2026-11-23T04:27:36.165Z",
       "btcEth": {
@@ -13082,5 +16022,10 @@
       }
     }
   ],
-  "count": 384
+  "count": 468,
+  "history": {
+    "before": 1788220800000,
+    "method": "hyperliquid userFunding szi (BTC, 일별 정산) × BTC 1h 시가",
+    "granularity": "1d"
+  }
 }
