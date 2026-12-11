@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T23:47:40.101Z",
+  "updated": "2026-12-11T00:47:44.543Z",
   "wallets": [
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
     "0x7fdafde5cfb5465924316eced2d3715494c517d1",
@@ -23,7 +23,7 @@
     "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
     "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe"
   ],
-  "scope": "BTC·ETH",
+  "scope": "BTC",
   "snapshots": [
     {
       "ts": 1795408056165,
@@ -13046,7 +13046,41 @@
           "total": 20
         }
       }
+    },
+    {
+      "ts": 1796950064543,
+      "iso": "2026-12-11T00:47:44.543Z",
+      "btcEth": {
+        "netLongPct": 9.28,
+        "longUsd": 14831302.97,
+        "shortUsd": 144923151.86,
+        "netUsd": -130091848.89,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 9.28,
+        "longUsd": 14831302.97,
+        "shortUsd": 144923151.86,
+        "netUsd": -130091848.89,
+        "accounts": {
+          "long": 5,
+          "short": 11,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      }
     }
   ],
-  "count": 383
+  "count": 384
 }
