@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a0d12" />
 <link rel="preconnect" href="https://unpkg.com" crossorigin />
 <link rel="preconnect" href="https://api.hyperliquid.xyz" crossorigin />
-<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC·ETH 포지션과 BTC 롱 비율·순포지션 차트를 5초마다 갱신하는 대시보드입니다." />
+<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC 포지션과 BTC 롱 비율·순포지션 차트를 5초마다 갱신하는 대시보드입니다." />
 <title>고래 포지션 모니터 · 하이퍼리퀴드 실시간</title>
 <style>
   :root{
@@ -295,7 +295,7 @@
   .foot-more ul{margin:9px 0 0;padding-left:15px;display:grid;gap:5px;font-size:11px;line-height:1.65}
   .foot-more li b{color:var(--muted)}
 
-  /* ── 빈 지갑 숨김 토글 · BTC·ETH 비중 배지 ──────── */
+  /* ── 빈 지갑 숨김 토글 · BTC 비중 배지 ──────── */
   .sec-head .toggle{margin-left:auto}
   .btn.toggle[aria-pressed="true"]{
     background:rgba(91,140,255,.16);border-color:rgba(91,140,255,.5);color:#cfe0ff;
@@ -943,7 +943,7 @@
       <div class="logo">🐋</div>
       <div>
         <h1>고래 포지션 모니터</h1>
-        <p>하이퍼리퀴드 고래 20곳 · BTC·ETH 실시간</p>
+        <p>하이퍼리퀴드 고래 20곳 · BTC 실시간</p>
       </div>
     </div>
     <div class="top-actions">
@@ -980,7 +980,7 @@
     <div class="stat panel">
       <div class="k">총 미실현 손익</div>
       <div class="v" id="sumPnl">—</div>
-      <div class="s" id="sumPnlSub">BTC·ETH 포지션 합산</div>
+      <div class="s" id="sumPnlSub">BTC 포지션 합산</div>
     </div>
   </section>
 
@@ -1098,14 +1098,14 @@
       <div class="bias-note" id="biasAccNote">롱 보유 — · 숟 보유 —</div>
     </div>
 
-    <div class="bias-foot">BTC·ETH 노출 비중 <i id="biasScope">—</i></div>
+    <div class="bias-foot">BTC 노출 비중 <i id="biasScope">—</i></div>
   </div>
 
   <!-- 포지션 변동 로그 -->
-  <section class="panel events compact" id="evtPanel" aria-label="BTC·ETH 포지션 변동 로그">
+  <section class="panel events compact" id="evtPanel" aria-label="BTC 포지션 변동 로그">
     <div class="evt-panel-head">
       <h3>포지션 변동 로그</h3>
-      <span id="evtSub">직전 갱신 대비 · BTC·ETH</span>
+      <span id="evtSub">직전 갱신 대비 · BTC</span>
     </div>
     <div class="evt-list" id="evtList">
       <div class="empty">아직 기록된 변동이 없습니다.</div>
@@ -1118,10 +1118,10 @@
     </aside>
   </div><!-- /dash-main -->
 
-  <!-- 코인별 집계 -->
+  <!-- BTC 집계 -->
   <div class="sec-head">
-    <h2>코인별 롱 · 숏 집계</h2>
-    <span id="coinSub">BTC·ETH 고래 합산</span>
+    <h2>BTC 롱 · 숏 집계</h2>
+    <span id="coinSub">BTC 고래 합산 · 포지션 사이즈(익스포저) 기준</span>
   </div>
   <div class="panel coins" id="coinList">
     <div class="empty">데이터를 불러오는 중입니다…</div>
@@ -1136,7 +1136,7 @@
     </div>
     <span id="whaleSub"></span>
     <button class="btn small toggle" id="hideEmptyBtn" type="button" aria-pressed="true"
-      title="BTC·ETH 포지션이 0개인 지갑 카드를 숨깁니다">빈 지갑 숨기기</button>
+      title="BTC 포지션이 0개인 지갑 카드를 숨깁니다">빈 지갑 숨기기</button>
   </div>
 
   <div id="whaleView">
@@ -1189,8 +1189,8 @@
       <ul>
         <li><b>지표</b> BTC 롱 비율 = 고래들의 BTC 롱 포지션 평가액 ÷ (롱 + 숏). 1시간 스냅샷도 BTC 기준입니다.</li>
         <li><b>순포지션</b> BTC 순포지션 = (롱 평가액 − 숏 평가액) ÷ 해당 시각 BTC 가격. <b>메인 일별 선</b>은 bykaranteli.com의 <a href="https://bykaranteli.com/data" target="_blank" rel="noopener">Hyperliquid whales daily</a>(2026-09-02~)에서 BTC 행만 받아 그날 BTC 일봉 종가로 나눈 BTC 수량입니다(대형 계좌 전체 기준, 2026-11-21에 계좌 범위 확대로 수준이 한 단계 올라감). <b>원형 인셋과 ‘현재 1h’</b>는 이 대시보드가 기록하는 지갑 20곳 1시간 값(체결 복원·스냅샷)의 4시간 이동평균입니다. 오른쪽 축은 BTC 가격(일봉 종가)입니다.</li>
-        <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC·ETH 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
-        <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC·ETH 순노출 부호).</li>
+        <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
+        <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC 순노출 부호).</li>
         <li><b>차트</b> 캔들은 1m 약 3.5일 · 5m 약 17일 · 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
         <li><b>1시간 스냅샷</b> GitHub Actions가 매시 정각 <code>data/snapshots.json</code>에 지갑 20곳의 BTC 롱/숏 노출을 기록하면, 대시보드가 복원이 닿지 않는 구간을 그 값으로 채웁니다.</li>
         <li><b>상세</b> 카드를 누르면 누적 손익 곡선(전체·30일·7일·24시간) · 리더보드 누적 손익 순위 · 포지션 상세 · 최근 체결 60건이 열립니다.</li>
@@ -1336,11 +1336,11 @@
   /* 대표 스윙 5곳 조회 상태 — 카드 렌더는 이 값만 봅니다(20곳 집계와 분리) */
   var SW = { cache: {}, at: 0, loading: false, ttl: 30000, gap: 500 };
 
-  /* 빈 지갑(BTC·ETH 포지션 0개) 숨김 — 기본 켜짐 */
+  /* 빈 지갑(BTC 포지션 0개) 숨김 — 기본 켜짐 */
   var HIDE_KEY = "hl_whale_hide_empty_v1";
   var hideEmpty = loadHideEmpty();
 
-  /* 포지션 변동 로그 — 직전 스냅샷과 비교해 BTC·ETH 변동만 기록 */
+  /* 포지션 변동 로그 — 직전 스냅샷과 비교해 BTC 변동만 기록 */
   var EVT_KEY = "hl_whale_pos_events_v1";
   var EVT_LABEL = { open: "신규 진입", add: "증액", reduce: "축소", close: "청산" };
   var EVT_MAX = 200;          // 보관 상한
@@ -1349,10 +1349,10 @@
   var EVT_GAP_MS = 600000;    // 10분 이상 비우면 그 시점 값을 새 기준선으로
   var EV = loadEvents();
 
-  /* ── 표시 범위: BTC·ETH 포지션만 ──
+  /* ── 표시 범위: BTC 포지션만 ──
      포지션 표·요약·코인 집계·차트 지표가 모두 이 범위를 따릅니다. */
-  var SCOPE_COINS = ["BTC", "ETH"];
-  var SCOPE_TEXT = "BTC·ETH";
+  var SCOPE_COINS = ["BTC"];
+  var SCOPE_TEXT = "BTC";
   function inScope(coin) {
     return SCOPE_COINS.indexOf(String(coin || "").toUpperCase()) !== -1;
   }
@@ -1536,7 +1536,7 @@
       if (!d || typeof d !== "object") return st;
       if (Array.isArray(d.ev)) {
         st.events = d.ev.filter(function (e) {
-          return e && (e.coin === "BTC" || e.coin === "ETH") && EVT_LABEL[e.type] &&
+          return e && e.coin === "BTC" && EVT_LABEL[e.type] &&
             (e.side === "long" || e.side === "short") && /^0x[a-fA-F0-9]{40}$/.test(String(e.addr || "")) &&
             isFinite(e.t) && isFinite(e.dSize);
         }).slice(0, EVT_MAX);
@@ -1594,7 +1594,7 @@
     return num(v);
   }
 
-  /* scopeOnly=true → BTC·ETH 만, false → 지갑의 모든 포지션(비중 계산용) */
+  /* scopeOnly=true → BTC 만, false → 지갑의 모든 포지션(비중 계산용) */
   function parsePositions(state, scopeOnly) {
     var arr = (state && state.assetPositions) || [];
     var out = [];
@@ -1602,7 +1602,7 @@
       var item = arr[i] || {};
       var p = item.position || item;
       if (!p || !p.coin) continue;
-      if (scopeOnly && !inScope(p.coin)) continue;      // BTC·ETH 외 코인 포지션 제외
+      if (scopeOnly && !inScope(p.coin)) continue;      // BTC 외 코인 포지션 제외
       var size = num(p.szi);
       if (size === 0) continue;
       var isLong = size > 0;
@@ -1637,7 +1637,7 @@
     var arr = (state && state.assetPositions) || [];
     for (var i = 0; i < arr.length; i++) {
       var p = (arr[i] && arr[i].position) || arr[i] || {};
-      if (!inScope(p.coin)) continue;      // BTC·ETH 외 코인 제외
+      if (!inScope(p.coin)) continue;      // BTC 외 코인 제외
       t += num(p.unrealizedPnl);
     }
     return t;
@@ -1823,7 +1823,7 @@
     if (EV.events.length > EVT_MAX) EV.events.length = EVT_MAX;
   }
 
-  /* 매 갱신마다 현재 BTC·ETH 포지션을 직전 기준선과 비교해 변동을 기록합니다. */
+  /* 매 갱신마다 현재 BTC 포지션을 직전 기준선과 비교해 변동을 기록합니다. */
   function trackChanges() {
     var now = Date.now();
     var next = {}, any = false;
@@ -1984,10 +1984,10 @@
       if (filterSide === "short" && c.short <= 0) return false;
       return true;
     });
-    el.coinSub.textContent = SCOPE_TEXT + " 고래 합산 · 막대는 포지션 사이즈(익스포저) 기준 · " + list.length + "개 코인" +
+    el.coinSub.textContent = SCOPE_TEXT + " 고래 합산 · 막대는 포지션 사이즈(익스포저) 기준" +
       (filterCoin ? " · “" + filterCoin + "” 필터" : "");
     if (!list.length) {
-      el.coinList.innerHTML = '<div class="empty">조건에 맞는 코인이 없습니다.</div>';
+      el.coinList.innerHTML = '<div class="empty">조건에 맞는 BTC 포지션이 없습니다.</div>';
       return;
     }
     var top = list.slice(0, 40);
@@ -2137,7 +2137,7 @@
       }
 
       var ps = positionsOf(d.state);
-      /* BTC·ETH 포지션이 0개면 카드만 숨김 — 요약·차트 집계는 그대로 둔다 */
+      /* BTC 포지션이 0개면 카드만 숨김 — 요약·차트 집계는 그대로 둔다 */
       if (hideEmpty && !ps.length) { hidden++; return ""; }
       visible++;
 
@@ -2160,14 +2160,14 @@
         '<div class="ws"><div class="k">계좌가치</div><div class="v">' + fmtUsd(accVal, { compact: true }) + "</div></div>" +
         '<div class="ws"><div class="k">미실현 손익</div><div class="v ' + (upnl > 0 ? "pos" : upnl < 0 ? "neg" : "") + '">' +
         fmtUsd(upnl, { signed: true, compact: true }) + "</div></div>" +
-        '<div class="ws"><div class="k">BTC·ETH / 전체</div><div class="v">' + ps.length + "/" + allPs.length + "</div></div>" +
+        '<div class="ws"><div class="k">BTC / 전체</div><div class="v">' + ps.length + "/" + allPs.length + "</div></div>" +
         '<span class="open-hint" aria-hidden="true">상세 →</span>' +
         "</div></div>";
 
-      /* 카드 한 줄 요약: BTC·ETH 개수 · 다른 코인 수 · 노출 비중 */
+      /* 카드 한 줄 요약: BTC 개수 · 다른 코인 수 · 노출 비중 */
       var scopeLine =
         '<div class="whale-scope-line">' +
-        '<span>' + (others > 0 ? "다른 코인 <b>" + others + "</b>개" : "BTC·ETH 전용") + "</span>" +
+        '<span>' + (others > 0 ? "다른 코인 <b>" + others + "</b>개" : "BTC 전용") + "</span>" +
         '<span class="pct">노출 <b>' + share.toFixed(1) + '%</b></span>' +
         "</div>";
 
@@ -2205,7 +2205,7 @@
     }).join("");
 
     if (html) el.whaleList.innerHTML = html;
-    else if (hidden) el.whaleList.innerHTML = '<div class="panel empty">BTC·ETH 포지션이 있는 지갑이 없습니다. 빈 지갑 ' + hidden + '곳을 숨겼습니다.</div>';
+    else if (hidden) el.whaleList.innerHTML = '<div class="panel empty">BTC 포지션이 있는 지갑이 없습니다. 빈 지갑 ' + hidden + '곳을 숨겼습니다.</div>';
     else el.whaleList.innerHTML = '<div class="panel empty">추적 중인 지갑이 없습니다. 위에서 지갑을 추가해 주세요.</div>';
 
     var sub = wallets.length + "곳";
@@ -2306,7 +2306,7 @@
       '<span>' + (list.length ? "최근 " + list.length + "건 · userFills" : "userFills") + '</span>' +
       '<div class="wm-tabs wf-tabs" role="group" aria-label="체결 코인 필터">' +
       '<button type="button" data-wf="all" aria-pressed="' + (st && st.filter === "btceth" ? "false" : "true") + '">전체 코인</button>' +
-      '<button type="button" data-wf="btceth" aria-pressed="' + (st && st.filter === "btceth" ? "true" : "false") + '">BTC·ETH만</button>' +
+      '<button type="button" data-wf="btceth" aria-pressed="' + (st && st.filter === "btceth" ? "true" : "false") + '">BTC만</button>' +
       "</div></div>";
 
     if (!st || (st.loading && !list.length)) {
@@ -2502,7 +2502,7 @@
     var ms = ok ? ((d.state && d.state.marginSummary) || {}) : {};
     var accVal = ok ? num(ms.accountValue) : null;
     /* 스윙 카드의 미실현 손익은 전체 코인 합계라, 같은 상세 창에서도 숫자가 어긋나지 않게 맞춥니다.
-       (20곳 고래는 지금처럼 BTC·ETH 범위 그대로입니다.) */
+       (20곳 고래는 지금처럼 BTC 범위 그대로입니다.) */
     var upnl = ok ? (swOnly ? swingPnl(d) : sumUnrealized(d.state)) : null;
     var wd = ok ? num(d.state.withdrawable) : null;
     var ri = rankInfo(addr);
@@ -2851,7 +2851,7 @@
     });
   }
 
-  /* 스윙 카드에서 상세 창을 열 때, BTC·ETH 포지션이 없는 지갑(예: AAVE만 보유)은
+  /* 스윙 카드에서 상세 창을 열 때, BTC 포지션이 없는 지갑(예: AAVE만 보유)은
      '다른 코인 포지션'을 펼친 상태로 열어 전체 포지션이 바로 보이게 합니다. */
   function swingOpen(addr) {
     var d = cache[addr];
@@ -3180,7 +3180,7 @@
 
   /* ───────────── BTC 차트 + 고래 롱/숏 지표 ───────────── */
   var LWC_SRC = "https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js";
-  var HIST_KEY = "hl_whale_chart_hist_v2";   // v2: BTC·ETH만 집계한 스냅샷(구버전 전체 코인 값과 섞지 않음)
+  var HIST_KEY = "hl_whale_chart_hist_v2";   // v2: 범위 코인(BTC)만 집계한 스냅샷(구버전 전체 코인 값과 섞지 않음)
   var HIST_MAX = 3000;
   var FILL_TTL = 10 * 60 * 1000;      // 체결 사슬 조회는 10분 캐시
   var FILL_PAGE = 2000;               // userFills / userFillsByTime 1회 최대 2,000건
@@ -3215,9 +3215,9 @@
   var CH = {
     ready: false, loading: false, candleBusy: false,
     tf: "1h", mode: "btc",
-    candles: [], eth: [], points: [], snap: [], ratioVals: [],
+    candles: [], points: [], snap: [], ratioVals: [],
     fills: {},                       // address -> { idx, coinList, coveredFrom, count, pages, capped, at }
-    candleByTime: {}, ratioByTime: {}, ethByTime: {}, ethTimes: [], ethClose: [],
+    candleByTime: {}, ratioByTime: {},
     fitted: false, fitting: false, userMoved: false, linking: false, xlink: false, seq: 0, progress: null, progressPage: 0,
     lastSave: 0, booted: false, reason: ""
   };
@@ -3536,7 +3536,7 @@
     for (var i = 0; i < arr.length; i++) {
       var p = (arr[i] && arr[i].position) || arr[i] || {};
       var s = num(p.szi);
-      if (s && p.coin && inScope(p.coin)) out[p.coin] = s;   // BTC·ETH만 복원 대상
+      if (s && p.coin && inScope(p.coin)) out[p.coin] = s;   // BTC만 복원 대상
     }
     return out;
   }
@@ -3571,14 +3571,7 @@
      - 지갑별로 체결 사슬이 이어지는 시점(coveredFrom) 이전은 ‘모르는 구간’이므로
        현재 포지션을 그대로 끌어다 쓰지 않고 집계에서 뺍니다(추정값을 실데이터처럼 그리지 않음).
      - 그 시점에 몇 곳이 실제로 반영됐는지를 cov로 같이 내려 화면에 표시합니다.
-     - ETH 노출은 그 시점 ETH 종가로 평가해야 과거 비중이 왜곡되지 않습니다. */
-  function ethPxAt(t) {
-    var times = CH.ethTimes;
-    if (!times || !times.length) return 0;
-    var i = ub(times, t);
-    if (i > 0) return CH.ethClose[i - 1] || 0;
-    return CH.ethClose[0] || 0;
-  }
+     - BTC만 집계하므로 노출 평가는 그 시점 BTC 캔들 종가로 통일합니다. */
 
   function computePoints(candles, mode) {
     var plan = [], w, k, totalW = 0;
@@ -3592,7 +3585,7 @@
       if (mode === "btc") {
         coins = ["BTC"];
       } else {
-        coins = rec.coinList.filter(inScope);      // 전체 모드 = BTC·ETH 합산
+        coins = rec.coinList.filter(inScope);      // 전체 모드 = BTC 합산
         var have = {};
         for (k = 0; k < coins.length; k++) have[coins[k]] = 1;
         for (var c in szi) {
@@ -3609,7 +3602,6 @@
     for (var i = 0; i < candles.length; i++) {
       var t = candles[i].t;
       var pxB = parseFloat(candles[i].c) || 0;
-      var pxE = ethPxAt(t);
       var lng = 0, sht = 0, known = 0;
       for (var q = 0; q < plan.length; q++) {
         var P = plan[q];
@@ -3627,7 +3619,6 @@
           if (pos === null) pos = P.szi[coin] || 0;     // 사슬이 지금까지 이어지므로 현재값이 정확
           if (!pos) continue;
           if (coin === "BTC") px = pxB;
-          else if (pxE) px = pxE;
           else if (!px) px = markOf(coin);
           if (!px) continue;
           var v = Math.abs(pos) * px;
@@ -3940,22 +3931,11 @@
     chel.foot.textContent = "BTC 캔들과 고래 체결 내역을 불러오는 중입니다…";
 
     Promise.all([
-      fetchCandles("BTC", tf.interval),
-      /* 지표가 BTC 전용이므로 ETH 캔들은 받지 않습니다(요청 1회 절약) */
-      CH.mode === "all" ? fetchCandles("ETH", tf.interval).catch(function () { return []; }) : Promise.resolve([])
+      fetchCandles("BTC", tf.interval)
     ]).then(function (res) {
       if (seq !== CH.seq) return null;
       CH.candles = res[0] || [];
       if (!CH.candles.length) throw new Error("캔들 응답이 비어 있습니다");
-      CH.eth = res[1] || [];
-      CH.ethTimes = []; CH.ethClose = []; CH.ethByTime = {};
-      for (var i = 0; i < CH.eth.length; i++) {
-        var e = CH.eth[i];
-        var cpx = parseFloat(e.c) || 0;
-        CH.ethTimes.push(e.t);
-        CH.ethClose.push(cpx);
-        CH.ethByTime[e.t] = cpx;
-      }
       CH.points = buildPoints(tf.ms);
       draw(); updateLabels(); updateFoot();
       return ensureFills(seq);
