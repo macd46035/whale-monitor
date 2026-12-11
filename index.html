@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a0d12" />
 <link rel="preconnect" href="https://unpkg.com" crossorigin />
 <link rel="preconnect" href="https://api.hyperliquid.xyz" crossorigin />
-<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC 포지션과 BTC 롱 비율·순포지션 차트를 5초마다 갱신하는 대시보드입니다." />
+<meta name="description" content="하이퍼리퀴드 고래 20곳의 BTC 포지션과 BTC 롱·숏 순비율(0% 기준 ±)·순포지션 차트를 5초마다 갱신하는 대시보드입니다." />
 <title>고래 포지션 모니터 · 하이퍼리퀴드 실시간</title>
 <style>
   :root{
@@ -548,7 +548,7 @@
   .ch-foot b{color:var(--muted);font-weight:600}
   .ch-foot .warn{color:var(--warn)}
 
-  /* ── 차트 보기 탭 (BTC 롱 비율 ↔ BTC 순포지션) ─────── */
+  /* ── 차트 보기 탭 (BTC 롱·숏 순비율 ↔ BTC 순포지션) ─────── */
   .ctabs{
     display:flex;align-items:center;gap:4px;flex-wrap:wrap;
     padding:9px 14px 0;border-bottom:1px solid var(--line-soft);
@@ -989,9 +989,9 @@
 
   <!-- BTC 캔들 차트 + 고래 롱/숏 지표 -->
   <section class="panel chartpanel" id="chartPanel" data-vm="ratio" aria-label="BTC 차트와 고래 롱 숏 지표">
-    <!-- 보기 탭: BTC 롱 비율 ↔ BTC 순포지션 -->
+    <!-- 보기 탭: BTC 롱·숏 순비율 ↔ BTC 순포지션 -->
     <div class="ctabs" role="tablist" aria-label="차트 보기">
-      <button type="button" role="tab" id="ctabRatio" data-cv="ratio" aria-selected="true" aria-controls="priceChart">BTC 롱 비율</button>
+      <button type="button" role="tab" id="ctabRatio" data-cv="ratio" aria-selected="true" aria-controls="priceChart">BTC 롱·숏 순비율</button>
       <button type="button" role="tab" id="ctabNet" data-cv="net" aria-selected="false" aria-controls="netView">BTC 순포지션</button>
       <span class="ct-note">고래 20곳 · BTC 무기한</span>
     </div>
@@ -1023,7 +1023,7 @@
       <span class="pane-split-tip" id="indSplitTip" aria-hidden="true">지표 <b>216px</b></span>
     </div>
     <div class="ind-head" id="indHead">
-      <span class="ttl"><b id="indTitle">BTC 롱 비율</b></span>
+      <span class="ttl"><b id="indTitle">BTC 롱·숏 순비율</b></span>
       <span class="k">최근 <b id="indLast">—</b></span>
       <span class="k">순노출 <b id="indNet">—</b></span>
       <span class="cov" id="indCov">—</span>
@@ -1034,7 +1034,7 @@
     </div>
     <div class="ch-foot" id="chFoot">차트를 불러오는 중입니다…</div>
 
-    <!-- BTC 순포지션 (Net Position) — 롱 비율과 탭 전환 -->
+    <!-- BTC 순포지션 (Net Position) — 롱·숏 순비율과 탭 전환 -->
     <div id="netView" role="tabpanel" aria-labelledby="ctabNet" aria-label="Hyperliquid 고래 BTC 순포지션">
       <div class="net-head">
         <div class="nt">
@@ -1187,7 +1187,7 @@
     <details class="foot-more">
       <summary>계산 기준 · 한도 · 주의</summary>
       <ul>
-        <li><b>지표</b> BTC 롱 비율 = 고래들의 BTC 롱 포지션 평가액 ÷ (롱 + 숏). 1시간 스냅샷도 BTC 기준입니다.</li>
+        <li><b>지표</b> BTC 롱·숏 순비율 = (롱 평가액 − 숏 평가액) ÷ (롱 + 숏) × 100 (<b>-100% ~ +100%</b>). <b>0%</b>가 롱·숏 균형이고 <b>0% 위(+)는 초록(롱 우위)</b>, <b>0% 아래(−)는 빨강(숏 우위)</b>입니다. 롱 비율 50%를 0%로 옮긴 값이라, 기존 1시간 스냅샷·체결 복원 값도 화면에서 같은 기준으로 변환해 그립니다. 1시간 스냅샷도 BTC 기준입니다.</li>
         <li><b>순포지션</b> BTC 순포지션 = (롱 평가액 − 숏 평가액) ÷ 해당 시각 BTC 가격. <b>메인 일별 선</b>은 bykaranteli.com의 <a href="https://bykaranteli.com/data" target="_blank" rel="noopener">Hyperliquid whales daily</a>(2026-09-02~)에서 BTC 행만 받아 그날 BTC 일봉 종가로 나눈 BTC 수량입니다(대형 계좌 전체 기준, 2026-11-21에 계좌 범위 확대로 수준이 한 단계 올라감). <b>원형 인셋과 ‘현재 1h’</b>는 이 대시보드가 기록하는 지갑 20곳 1시간 값(체결 복원·스냅샷)의 4시간 이동평균입니다. 오른쪽 축은 BTC 가격(일봉 종가)입니다.</li>
         <li><b>표시 범위</b> 요약·코인 집계·차트 지표는 BTC 포지션만 집계합니다. 다른 코인은 개수와 노출 비중만 카드에 표시합니다.</li>
         <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC 순노출 부호).</li>
@@ -3222,7 +3222,7 @@
     lastSave: 0, booted: false, reason: ""
   };
 
-  var chChart = { top: null, bottom: null, candle: null, ratio: null, ratioPart: null };
+  var chChart = { top: null, bottom: null, candle: null, ratio: null, ratioPartPos: null, ratioPartNeg: null };
 
   /* ── 1시간 서버 스냅샷 (GitHub Actions → data/snapshots.json) ──
      체결 복원이 닿지 않는 구간을 '그 시각에 실제로 조회한 값'으로 채웁니다.
@@ -3255,7 +3255,24 @@
     });
   }
 
-  var IND_NAME = "BTC 롱 비율";
+  var IND_NAME = "BTC 롱·숏 순비율";
+
+  /* 지표 표시값: 내부·스냅샷의 롱 비율(0~100%)을 0% 기준 순비율(-100% ~ +100%)로 변환합니다.
+     (롱−숏) ÷ (롱+숏) × 100 = (롱비율 − 50) × 2. 데이터·스냅샷 스키마는 그대로 두고
+     화면에서 그릴 때만 변환하므로 과거 1시간 스냅샷·체결 복원 값과도 호환됩니다. */
+  function netRatio(r) {
+    if (r == null || !isFinite(r)) return null;
+    var v = (r - 50) * 2;
+    return v < -100 ? -100 : v > 100 ? 100 : v;
+  }
+  function netRatioTxt(v) {
+    if (v == null || !isFinite(v)) return "—";
+    return (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+  }
+  function netRatioFmt(v) {
+    if (!isFinite(v)) return "";
+    return (v > 0 ? "+" : "") + Number(v).toFixed(1) + "%";
+  }
   var chel = {
     priceChart: $("priceChart"), indChart: $("indChart"),
     price: $("chPrice"), chg: $("chChg"),
@@ -3541,7 +3558,7 @@
     return out;
   }
 
-  /* 현재 순간의 롱 비율·순노출 (clearinghouseState + allMids) */
+  /* 현재 순간의 롱 비율(내부 계산은 0~100%)·순노출 (clearinghouseState + allMids) */
   function currentSnapshot() {
     var allL = 0, allS = 0, bL = 0, bS = 0, ok = 0;
     wallets.forEach(function (w) {
@@ -3656,7 +3673,7 @@
   /* ── 렌더 ── */
   function draw() {
     if (!CH.ready) return;
-    var i, cd = [], full = [], part = [], firstCov = null, firstInPart = false;
+    var i, cd = [], full = [], partPos = [], partNeg = [], firstCov = null, firstInPart = false;
     CH.candleByTime = {};
     for (i = 0; i < CH.candles.length; i++) {
       var c = CH.candles[i];
@@ -3673,12 +3690,13 @@
     var bySec = {};
     for (i = 0; i < CH.points.length; i++) {
       var p = CH.points[i];
-      if (p.r == null || !isFinite(p.r)) continue;
+      var net = netRatio(p.r);                 // 0~100% 롱 비율 → -100% ~ +100% 순비율
+      if (net == null) continue;
       var sec = Math.floor(p.t / 1000);
-      var val = Math.round(p.r * 100) / 100;
+      var val = Math.round(net * 100) / 100;
       var isFull = !!(p.xf || (p.tot && p.cov >= p.tot));
       bySec[sec] = { v: val, full: isFull };
-      CH.ratioByTime[sec] = p.r;
+      CH.ratioByTime[sec] = net;
       CH.ratioVals.push({ t: sec, v: val, full: isFull });
       if (firstCov === null) { firstCov = sec; firstInPart = !isFull; }
     }
@@ -3692,13 +3710,22 @@
       var st = cd[i].time, hit = bySec[st];
       if (hit && hit.full) {
         full.push({ time: st, value: hit.v });
-        part.push({ time: st });
+        partPos.push({ time: st });
+        partNeg.push({ time: st });
       } else if (hit) {
+        /* 일부 지갑만 복원된 구간: 점선을 0% 부호에 따라 초록/빨강으로 나눠 그립니다 */
         full.push({ time: st });
-        part.push({ time: st, value: hit.v });
+        if (hit.v >= 0) {
+          partPos.push({ time: st, value: hit.v });
+          partNeg.push({ time: st });
+        } else {
+          partPos.push({ time: st });
+          partNeg.push({ time: st, value: hit.v });
+        }
       } else {
         full.push({ time: st });
-        part.push({ time: st });
+        partPos.push({ time: st });
+        partNeg.push({ time: st });
       }
     }
 
@@ -3711,14 +3738,21 @@
     CH.drawErr = "";
     try { chChart.candle.setData(cd); } catch (e) { CH.drawErr = "candle " + (e && e.message); }
     try { chChart.ratio.setData(full); } catch (e) { CH.drawErr += " | ratio " + (e && e.message); }
-    try { chChart.ratioPart.setData(part); } catch (e) { CH.drawErr += " | part " + (e && e.message); }
+    try { chChart.ratioPartPos.setData(partPos); } catch (e) { CH.drawErr += " | partPos " + (e && e.message); }
+    try { chChart.ratioPartNeg.setData(partNeg); } catch (e) { CH.drawErr += " | partNeg " + (e && e.message); }
 
     var markers = firstCov == null ? [] : [{
       time: firstCov, position: "aboveBar", color: "#8a97aa", shape: "arrowDown", text: "복원 시작"
     }];
     try {
       chChart.ratio.setMarkers(firstInPart ? [] : markers);
-      chChart.ratioPart.setMarkers(firstInPart ? markers : []);
+      var mkPos = [], mkNeg = [];
+      if (firstInPart && markers.length) {
+        var fv = (bySec[firstCov] && bySec[firstCov].v) || 0;
+        if (fv >= 0) mkPos = markers; else mkNeg = markers;
+      }
+      chChart.ratioPartPos.setMarkers(mkPos);
+      chChart.ratioPartNeg.setMarkers(mkNeg);
     } catch (e) {}
 
     if (!CH.fitted) {
@@ -3818,9 +3852,9 @@
       if (CH.points[i].r != null && isFinite(CH.points[i].r)) { last = CH.points[i]; break; }
     }
     chel.indTitle.textContent = IND_NAME;
-    var rTxt = last ? last.r.toFixed(1) + "%" : "—";
-    chel.indLast.textContent = rTxt;
-    chel.indLast.style.color = last ? (last.r >= 50 ? "var(--long)" : "var(--short)") : "";
+    var lastNet = last ? netRatio(last.r) : null;
+    chel.indLast.textContent = netRatioTxt(lastNet);
+    chel.indLast.style.color = lastNet == null ? "" : (lastNet > 0 ? "var(--long)" : lastNet < 0 ? "var(--short)" : "");
     var netTxt = last ? fmtUsd(last.net, { signed: true, compact: true }) : "—";
     chel.indNet.textContent = netTxt;
     chel.indNet.style.color = last ? (last.net >= 0 ? "var(--long)" : "var(--short)") : "";
@@ -4004,20 +4038,24 @@
     if (NET.on) netLive();   /* 순포지션 탭도 5초 갱신 */
   }
 
-  /* 지표(%) 세로축: 보이는 구간의 값에 맞춰 그리되, 변동이 작을 때 과장되지 않도록
-     최소 20%p 폭을 둡니다. (예전처럼 0~100 고정이면 17% 부근의 선이 바닥에 붙어
-     변화가 거의 보이지 않았습니다.) */
+  /* 지표(%) 세로축: 보이는 구간의 값에 맞추되 0% 기준선이 항상 화면에 들어오도록
+     범위에 0을 포함시키고(0 위 초록·아래 빨강이 함께 보이게), 변동이 작을 때
+     과장되지 않도록 최소 20%p 폭을 둡니다. */
   function pctAutoscale(original) {
     var res = null;
     try { res = original(); } catch (e) { res = null; }
     if (!res || !res.priceRange) return res;
     var lo = res.priceRange.minValue, hi = res.priceRange.maxValue;
     if (!isFinite(lo) || !isFinite(hi)) return res;
+    lo = Math.min(lo, 0);
+    hi = Math.max(hi, 0);
     var minSpan = 20, span = hi - lo;
+    var pad = span > 0 ? span * 0.06 : 1;
+    lo -= pad; hi += pad;
+    span = hi - lo;
     if (span < minSpan) {
-      var mid = (hi + lo) / 2;
-      lo = mid - minSpan / 2;
-      hi = mid + minSpan / 2;
+      var add = (minSpan - span) / 2;
+      lo -= add; hi += add;
     }
     var out = { priceRange: { minValue: lo, maxValue: hi } };
     if (res.margins) out.margins = res.margins;
@@ -4066,23 +4104,35 @@
       chChart.bottom = LWC.createChart(chel.indChart, mix(base, {
         rightPriceScale: { borderColor: "#1f2a3a", minimumWidth: 96, scaleMargins: { top: 0.2, bottom: 0.12 } }
       }));
-      chChart.ratio = chChart.bottom.addAreaSeries({
-        lineColor: "#5b8cff", lineWidth: 2,
-        topColor: "rgba(91,140,255,.30)", bottomColor: "rgba(91,140,255,.02)",
-        priceFormat: { type: "price", precision: 1, minMove: 0.1 },
+      /* 0% 기준 영역 차트 — 0 위(+ · 롱 우위)는 초록, 0 아래(− · 숏 우위)는 빨강 */
+      chChart.ratio = chChart.bottom.addBaselineSeries({
+        baseValue: { type: "price", price: 0 },
+        topLineColor: "#1fd48f", bottomLineColor: "#ff5c78",
+        topFillColor1: "rgba(31,212,143,.28)", topFillColor2: "rgba(31,212,143,.03)",
+        bottomFillColor1: "rgba(255,92,120,.03)", bottomFillColor2: "rgba(255,92,120,.28)",
+        lineWidth: 2, lineStyle: 0, lineType: 0,
+        baseLineVisible: true, baseLineWidth: 1, baseLineColor: "rgba(178,181,190,.55)", baseLineStyle: 2,
+        priceFormat: { type: "custom", formatter: netRatioFmt, minMove: 0.1 },
         autoscaleInfoProvider: pctAutoscale,
-        priceLineStyle: 2, priceLineColor: "rgba(91,140,255,.5)",
+        priceLineStyle: 2, priceLineColor: "rgba(138,151,170,.45)",
         priceLineVisible: true, lastValueVisible: true, crosshairMarkerVisible: true
       });
       chChart.ratio.createPriceLine({
-        price: 50, color: "rgba(138,151,170,.5)", lineWidth: 1, lineStyle: 2,
-        axisLabelVisible: true, title: "50%"
+        price: 0, color: "rgba(178,181,190,.55)", lineWidth: 1, lineStyle: 2,
+        axisLabelVisible: true, title: "0%"
       });
 
-      /* 일부 지갑만 복원된 구간 — 같은 축에 점선으로만 그립니다(면 채움 없음) */
-      chChart.ratioPart = chChart.bottom.addLineSeries({
-        color: "rgba(91,140,255,.45)", lineWidth: 1, lineStyle: 2,
-        priceFormat: { type: "price", precision: 1, minMove: 0.1 },
+      /* 일부 지갑만 복원된 구간 — 같은 축에 점선으로만 그리고(면 채움 없음),
+         0% 부호에 맞춰 초록(위)/빨강(아래) 두 계열로 나눠 그립니다. */
+      chChart.ratioPartPos = chChart.bottom.addLineSeries({
+        color: "rgba(31,212,143,.55)", lineWidth: 1, lineStyle: 2,
+        priceFormat: { type: "custom", formatter: netRatioFmt, minMove: 0.1 },
+        priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false,
+        autoscaleInfoProvider: pctAutoscale
+      });
+      chChart.ratioPartNeg = chChart.bottom.addLineSeries({
+        color: "rgba(255,92,120,.55)", lineWidth: 1, lineStyle: 2,
+        priceFormat: { type: "custom", formatter: netRatioFmt, minMove: 0.1 },
         priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false,
         autoscaleInfoProvider: pctAutoscale
       });
@@ -4435,7 +4485,8 @@
         span: indBarSpan(),
         candleData: chChart.candle ? chChart.candle.data().length : -1,
         ratioData: chChart.ratio ? chChart.ratio.data().length : -1,
-        partData: chChart.ratioPart ? chChart.ratioPart.data().length : -1,
+        partData: (chChart.ratioPartPos ? chChart.ratioPartPos.data().length : 0) +
+                  (chChart.ratioPartNeg ? chChart.ratioPartNeg.data().length : 0),
         topRange: chChart.top ? chChart.top.timeScale().getVisibleLogicalRange() : null,
         botRange: chChart.bottom ? chChart.bottom.timeScale().getVisibleLogicalRange() : null,
         botVisible: chChart.bottom ? chChart.bottom.timeScale().getVisibleRange() : null,
