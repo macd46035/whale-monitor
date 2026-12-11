@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""고래 모니터 1시간 스냅샷 — 하이퍼리퀴드 상위 고래 20곳의 BTC·ETH 롱/숏 노출을 기록합니다.
+"""고래 모니터 1시간 스냅샷 — 하이퍼리퀴드 상위 고래 20곳의 BTC 롱/숏 노출을 기록합니다.
 
 GitHub Actions(.github/workflows/snapshot.yml)가 매시 정각에 실행하고,
 결과를 data/snapshots.json 에 덧붙여 커밋합니다. 대시보드(index.html)는 이 파일을
@@ -28,7 +28,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 API_URL = "https://api.hyperliquid.xyz/info"
-SCOPE_COINS = ("BTC", "ETH")
+SCOPE_COINS = ("BTC",)
 DEDUPE_SEC = 30 * 60          # 같은 30분 창 안의 중복 스냅샷은 건너뜀
 MAX_ENTRIES = 10000           # 보관 상한 (1시간 간격 약 1년 1개월)
 SPACING_SEC = 0.35            # 지갑 사이 간격(429 예방)
@@ -162,7 +162,7 @@ def num(v) -> float:
 
 
 def exposures(state: dict) -> dict:
-    """BTC·ETH 포지션만 평가액 기준으로 집계합니다(index.html parsePositions 와 같은 규칙)."""
+    """BTC 포지션만 평가액 기준으로 집계합니다(index.html parsePositions 와 같은 규칙)."""
     long_usd = short_usd = 0.0
     btc_long = btc_short = 0.0
     for item in state.get("assetPositions") or []:
@@ -206,7 +206,7 @@ def block(long_usd: float, short_usd: float, acc: dict, ok: int, total: int) -> 
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="하이퍼리퀴드 고래 BTC·ETH 노출 1시간 스냅샷")
+    ap = argparse.ArgumentParser(description="하이퍼리퀴드 고래 BTC 노출 1시간 스냅샷")
     ap.add_argument("--dry-run", action="store_true", help="파일을 쓰지 않고 결과만 출력")
     ap.add_argument("--force", action="store_true", help="30분 중복 방지 창 무시")
     ap.add_argument("--out", default=None, help="출력 파일 경로(기본 data/snapshots.json)")
@@ -265,16 +265,17 @@ def main() -> int:
     entry = {
         "ts": ts,
         "iso": now.strftime("%Y-%m-%dT%H:%M:%S.") + f"{ts % 1000:03d}Z",
+        # btcEth 는 예전 스키마 호환용 필드입니다. 범위가 BTC 뿐이라 btc 와 같은 값이 들어갑니다.
         "btcEth": block(long_usd, short_usd, acc, ok, total),
         "btc": block(btc_long, btc_short, acc, ok, total),
     }
 
-    log(f"[snapshot] {entry['iso']} · BTC·ETH 롱 {entry['btcEth']['netLongPct']}% "
-        f"(롱 ${long_usd:,.0f} / 숏 ${short_usd:,.0f}) · 커버리지 {ok}/{total}"
+    log(f"[snapshot] {entry['iso']} · BTC 롱 {entry['btc']['netLongPct']}% "
+        f"(롱 ${btc_long:,.0f} / 숏 ${btc_short:,.0f}) · 커버리지 {ok}/{total}"
         + (f" · 실패 {len(failed)}곳" if failed else ""))
 
     doc = {"version": 1, "updated": entry["iso"], "wallets": wallets,
-           "scope": "BTC·ETH", "snapshots": []}
+           "scope": "BTC", "snapshots": []}
     if os.path.isfile(out_path):
         try:
             with open(out_path, encoding="utf-8") as f:
@@ -285,7 +286,7 @@ def main() -> int:
                 doc.update({k: v for k, v in old.items() if k not in ("snapshots",)})
                 doc["snapshots"] = old.get("snapshots") or []
                 doc["version"] = 1
-                doc["scope"] = "BTC·ETH"
+                doc["scope"] = "BTC"
                 # 이번 실행의 지갑 목록과 파일에 적힌 목록을 비교하려고 잠시 보관
                 doc["prevWallets"] = old.get("wallets") or None
                 doc["wallets"] = wallets          # 지갑 목록은 항상 현재 기준으로 갱신
