@@ -4049,14 +4049,19 @@
     if (!isFinite(lo) || !isFinite(hi)) return res;
     lo = Math.min(lo, 0);
     hi = Math.max(hi, 0);
+    /* 축 범위는 실제 값의 정의역(-100 ~ +100)을 넘지 않게 */
+    lo = Math.max(lo, -100);
+    hi = Math.min(hi, 100);
     var minSpan = 20, span = hi - lo;
-    var pad = span > 0 ? span * 0.06 : 1;
+    var pad = span > 0 ? span * 0.03 : 1;
     lo -= pad; hi += pad;
     span = hi - lo;
     if (span < minSpan) {
       var add = (minSpan - span) / 2;
       lo -= add; hi += add;
     }
+    lo = Math.max(lo, -100);
+    hi = Math.min(hi, 100);
     var out = { priceRange: { minValue: lo, maxValue: hi } };
     if (res.margins) out.margins = res.margins;
     return out;
@@ -4102,7 +4107,7 @@
       });
 
       chChart.bottom = LWC.createChart(chel.indChart, mix(base, {
-        rightPriceScale: { borderColor: "#1f2a3a", minimumWidth: 96, scaleMargins: { top: 0.2, bottom: 0.12 } }
+        rightPriceScale: { borderColor: "#1f2a3a", minimumWidth: 96, scaleMargins: { top: 0.08, bottom: 0.05 } }
       }));
       /* 0% 기준 영역 차트 — 0 위(+ · 롱 우위)는 초록, 0 아래(− · 숏 우위)는 빨강 */
       chChart.ratio = chChart.bottom.addBaselineSeries({
@@ -4118,8 +4123,8 @@
         priceLineVisible: true, lastValueVisible: true, crosshairMarkerVisible: true
       });
       chChart.ratio.createPriceLine({
-        price: 0, color: "rgba(178,181,190,.55)", lineWidth: 1, lineStyle: 2,
-        axisLabelVisible: true, title: "0%"
+        price: 0, color: "rgba(178,181,190,.5)", lineWidth: 1, lineStyle: 2,
+        axisLabelVisible: false, title: ""
       });
 
       /* 일부 지갑만 복원된 구간 — 같은 축에 점선으로만 그리고(면 채움 없음),
