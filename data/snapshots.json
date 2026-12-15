@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T21:48:04.693Z",
+  "updated": "2026-12-15T22:48:49.437Z",
   "wallets": [
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
     "0x7fdafde5cfb5465924316eced2d3715494c517d1",
@@ -19964,9 +19964,43 @@
           "total": 20
         }
       }
+    },
+    {
+      "ts": 1797374929437,
+      "iso": "2026-12-15T22:48:49.437Z",
+      "btcEth": {
+        "netLongPct": 15.18,
+        "longUsd": 34362662.14,
+        "shortUsd": 191987512.75,
+        "netUsd": -157624850.61,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      },
+      "btc": {
+        "netLongPct": 15.18,
+        "longUsd": 34362662.14,
+        "shortUsd": 191987512.75,
+        "netUsd": -157624850.61,
+        "accounts": {
+          "long": 7,
+          "short": 11,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 20,
+          "total": 20
+        }
+      }
     }
   ],
-  "count": 584,
+  "count": 585,
   "history": {
     "before": 1788220800000,
     "method": "hyperliquid userFunding szi (BTC, 일별 정산) × BTC 1h 시가",
