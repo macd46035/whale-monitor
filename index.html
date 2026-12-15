@@ -1045,6 +1045,7 @@
       <span class="k">최근 <b id="ind2Last">—</b></span>
       <span class="k">순노출 <b id="ind2Net">—</b></span>
       <span class="cov" id="ind2Cov">—</span>
+      <button class="btn small ghost" id="ind2Fit" type="button" title="2026년 9월 1일부터 지금까지 보기">9/1~</button>
     </div>
     <div class="chart-wrap" id="ind2Wrap">
       <div class="chart-box" id="indChart2"></div>
@@ -4779,6 +4780,24 @@
     t30Labels();
   }
 
+  /* 최상위 30명 지표가 시작하는 2026-09-01부터 지금까지로 세 차트를 함께 맞춥니다. */
+  function fitTop30Range() {
+    if (!CH.ready || !chChart.top || !CH.candles.length || !T2.list.length) return;
+    var tf = CHART_TF[CH.tf] || { ms: 36e5 };
+    var n = CH.candles.length;
+    var from = (T2.list[0].t - CH.candles[0].t) / tf.ms;
+    if (!isFinite(from) || from < 0) from = 0;
+    if (from >= n) from = 0;
+    var vr = { from: from - 0.5, to: n - 0.5 + RIGHT_OFFSET };
+    CH.fitting = true;
+    try {
+      chChart.top.timeScale().setVisibleLogicalRange(vr);
+      chChart.bottom.timeScale().setVisibleLogicalRange(vr);
+      if (chChart.chart2) chChart.chart2.timeScale().setVisibleLogicalRange(vr);
+    } catch (e) {}
+    setTimeout(function () { CH.fitting = false; }, 140);
+  }
+
   function bootChart() {
     if (CH.booted) return;
     CH.booted = true;
@@ -4789,6 +4808,8 @@
     setInterval(loadTop30, 9e5);        // 15분마다 파일 갱신 확인
     setTimeout(function () { pollTop30(true); }, 3500);
     setInterval(function () { pollTop30(); }, 60000);
+    var fit2 = $("ind2Fit");
+    if (fit2) fit2.addEventListener("click", fitTop30Range);
     CH.fills = {};
     if (window.LightweightCharts) {
       if (createCharts()) load(); else chartFallback();
