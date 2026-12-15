@@ -477,6 +477,8 @@
   .chart-box{width:100%;min-width:0}
   #priceChart{height:302px}
   #indChart{height:var(--ind-h,176px)}
+  /* 두 번째 지표 패널(최상위 고래 30명) — 고정 높이 */
+  #indChart2{height:var(--ind2-h,150px)}
   /* ── 가격 차트 ↔ 지표 패널 높이 조절 핸들 (트레이딩뷰 스타일) ──
      --ind-h = 지표 패널 높이. 화면 폭별 기본값은 아래 미디어쿼리에서 정하고,
      사용자가 드래그한 값은 #chartPanel의 인라인 변수로 그 기본값을 덮습니다. */
@@ -575,6 +577,9 @@
   .chartpanel[data-vm="net"] > #indSplit,
   .chartpanel[data-vm="net"] > .ind-head,
   .chartpanel[data-vm="net"] > .chart-wrap,
+  .chartpanel[data-vm="net"] > #ind2Head,
+  .chartpanel[data-vm="net"] > #ind2Wrap,
+  .chartpanel[data-vm="net"] > #ind2Foot,
   .chartpanel[data-vm="net"] > .ch-foot{display:none}
   .chartpanel[data-vm="net"] #netView{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
   .net-head{
@@ -789,7 +794,7 @@
     .coin-vals .cv-main{flex-wrap:wrap;justify-content:flex-start;gap:3px 12px}
     .coin-vals .cv-sub{margin-top:2px}
     #priceChart{height:246px}
-    .chartpanel{--ind-h:168px;--bn-h:150px}
+    .chartpanel{--ind-h:168px;--ind2-h:132px;--bn-h:150px}
     .ind-head{padding:7px 12px 6px;gap:6px 12px}
     .ind-head .cov{margin-left:0;flex-basis:100%}
     .ch-controls{margin-left:0;width:100%}
@@ -859,7 +864,7 @@
     .chart-head{padding:14px 18px 12px}
     .ch-price{font-size:20px}
     #priceChart{height:auto;flex:1 1 auto;min-height:240px}
-    .chartpanel{--ind-h:216px;--bn-h:184px}
+    .chartpanel{--ind-h:216px;--ind2-h:156px;--bn-h:184px}
     .ch-foot{padding:10px 18px 12px;font-size:11.5px}
 
     .bias{padding:16px 17px}
@@ -1034,6 +1039,19 @@
     </div>
     <div class="ch-foot" id="chFoot">차트를 불러오는 중입니다…</div>
 
+    <!-- 두 번째 지표 패널: 최상위 고래 30명 BTC 롱 비율 (가격·20곳 지표와 시간축·크로스헤어 동기화) -->
+    <div class="ind-head ind2" id="ind2Head">
+      <span class="ttl"><b id="ind2Title">최상위 고래 30명 BTC 롱 비율</b><small>계좌가치 상위 · 고정 30곳</small></span>
+      <span class="k">최근 <b id="ind2Last">—</b></span>
+      <span class="k">순노출 <b id="ind2Net">—</b></span>
+      <span class="cov" id="ind2Cov">—</span>
+    </div>
+    <div class="chart-wrap" id="ind2Wrap">
+      <div class="chart-box" id="indChart2"></div>
+      <div class="chart-mask" id="ind2Mask">과거 데이터를 불러오는 중입니다…</div>
+    </div>
+    <div class="ch-foot" id="ind2Foot">최상위 30명 과거 데이터를 불러오는 중입니다…</div>
+
     <!-- BTC 순포지션 (Net Position) — 롱 비율과 탭 전환 -->
     <div id="netView" role="tabpanel" aria-labelledby="ctabNet" aria-label="Hyperliquid 고래 BTC 순포지션">
       <div class="net-head">
@@ -1182,7 +1200,7 @@
   <footer>
     <div class="foot-line">
       <span><b>데이터</b> Hyperliquid 공개 API (<code>api.hyperliquid.xyz/info</code>) · TradingView Lightweight Charts</span>
-      <span><b>갱신</b> 지갑 20곳 5초 · 대표 스윙 5곳 30초</span>
+      <span><b>갱신</b> 지갑 20곳 5초 · 최상위 30곳 60초 · 대표 스윙 5곳 30초</span>
     </div>
     <details class="foot-more">
       <summary>계산 기준 · 한도 · 주의</summary>
@@ -1193,6 +1211,7 @@
         <li><b>롱·숏 집계</b> ① 포지션 사이즈(평가액 합산) ② 계좌 수(각 지갑의 BTC 순노출 부호).</li>
         <li><b>차트</b> 캔들은 1m 약 3.5일 · 5m 약 17일 · 15m 약 52일 · 1h 약 7개월 · 4h 약 2.3년 · 1d 전체(1회 최대 5,000봉). 지표는 각 지갑 체결의 <code>startPosition</code>을 거슬러 복원하고, 복원이 닿지 않는 구간은 선을 끊습니다(일부 지갑만 반영되면 점선). 체결은 1회 2,000건입니다.</li>
         <li><b>1시간 스냅샷</b> GitHub Actions가 매시 정각 <code>data/snapshots.json</code>에 지갑 20곳의 BTC 롱/숏 노출을 기록하면, 대시보드가 복원이 닿지 않는 구간을 그 값으로 채웁니다.</li>
+        <li><b>최상위 고래 30명</b> 리더보드에서 24시간 거래량 $100K 이상인 활성 트레이더 중 계좌가치 상위에서 <b>BTC 무기한 포지션을 $10K 이상 보유한 30곳</b>을 2026-12-15에 골라 고정했습니다(금고·현물 대기 계좌 제외). <b>2026-09-01~ 과거</b>는 지갑별 <code>userFunding</code> 일별 정산(매일 00:00 UTC = 09:00 KST)의 포지션 수량을 그 시각 BTC 1시간 종가로 환산해 복원했고, 이후는 <code>scripts/snapshot.py</code>가 매시간 <code>data/top30_snapshots.json</code>에 실측을 덧붙입니다. 화면의 현재 값은 60초마다 30곳을 다시 읽어 갱신합니다.</li>
         <li><b>상세</b> 카드를 누르면 누적 손익 곡선(전체·30일·7일·24시간) · 리더보드 누적 손익 순위 · 포지션 상세 · 최근 체결 60건이 열립니다.</li>
         <li><b>기준</b> 계좌가치는 <code>marginSummary.accountValue</code>, 익스포저는 포지션 평가액(절대값) 합산입니다. 교차 마진 계정은 청산가가 매우 멀게 계산되어 “원거리”로 표시됩니다.</li>
         <li><b>주의</b> 온체인 데이터는 실시간으로 바뀌고 한 주소가 여러 전략을 돌릴 수 있습니다. 투자 판단의 참고용으로만 사용하세요.</li>
@@ -3217,12 +3236,13 @@
     tf: "1h", mode: "btc",
     candles: [], points: [], snap: [], ratioVals: [],
     fills: {},                       // address -> { idx, coinList, coveredFrom, count, pages, capped, at }
-    candleByTime: {}, ratioByTime: {},
+    candleByTime: {}, ratioByTime: {}, ratio2ByTime: {},
     fitted: false, fitting: false, userMoved: false, linking: false, xlink: false, seq: 0, progress: null, progressPage: 0,
     lastSave: 0, booted: false, reason: ""
   };
 
-  var chChart = { top: null, bottom: null, candle: null, ratio: null, ratioPart: null };
+  var chChart = { top: null, bottom: null, candle: null, ratio: null, ratioPart: null,
+                  chart2: null, ratio2: null, ratio2Part: null };
 
   /* ── 1시간 서버 스냅샷 (GitHub Actions → data/snapshots.json) ──
      체결 복원이 닿지 않는 구간을 '그 시각에 실제로 조회한 값'으로 채웁니다.
@@ -3257,11 +3277,13 @@
 
   var IND_NAME = "BTC 롱 비율";
   var chel = {
-    priceChart: $("priceChart"), indChart: $("indChart"),
+    priceChart: $("priceChart"), indChart: $("indChart"), indChart2: $("indChart2"),
     price: $("chPrice"), chg: $("chChg"),
     foot: $("chFoot"),
     indTitle: $("indTitle"), indLast: $("indLast"), indNet: $("indNet"), indCov: $("indCov"),
     indMask: $("indMask"),
+    ind2Last: $("ind2Last"), ind2Net: $("ind2Net"), ind2Cov: $("ind2Cov"),
+    ind2Mask: $("ind2Mask"), ind2Foot: $("ind2Foot"),
     fitBtn: $("chFitBtn"), resetBtn: $("chResetBtn")
   };
 
@@ -3729,10 +3751,12 @@
       try {
         chChart.top.timeScale().setVisibleLogicalRange(keepRange);
         chChart.bottom.timeScale().setVisibleLogicalRange(keepRange);
+        if (chChart.chart2) chChart.chart2.timeScale().setVisibleLogicalRange(keepRange);
       } catch (e) {}
       setTimeout(function () { CH.linking = false; }, 60);
     }
     syncScaleWidth();
+    drawTop30();
     chDiag("draw");
   }
 
@@ -3769,9 +3793,13 @@
       chChart.top.timeScale().setVisibleLogicalRange(vr);
       /* 두 차트의 데이터 봉 수가 같으므로(whitespace 채움) 같은 논리 범위가 그대로 맞습니다 */
       chChart.bottom.timeScale().setVisibleLogicalRange(vr);
+      if (chChart.chart2) chChart.chart2.timeScale().setVisibleLogicalRange(vr);
       var r = chChart.top.timeScale().getVisibleLogicalRange();
       var b = chChart.bottom.timeScale().getVisibleLogicalRange();
-      var bad = !r || !b || Math.abs(r.from - vr.from) > 2 || Math.abs(b.from - vr.from) > 2;
+      var b2 = null;
+      try { b2 = chChart.chart2 ? chChart.chart2.timeScale().getVisibleLogicalRange() : null; } catch (e) {}
+      var bad = !r || !b || Math.abs(r.from - vr.from) > 2 || Math.abs(b.from - vr.from) > 2 ||
+        (!!chChart.chart2 && (!b2 || Math.abs(b2.from - vr.from) > 2));
       if (bad && tries < 3) setTimeout(function () { fitRange(tries + 1, all); }, 240);
       else setTimeout(function () { CH.fitting = false; }, 120);
     } catch (e) { CH.fitting = false; }
@@ -3785,6 +3813,7 @@
     try {
       if (chChart.top) chChart.top.priceScale("right").applyOptions({ autoScale: true });
       if (chChart.bottom) chChart.bottom.priceScale("right").applyOptions({ autoScale: true });
+      if (chChart.chart2) chChart.chart2.priceScale("right").applyOptions({ autoScale: true });
     } catch (e) {}
     fitRange(0, false);
     syncScaleWidth();
@@ -4090,7 +4119,39 @@
       return false;
     }
 
+    /* ── 세 번째 패널: 최상위 고래 30명 BTC 롱 비율 (보라 계열로 위 지표와 구분) ──
+       실패해도 가격·20곳 지표는 그대로 그립니다. */
+    try {
+      if (chel.indChart2) {
+        chChart.chart2 = LWC.createChart(chel.indChart2, mix(base, {
+          rightPriceScale: { borderColor: "#1f2a3a", minimumWidth: 96, scaleMargins: { top: 0.2, bottom: 0.14 } }
+        }));
+        chChart.ratio2 = chChart.chart2.addAreaSeries({
+          lineColor: "#a78bfa", lineWidth: 2,
+          topColor: "rgba(167,139,250,.28)", bottomColor: "rgba(167,139,250,.02)",
+          priceFormat: { type: "price", precision: 1, minMove: 0.1 },
+          autoscaleInfoProvider: pctAutoscale,
+          priceLineStyle: 2, priceLineColor: "rgba(167,139,250,.5)",
+          priceLineVisible: true, lastValueVisible: true, crosshairMarkerVisible: true
+        });
+        chChart.ratio2.createPriceLine({
+          price: 50, color: "rgba(138,151,170,.5)", lineWidth: 1, lineStyle: 2,
+          axisLabelVisible: true, title: "50%"
+        });
+        chChart.ratio2Part = chChart.chart2.addLineSeries({
+          color: "rgba(167,139,250,.45)", lineWidth: 1, lineStyle: 2,
+          priceFormat: { type: "price", precision: 1, minMove: 0.1 },
+          priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false,
+          autoscaleInfoProvider: pctAutoscale
+        });
+      }
+    } catch (e) {
+      chChart.chart2 = chChart.ratio2 = chChart.ratio2Part = null;
+    }
+
     var t1 = chChart.top.timeScale(), t2 = chChart.bottom.timeScale();
+    var t3 = null;
+    try { if (chChart.chart2) t3 = chChart.chart2.timeScale(); } catch (e) {}
     /* 가격·지표 차트는 봉 수가 같아(whitespace로 1:1 정렬) 논리 범위를 그대로 복사합니다. */
     function link(a, b) {
       var timer = null;
@@ -4111,6 +4172,9 @@
     }
     try {
       link(t1, t2); link(t2, t1);
+      /* 세 번째 패널까지 같은 시간축 — 프로그램으로 범위를 넣는 사이(60ms)에는 이벤트를
+         무시하므로, 전파되지 않도록 모든 쌍을 직접 연결합니다. */
+      if (t3) { link(t1, t3); link(t3, t1); link(t2, t3); link(t3, t2); }
     } catch (e) {}
 
     /* 크로스헤어 동기화 — 마우스가 있는 차트의 시각을 다른 차트에 그립니다. */
@@ -4118,6 +4182,7 @@
       try {
         if (except !== "top" && chChart.top) chChart.top.clearCrosshairPosition();
         if (except !== "mid" && chChart.bottom) chChart.bottom.clearCrosshairPosition();
+        if (except !== "bot2" && chChart.chart2) chChart.chart2.clearCrosshairPosition();
       } catch (e) {}
     }
     function xhSet(sec, time, except) {
@@ -4131,6 +4196,11 @@
           var r = CH.ratioByTime[sec];
           if (r != null) chChart.bottom.setCrosshairPosition(r, time, chChart.ratio);
           else chChart.bottom.clearCrosshairPosition();
+        }
+        if (except !== "bot2" && chChart.chart2) {
+          var r2 = CH.ratio2ByTime[sec];
+          if (r2 != null) chChart.chart2.setCrosshairPosition(r2, time, chChart.ratio2);
+          else chChart.chart2.clearCrosshairPosition();
         }
       } catch (e) {}
     }
@@ -4152,6 +4222,7 @@
     try {
       bindX(chChart.top, "top");
       bindX(chChart.bottom, "mid");
+      if (chChart.chart2) bindX(chChart.chart2, "bot2");
     } catch (e) {}
 
     sizeCharts();
@@ -4164,6 +4235,7 @@
         });
         ro.observe(chel.priceChart);
         ro.observe(chel.indChart);
+        if (chel.indChart2) ro.observe(chel.indChart2);
       }
     } catch (e) {}
     CH.ready = true;
@@ -4190,15 +4262,19 @@
   function syncScaleWidth() {
     if (!chChart.top || !chChart.bottom) return;
     try {
-      var w1 = 0, w2 = 0;
+      var w1 = 0, w2 = 0, w3 = 0;
       try { w1 = chChart.top.priceScale("right").width() || 0; } catch (e) {}
       try { w2 = chChart.bottom.priceScale("right").width() || 0; } catch (e) {}
-      var target = Math.round(Math.max(76, w1, w2));
+      try { w3 = chChart.chart2 ? (chChart.chart2.priceScale("right").width() || 0) : 0; } catch (e) {}
+      var target = Math.round(Math.max(76, w1, w2, w3));
       if (!isFinite(target) || target <= 0) return;
       if (Math.abs(w1 - w2) > 1 || w1 < target || w2 < target) {
         chChart.top.applyOptions({ rightPriceScale: { minimumWidth: target } });
         chChart.bottom.applyOptions({ rightPriceScale: { minimumWidth: target } });
         CH.scaleW = target;
+      }
+      if (chChart.chart2 && w3 !== target) {
+        chChart.chart2.applyOptions({ rightPriceScale: { minimumWidth: target } });
       }
     } catch (e) {}
   }
@@ -4209,6 +4285,10 @@
       var iw = chel.indChart.clientWidth, ih = chel.indChart.clientHeight;
       if (pw > 0 && ph > 0 && chChart.top) chChart.top.applyOptions({ width: pw, height: ph });
       if (iw > 0 && ih > 0 && chChart.bottom) chChart.bottom.applyOptions({ width: iw, height: ih });
+      if (chel.indChart2 && chChart.chart2) {
+        var i2w = chel.indChart2.clientWidth, i2h = chel.indChart2.clientHeight;
+        if (i2w > 0 && i2h > 0) chChart.chart2.applyOptions({ width: i2w, height: i2h });
+      }
     } catch (e) {}
     syncScaleWidth();
     paintSplit();   /* 분할선의 안내 문구·aria 값도 현재 높이에 맞춤 */
@@ -4279,7 +4359,11 @@
     if (splitTip) splitTip.innerHTML = "지표 <b>" + h + "px</b> · 더블클릭 초기화";
   }
 
-  function chartPool() { return chel.priceChart.clientHeight + chel.indChart.clientHeight; }
+  function chartPool() {
+    var h = chel.priceChart.clientHeight + chel.indChart.clientHeight;
+    if (chel.indChart2) h += chel.indChart2.clientHeight;   /* 두 번째 지표 패널 높이도 유지 */
+    return h;
+  }
 
   /* 가격 차트 높이를 사용자의 드래그 값에 맞춰 직접 지정(데스크톱에서 카드 높이를 고정) */
   function clearPriceH() { try { chel.priceChart.style.removeProperty("height"); } catch (e) {} }
@@ -4499,12 +4583,212 @@
       .catch(function (e) { EXT.state = "error"; EXT.err = String((e && e.message) || e); });
   }
 
+  /* ═════════════ 최상위 고래 30명 BTC 롱 비율 (두 번째 지표 패널) ═════════════
+     · 지갑 목록: scripts/pick_top30.py 가 정한 고정 30곳(data/top30_wallets.json)
+       = 24h 거래량 $100K 이상 활성 트레이더 중 계좌가치 상위에서 BTC 무기한 포지션을
+         실제로 보유한 30곳
+     · 과거(2026-09-01~): scripts/restore_top30.py 가 userFunding 일별 정산(매일 00:00 UTC)을
+       거슬러 만든 일별 점 + scripts/snapshot.py 가 매시간 남기는 실측 점 → data/top30_snapshots.json
+     · 현재: 60초마다 30곳의 clearinghouseState 를 다시 읽어 마지막 점을 지금 값으로 덮습니다.
+       (화면 위 20곳이 이미 받아 둔 상태는 그대로 재사용하므로 실제 추가 조회는 겹치지 않는 지갑만) */
+  var TOP30_URL = "./data/top30_snapshots.json";
+  var T2 = {
+    list: [], wallets: [], at: 0, state: "idle", err: "",
+    live: null, lastPoll: 0, polling: false, sig: ""
+  };
+
+  /* 지갑 하나의 BTC 롱·숏 평가액(달러) */
+  function btcExposure(st) {
+    var arr = parsePositions(st, true), lng = 0, sht = 0, i;
+    for (i = 0; i < arr.length; i++) {
+      if (String(arr[i].coin || "").toUpperCase() !== "BTC") continue;
+      if (arr[i].isLong) lng += arr[i].value; else sht += arr[i].value;
+    }
+    return { long: lng, short: sht };
+  }
+
+  function loadTop30() {
+    if (!window.fetch) return Promise.resolve();
+    if (T2.state !== "ok") T2.state = "loading";
+    return fetch(TOP30_URL + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (doc) {
+        var arr = (doc && doc.snapshots) || [], out = [], i;
+        for (i = 0; i < arr.length; i++) {
+          var s = arr[i] || {}, bt = s.btc || {};
+          if (!isFinite(s.ts) || bt.netLongPct == null || !isFinite(bt.netLongPct)) continue;
+          var cv = bt.coverage || {};
+          out.push({
+            t: Number(s.ts),
+            r: Number(bt.netLongPct),
+            net: (Number(bt.longUsd) || 0) - (Number(bt.shortUsd) || 0),
+            cov: isFinite(cv.ok) ? Number(cv.ok) : 0,
+            tot: isFinite(cv.total) ? Number(cv.total) : 0,
+            src: s.src || ""
+          });
+        }
+        out.sort(function (a, b) { return a.t - b.t; });
+        T2.list = out;
+        T2.wallets = ((doc && doc.wallets) || []).map(function (a) { return String(a).toLowerCase(); });
+        T2.at = Date.now();
+        T2.state = out.length ? "ok" : "empty";
+        T2.err = "";
+        drawTop30();
+        if (out.length) pollTop30(false);
+      })
+      .catch(function (e) {
+        T2.state = "error";
+        T2.err = String((e && e.message) || e);
+        drawTop30();
+      });
+  }
+
+  /* 60초 라이브: 30곳 상태를 다시 읽어 지금 값을 갱신합니다. */
+  function pollTop30(force) {
+    if (!T2.wallets.length || T2.polling) return;
+    if (document.hidden && !force) return;
+    var now = Date.now();
+    if (!force && now - T2.lastPoll < 55000) return;
+    T2.polling = true;
+    T2.lastPoll = now;
+    var states = {}, todo = [], i, a;
+    for (i = 0; i < T2.wallets.length; i++) {
+      a = T2.wallets[i];
+      var c = cache[a];        /* 화면 20곳이 5초마다 받아 둔 상태 */
+      if (c && c.ok && c.state && c.at && (now - c.at.getTime() < 120000)) states[a] = c.state;
+      else todo.push(a);
+    }
+    var k = 0;
+    function finish() {
+      T2.polling = false;
+      var lng = 0, sht = 0, cov = 0, acc = { long: 0, short: 0, flat: 0 }, j;
+      for (j = 0; j < T2.wallets.length; j++) {
+        var st = states[T2.wallets[j]];
+        if (!st) continue;
+        cov++;
+        var e = btcExposure(st);
+        lng += e.long; sht += e.short;
+        var net = e.long - e.short;
+        if (net > 0) acc.long++; else if (net < 0) acc.short++; else acc.flat++;
+      }
+      var tot = lng + sht;
+      if (cov > 0 && tot > 0) {
+        T2.live = { t: Date.now(), r: (lng / tot) * 100, net: lng - sht,
+                    cov: cov, tot: T2.wallets.length, acc: acc };
+      }
+      drawTop30();
+    }
+    function next() {
+      if (k >= todo.length) { finish(); return; }
+      var addr = todo[k++];
+      post({ type: "clearinghouseState", user: addr })
+        .then(function (st) { if (st && typeof st === "object") states[addr] = st; })
+        .catch(function () {})
+        .then(function () { setTimeout(next, 130); });
+    }
+    next();
+  }
+
+  function t30Labels() {
+    var lastPt = null, i;
+    for (i = T2.list.length - 1; i >= 0; i--) {
+      if (T2.list[i].r != null && isFinite(T2.list[i].r)) { lastPt = T2.list[i]; break; }
+    }
+    var v = (T2.live && T2.live.r != null && isFinite(T2.live.r)) ? T2.live : lastPt;
+    chel.ind2Last.textContent = v ? v.r.toFixed(1) + "%" : "—";
+    chel.ind2Last.style.color = v ? (v.r >= 50 ? "var(--long)" : "var(--short)") : "";
+    var net = v ? v.net : null;
+    chel.ind2Net.textContent = (net != null && isFinite(net)) ? fmtUsd(net, { signed: true, compact: true }) : "—";
+    chel.ind2Net.style.color = (net != null && isFinite(net)) ? (net >= 0 ? "var(--long)" : "var(--short)") : "";
+
+    var first = T2.list.length ? T2.list[0].t : null;
+    var tot = (T2.live && T2.live.tot) || T2.wallets.length;
+    if (!tot && T2.list.length) tot = T2.list[T2.list.length - 1].tot || 0;
+    var cov = (T2.live && T2.live.cov) || tot;
+    var span = "—";
+    if (first) {
+      var d = new Date(first);
+      span = (d.getUTCMonth() + 1) + "/" + d.getUTCDate();
+    }
+    chel.ind2Cov.innerHTML = span + "~ · <b>" + cov + "/" + tot + "곳</b>";
+
+    if (chel.ind2Foot) {
+      var parts = [];
+      if (T2.state === "error") {
+        parts.push('<span class="warn">과거 데이터 불러오기 실패 — 자동으로 다시 시도합니다</span>');
+      } else if (!T2.list.length) {
+        parts.push("과거 데이터를 불러오는 중입니다…");
+      } else {
+        parts.push("과거 <b>" + T2.list.length.toLocaleString("en-US") + "점</b>");
+        parts.push("2026-09-01~ (매일 09:00 KST 복원 · 1시간 실측)");
+      }
+      if (T2.live) parts.push("라이브 60초 · " + fmtClock(new Date(T2.live.t)));
+      chel.ind2Foot.innerHTML = parts.join(' <span class="sep">·</span> ');
+    }
+  }
+
+  function drawTop30() {
+    if (!CH.ready || !chChart.ratio2) return;
+    var cd = CH.candles, i;
+    var sig = cd.length + "|" + CH.tf + "|" + T2.list.length + "|" + (T2.live ? Math.round(T2.live.t / 1000) : 0) + "|" + T2.state;
+    if (sig === T2.sig) { t30Labels(); return; }
+    T2.sig = sig;
+
+    CH.ratio2ByTime = {};
+    if (!cd.length) {
+      try { chChart.ratio2.setData([]); chChart.ratio2Part.setData([]); } catch (e) {}
+      t30Labels();
+      return;
+    }
+    var step = (CHART_TF[CH.tf] && CHART_TF[CH.tf].ms) || 36e5;
+    var list = T2.list, j = -1, live = T2.live;
+    var liveFrom = live ? Math.floor(live.t / step) * step : null;
+    var full = [], part = [], haveVals = false;
+
+    for (i = 0; i < cd.length; i++) {
+      var t0 = cd[i].t, st = Math.floor(t0 / 1000);
+      while (j + 1 < list.length && list[j + 1].t <= t0) j++;
+      var pt = j >= 0 ? list[j] : null;
+      var val = null, isFull = true;
+      if (pt) { val = pt.r; isFull = !(pt.tot && pt.cov < pt.tot); }
+      if (live && liveFrom != null && t0 >= liveFrom) {
+        val = live.r; isFull = live.tot ? live.cov >= live.tot : true;
+      }
+      if (val == null || !isFinite(val)) {
+        full.push({ time: st });
+        part.push({ time: st });
+        continue;
+      }
+      var v = Math.round(val * 100) / 100;
+      if (isFull) { full.push({ time: st, value: v }); part.push({ time: st }); }
+      else { full.push({ time: st }); part.push({ time: st, value: v }); }
+      CH.ratio2ByTime[st] = val;
+      haveVals = true;
+    }
+
+    try { chChart.ratio2.setData(full); } catch (e) {}
+    try { chChart.ratio2Part.setData(part); } catch (e) {}
+    if (chel.ind2Mask) {
+      chel.ind2Mask.hidden = haveVals;
+      if (!haveVals) {
+        chel.ind2Mask.innerHTML = T2.state === "error"
+          ? "과거 데이터를 불러오지 못했습니다 — 잠시 뒤 자동으로 다시 시도합니다."
+          : "과거 데이터를 불러오는 중입니다…";
+      }
+    }
+    t30Labels();
+  }
+
   function bootChart() {
     if (CH.booted) return;
     CH.booted = true;
     CH.snap = loadSnap();
     loadExt();                          // 1시간 서버 스냅샷(매시 GitHub Actions 기록)
     setInterval(loadExt, 9e5);          // 15분마다 갱신 확인
+    loadTop30();                        // 최상위 고래 30명 과거(09-01~)+현재
+    setInterval(loadTop30, 9e5);        // 15분마다 파일 갱신 확인
+    setTimeout(function () { pollTop30(true); }, 3500);
+    setInterval(function () { pollTop30(); }, 60000);
     CH.fills = {};
     if (window.LightweightCharts) {
       if (createCharts()) load(); else chartFallback();
