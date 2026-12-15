@@ -1,8 +1,9 @@
 name: Hourly Whale Snapshot
 
-# 하이퍼리퀴드 고래 20곳의 BTC·ETH 롱/숏 노출을 1시간마다 data/snapshots.json 에 기록하고,
+# 하이퍼리퀴드 고래 20곳의 BTC·ETH 롱/숏 노출을 1시간마다 data/snapshots.json 에, 같은 시각의
+# '최상위 고래 30명' 고정 목록 집계를 data/top30_snapshots.json 에 기록하고,
 # 같은 실행에서 바이낸스 상위 트레이더 롱/숏 비율(data/binance_ls.json)도 새 날짜만큼 덧붙입니다.
-# index.html 은 두 파일을 읽어 지표 차트 두 개(하이퍼리퀴드 고래 · 바이낸스 고래)를 그립니다.
+# index.html 은 이 파일들을 읽어 지표 차트를 그립니다.
 
 on:
   schedule:
@@ -43,11 +44,12 @@ jobs:
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain -- data/snapshots.json data/binance_ls.json)" ]; then
+          if [ -z "$(git status --porcelain -- data/snapshots.json data/top30_snapshots.json data/binance_ls.json)" ]; then
             echo "::notice::data/*.json 변경 없음 — 커밋 생략"
             exit 0
           fi
           git add data/snapshots.json
+          [ -f data/top30_snapshots.json ] && git add data/top30_snapshots.json
           [ -f data/binance_ls.json ] && git add data/binance_ls.json
           git commit -m "chore: hourly whale snapshot + binance long/short $(date -u +'%Y-%m-%dT%H:%MZ')"
           git push
