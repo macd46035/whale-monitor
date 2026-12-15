@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "pickedAt": "2026-12-15T01:02:48Z",
+  "rule": "24h 거래량 $100K 이상 활성 트레이더 중 계좌가치 상위에서 BTC 무기한 포지션 $10K 이상 보유 30곳(고정)",
+  "scope": "BTC",
+  "wallets": [
+    "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+    "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+    "0x856c35038594767646266bc7fd68dc26480e910d",
+    "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+    "0x484bc1608211d0604bf70bae72792a56884562f8",
+    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+    "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+    "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+    "0x64b766b07362405a9cc19c2226490f3015929da9",
+    "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+    "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+    "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+    "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
+    "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+    "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+    "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+    "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+    "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+    "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+    "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+    "0x77662182fbcc368f94a1dcfd55cacffc1ec10471",
+    "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+    "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe",
+    "0x31dea2516beee92135b96f464eeec3cf292a13f2",
+    "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+    "0x7a8dcc5e6f70afe4d710fdc270224971088dacf4",
+    "0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868",
+    "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+    "0xdd53c5297309130ab5fe5623dc905752e3342b13"
+  ],
+  "details": [
+    {
+      "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+      "accountValue": 85084286.44,
+      "stateAccountValue": 33427918.05,
+      "dayVlm": 490099353.54,
+      "btcSzi": -341.04796,
+      "btcValue": 15508814.93
+    },
+    {
+      "address": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+      "accountValue": 69608122.71,
+      "stateAccountValue": 22068742.96,
+      "dayVlm": 123335669.79,
+      "btcSzi": -170.178,
+      "btcValue": 7738674.37
+    },
+    {
+      "address": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+      "accountValue": 56179670.12,
+      "stateAccountValue": 10887289.66,
+      "dayVlm": 4495423.11,
+      "btcSzi": -938.76428,
+      "btcValue": 42698191.25
+    },
+    {
+      "address": "0x856c35038594767646266bc7fd68dc26480e910d",
+      "accountValue": 54892113.79,
+      "stateAccountValue": 260748.17,
+      "dayVlm": 60910475.12,
+      "btcSzi": -18.50345,
+      "btcValue": 841599.82
+    },
+    {
+      "address": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+      "accountValue": 36030652.63,
+      "stateAccountValue": 2745847.42,
+      "dayVlm": 1373881.43,
+      "btcSzi": -20.00538,
+      "btcValue": 909684.64
+    },
+    {
+      "address": "0x484bc1608211d0604bf70bae72792a56884562f8",
+      "accountValue": 33633321.34,
+      "stateAccountValue": 153387.13,
+      "dayVlm": 229396.08,
+      "btcSzi": -14.31005,
+      "btcValue": 650706.59
+    },
+    {
+      "address": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+      "accountValue": 31511062.05,
+      "stateAccountValue": 2005738.49,
+      "dayVlm": 643810331.94,
+      "btcSzi": 10.42542,
+      "btcValue": 474064.7
+    },
+    {
+      "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+      "accountValue": 28967812.78,
+      "stateAccountValue": 14221378.48,
+      "dayVlm": 65187201.3,
+      "btcSzi": -1194.02663,
+      "btcValue": 54294778.92
+    },
+    {
+      "address": "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+      "accountValue": 28462613.11,
+      "stateAccountValue": 5342546.25,
+      "dayVlm": 56436170.22,
+      "btcSzi": -193.63021,
+      "btcValue": 8805914.69
+    },
+    {
+      "address": "0x64b766b07362405a9cc19c2226490f3015929da9",
+      "accountValue": 25032957.22,
+      "stateAccountValue": 10743839.62,
+      "dayVlm": 36811171.42,
+      "btcSzi": -271.89946,
+      "btcValue": 12365443.64
+    },
+    {
+      "address": "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+      "accountValue": 24673897.66,
+      "stateAccountValue": 3915420.54,
+      "dayVlm": 8224733.82,
+      "btcSzi": 85.64812,
+      "btcValue": 3895105.2
+    },
+    {
+      "address": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+      "accountValue": 22933984.68,
+      "stateAccountValue": 1852279.5,
+      "dayVlm": 1743746.61,
+      "btcSzi": 15.0,
+      "btcValue": 682200.0
+    },
+    {
+      "address": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+      "accountValue": 19719453.08,
+      "stateAccountValue": 5700359.9,
+      "dayVlm": 5101167.38,
+      "btcSzi": -194.75467,
+      "btcValue": 8857442.39
+    },
+    {
+      "address": "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
+      "accountValue": 19572760.04,
+      "stateAccountValue": 2456553.81,
+      "dayVlm": 5393140.9,
+      "btcSzi": 65.57377,
+      "btcValue": 2982295.06
+    },
+    {
+      "address": "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+      "accountValue": 19383715.98,
+      "stateAccountValue": 5245567.77,
+      "dayVlm": 4052198.58,
+      "btcSzi": -137.978,
+      "btcValue": 6275253.24
+    },
+    {
+      "address": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+      "accountValue": 18743714.7,
+      "stateAccountValue": 3970101.92,
+      "dayVlm": 373514.81,
+      "btcSzi": -102.13817,
+      "btcValue": 4645254.19
+    },
+    {
+      "address": "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+      "accountValue": 17877798.21,
+      "stateAccountValue": 181967.03,
+      "dayVlm": 2236780.59,
+      "btcSzi": -23.63529,
+      "btcValue": 1074935.35
+    },
+    {
+      "address": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+      "accountValue": 16604737.37,
+      "stateAccountValue": 14483761.64,
+      "dayVlm": 7596282.13,
+      "btcSzi": -642.25222,
+      "btcValue": 29209695.19
+    },
+    {
+      "address": "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+      "accountValue": 15539928.09,
+      "stateAccountValue": 3326749.06,
+      "dayVlm": 21937072.29,
+      "btcSzi": 20.0,
+      "btcValue": 909880.0
+    },
+    {
+      "address": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+      "accountValue": 14220715.36,
+      "stateAccountValue": 6221585.68,
+      "dayVlm": 71476473.86,
+      "btcSzi": 187.77384,
+      "btcValue": 8542583.08
+    },
+    {
+      "address": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+      "accountValue": 13154872.53,
+      "stateAccountValue": 2469412.04,
+      "dayVlm": 45327718.09,
+      "btcSzi": -233.96719,
+      "btcValue": 10642652.75
+    },
+    {
+      "address": "0x77662182fbcc368f94a1dcfd55cacffc1ec10471",
+      "accountValue": 12800952.57,
+      "stateAccountValue": 2762602.36,
+      "dayVlm": 6974381.05,
+      "btcSzi": -95.46727,
+      "btcValue": 4342596.08
+    },
+    {
+      "address": "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+      "accountValue": 12042011.13,
+      "stateAccountValue": 962585.07,
+      "dayVlm": 309503.12,
+      "btcSzi": 6.8,
+      "btcValue": 309420.4
+    },
+    {
+      "address": "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe",
+      "accountValue": 11344171.26,
+      "stateAccountValue": 790768.16,
+      "dayVlm": 16042819.86,
+      "btcSzi": 15.1223,
+      "btcValue": 688110.02
+    },
+    {
+      "address": "0x31dea2516beee92135b96f464eeec3cf292a13f2",
+      "accountValue": 11109174.2,
+      "stateAccountValue": 7938054.56,
+      "dayVlm": 87006616.11,
+      "btcSzi": -19.57405,
+      "btcValue": 890736.72
+    },
+    {
+      "address": "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+      "accountValue": 10928696.66,
+      "stateAccountValue": 569120.63,
+      "dayVlm": 21035156.6,
+      "btcSzi": -32.77359,
+      "btcValue": 1491394.99
+    },
+    {
+      "address": "0x7a8dcc5e6f70afe4d710fdc270224971088dacf4",
+      "accountValue": 10192645.97,
+      "stateAccountValue": 2174727.87,
+      "dayVlm": 903703.99,
+      "btcSzi": 321.12872,
+      "btcValue": 14613283.53
+    },
+    {
+      "address": "0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868",
+      "accountValue": 10007886.35,
+      "stateAccountValue": 1419561.85,
+      "dayVlm": 4252983.66,
+      "btcSzi": 39.499,
+      "btcValue": 1797441.49
+    },
+    {
+      "address": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+      "accountValue": 9577287.31,
+      "stateAccountValue": 1954011.72,
+      "dayVlm": 387337.37,
+      "btcSzi": -263.66297,
+      "btcValue": 11998247.11
+    },
+    {
+      "address": "0xdd53c5297309130ab5fe5623dc905752e3342b13",
+      "accountValue": 9407140.5,
+      "stateAccountValue": 9549904.8,
+      "dayVlm": 956322.68,
+      "btcSzi": -23.03481,
+      "btcValue": 1048337.24
+    }
+  ]
+}
