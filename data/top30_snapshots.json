@@ -1,1 +1,2292 @@
-{"version":1,"updated":"2026-12-15T01:28:51Z","scope":"BTC","rule":"24h 거래량 $100K 이상 활성 트레이더 중 계좌가치 상위에서 BTC 무기한 포지션 $10K 이상 보유 30곳(2026-12-15 고정)","source":{"history":"userFunding 일별 정산 복원 (2026-09-01~, 매일 00:00 UTC = 09:00 KST)","live":"scripts/snapshot.py 가 매시간 실행하며 같은 목록의 실측 스냅샷을 덧붙임"},"wallets":["0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00","0xfc667adba8d4837586078f4fdcdc29804337ca06","0xdf954bbe619273a56e0cfa90dad8382195dc7d72","0x856c35038594767646266bc7fd68dc26480e910d","0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0","0x484bc1608211d0604bf70bae72792a56884562f8","0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3","0x7fdafde5cfb5465924316eced2d3715494c517d1","0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d","0x64b766b07362405a9cc19c2226490f3015929da9","0xc26cbb6483229e0d0f9a1cab675271eda535b8f4","0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05","0xb695651daa495f59dd2725c6fe98322d8b51a92d","0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc","0xebe126adabe1a8f08d3ce53b45e7cc994ca14070","0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e","0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94","0xca4903c207a0df58bf37d4bc8bbc5210726f53c8","0x007d76eec0ba411ce873a8819df50dd443d967a0","0xf517639a8872e756ac98d3c65507d2ebc25cc032","0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5","0x77662182fbcc368f94a1dcfd55cacffc1ec10471","0x03ef8f736498047c3349bb2c18311d1bb4a79054","0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe","0x31dea2516beee92135b96f464eeec3cf292a13f2","0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c","0x7a8dcc5e6f70afe4d710fdc270224971088dacf4","0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868","0x6859da14835424957a1e6b397d8026b1d9ff7e1e","0xdd53c5297309130ab5fe5623dc905752e3342b13"],"count":106,"snapshots":[{"ts":1788220800000,"iso":"2026-09-01T00:00:00Z","btc":{"netLongPct":12.88,"longUsd":23538906.4,"shortUsd":159208157.88,"netUsd":-135669251.48,"accounts":{"long":4,"short":14,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788307200000,"iso":"2026-09-02T00:00:00Z","btc":{"netLongPct":14.56,"longUsd":29342474.12,"shortUsd":172235990.45,"netUsd":-142893516.33,"accounts":{"long":4,"short":14,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788393600000,"iso":"2026-09-03T00:00:00Z","btc":{"netLongPct":16.32,"longUsd":27525327.26,"shortUsd":141168306.11,"netUsd":-113642978.85,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788480000000,"iso":"2026-09-04T00:00:00Z","btc":{"netLongPct":14.88,"longUsd":18359496.46,"shortUsd":105017344.41,"netUsd":-86657847.95,"accounts":{"long":5,"short":13,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788566400000,"iso":"2026-09-05T00:00:00Z","btc":{"netLongPct":8.5,"longUsd":11196716.53,"shortUsd":120460893.68,"netUsd":-109264177.15,"accounts":{"long":3,"short":15,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788652800000,"iso":"2026-09-06T00:00:00Z","btc":{"netLongPct":7.09,"longUsd":9943611.33,"shortUsd":130207640.94,"netUsd":-120264029.62,"accounts":{"long":2,"short":16,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788739200000,"iso":"2026-09-07T00:00:00Z","btc":{"netLongPct":14.82,"longUsd":21774230.64,"shortUsd":125174227.02,"netUsd":-103399996.38,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788825600000,"iso":"2026-09-08T00:00:00Z","btc":{"netLongPct":25.02,"longUsd":34877326.3,"shortUsd":104505911.51,"netUsd":-69628585.2,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788912000000,"iso":"2026-09-09T00:00:00Z","btc":{"netLongPct":20.35,"longUsd":28550834.72,"shortUsd":111722737.06,"netUsd":-83171902.34,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1788998400000,"iso":"2026-09-10T00:00:00Z","btc":{"netLongPct":21.33,"longUsd":34441416.99,"shortUsd":127016440.63,"netUsd":-92575023.64,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789084800000,"iso":"2026-09-11T00:00:00Z","btc":{"netLongPct":19.31,"longUsd":30840174.37,"shortUsd":128872657.22,"netUsd":-98032482.85,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789171200000,"iso":"2026-09-12T00:00:00Z","btc":{"netLongPct":29.78,"longUsd":56582145.73,"shortUsd":133393557.72,"netUsd":-76811411.99,"accounts":{"long":6,"short":13,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789257600000,"iso":"2026-09-13T00:00:00Z","btc":{"netLongPct":32.16,"longUsd":64125744.52,"shortUsd":135271259.61,"netUsd":-71145515.08,"accounts":{"long":6,"short":13,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789344000000,"iso":"2026-09-14T00:00:00Z","btc":{"netLongPct":17.96,"longUsd":29261574.55,"shortUsd":133631921.13,"netUsd":-104370346.58,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789430400000,"iso":"2026-09-15T00:00:00Z","btc":{"netLongPct":11.44,"longUsd":22725005.72,"shortUsd":175877928.77,"netUsd":-153152923.05,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789516800000,"iso":"2026-09-16T00:00:00Z","btc":{"netLongPct":8.54,"longUsd":18829940.72,"shortUsd":201617631.38,"netUsd":-182787690.65,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789603200000,"iso":"2026-09-17T00:00:00Z","btc":{"netLongPct":12.29,"longUsd":26982655.24,"shortUsd":192539140.89,"netUsd":-165556485.65,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789689600000,"iso":"2026-09-18T00:00:00Z","btc":{"netLongPct":12.79,"longUsd":26912220.33,"shortUsd":183562747.8,"netUsd":-156650527.48,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789776000000,"iso":"2026-09-19T00:00:00Z","btc":{"netLongPct":9.51,"longUsd":34066856.75,"shortUsd":324294231.48,"netUsd":-290227374.73,"accounts":{"long":3,"short":16,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789862400000,"iso":"2026-09-20T00:00:00Z","btc":{"netLongPct":14.29,"longUsd":52003041.66,"shortUsd":311805605.32,"netUsd":-259802563.66,"accounts":{"long":3,"short":16,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1789948800000,"iso":"2026-09-21T00:00:00Z","btc":{"netLongPct":9.93,"longUsd":41726997.15,"shortUsd":378623572.17,"netUsd":-336896575.03,"accounts":{"long":3,"short":15,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790035200000,"iso":"2026-09-22T00:00:00Z","btc":{"netLongPct":6.54,"longUsd":27210458.45,"shortUsd":388595751.69,"netUsd":-361385293.24,"accounts":{"long":3,"short":15,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790121600000,"iso":"2026-09-23T00:00:00Z","btc":{"netLongPct":3.16,"longUsd":10091047.33,"shortUsd":308813992.38,"netUsd":-298722945.05,"accounts":{"long":2,"short":16,"flat":12},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790208000000,"iso":"2026-09-24T00:00:00Z","btc":{"netLongPct":12.72,"longUsd":23523668.17,"shortUsd":161466725.94,"netUsd":-137943057.77,"accounts":{"long":6,"short":13,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790294400000,"iso":"2026-09-25T00:00:00Z","btc":{"netLongPct":6.04,"longUsd":12590771.15,"shortUsd":195911423.36,"netUsd":-183320652.21,"accounts":{"long":4,"short":16,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790380800000,"iso":"2026-09-26T00:00:00Z","btc":{"netLongPct":10.03,"longUsd":20556267.59,"shortUsd":184364946.58,"netUsd":-163808679.0,"accounts":{"long":5,"short":14,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790467200000,"iso":"2026-09-27T00:00:00Z","btc":{"netLongPct":6.09,"longUsd":12858800.89,"shortUsd":198389038.88,"netUsd":-185530237.98,"accounts":{"long":4,"short":15,"flat":11},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790553600000,"iso":"2026-09-28T00:00:00Z","btc":{"netLongPct":9.72,"longUsd":21380092.02,"shortUsd":198520015.06,"netUsd":-177139923.03,"accounts":{"long":5,"short":15,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790640000000,"iso":"2026-09-29T00:00:00Z","btc":{"netLongPct":11.19,"longUsd":23507349.32,"shortUsd":186544154.36,"netUsd":-163036805.04,"accounts":{"long":6,"short":14,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790726400000,"iso":"2026-09-30T00:00:00Z","btc":{"netLongPct":6.53,"longUsd":14419598.15,"shortUsd":206244643.07,"netUsd":-191825044.92,"accounts":{"long":4,"short":17,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790812800000,"iso":"2026-10-01T00:00:00Z","btc":{"netLongPct":8.93,"longUsd":21076804.91,"shortUsd":215066136.71,"netUsd":-193989331.8,"accounts":{"long":5,"short":15,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790899200000,"iso":"2026-10-02T00:00:00Z","btc":{"netLongPct":9.9,"longUsd":22290159.82,"shortUsd":202769979.59,"netUsd":-180479819.77,"accounts":{"long":6,"short":14,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1790985600000,"iso":"2026-10-03T00:00:00Z","btc":{"netLongPct":7.75,"longUsd":17011756.75,"shortUsd":202616598.78,"netUsd":-185604842.03,"accounts":{"long":5,"short":15,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791072000000,"iso":"2026-10-04T00:00:00Z","btc":{"netLongPct":5.85,"longUsd":13912577.44,"shortUsd":223748991.69,"netUsd":-209836414.25,"accounts":{"long":6,"short":15,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791158400000,"iso":"2026-10-05T00:00:00Z","btc":{"netLongPct":5.53,"longUsd":14741630.76,"shortUsd":251863464.54,"netUsd":-237121833.79,"accounts":{"long":4,"short":16,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791244800000,"iso":"2026-10-06T00:00:00Z","btc":{"netLongPct":4.72,"longUsd":13667368.76,"shortUsd":275655262.49,"netUsd":-261987893.73,"accounts":{"long":4,"short":16,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791331200000,"iso":"2026-10-07T00:00:00Z","btc":{"netLongPct":4.45,"longUsd":12504155.79,"shortUsd":268275563.48,"netUsd":-255771407.69,"accounts":{"long":3,"short":18,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791417600000,"iso":"2026-10-08T00:00:00Z","btc":{"netLongPct":7.77,"longUsd":17754140.44,"shortUsd":210726692.26,"netUsd":-192972551.82,"accounts":{"long":6,"short":15,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791504000000,"iso":"2026-10-09T00:00:00Z","btc":{"netLongPct":13.81,"longUsd":31151558.38,"shortUsd":194458188.69,"netUsd":-163306630.31,"accounts":{"long":8,"short":14,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791590400000,"iso":"2026-10-10T00:00:00Z","btc":{"netLongPct":9.45,"longUsd":20294975.66,"shortUsd":194432127.71,"netUsd":-174137152.05,"accounts":{"long":6,"short":14,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791676800000,"iso":"2026-10-11T00:00:00Z","btc":{"netLongPct":9.85,"longUsd":21697872.93,"shortUsd":198560531.56,"netUsd":-176862658.62,"accounts":{"long":7,"short":14,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791763200000,"iso":"2026-10-12T00:00:00Z","btc":{"netLongPct":4.7,"longUsd":10860541.56,"shortUsd":220185651.2,"netUsd":-209325109.64,"accounts":{"long":6,"short":17,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791849600000,"iso":"2026-10-13T00:00:00Z","btc":{"netLongPct":7.8,"longUsd":17035472.58,"shortUsd":201454856.04,"netUsd":-184419383.46,"accounts":{"long":6,"short":16,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1791936000000,"iso":"2026-10-14T00:00:00Z","btc":{"netLongPct":2.93,"longUsd":7544518.25,"shortUsd":249632067.53,"netUsd":-242087549.28,"accounts":{"long":3,"short":19,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792022400000,"iso":"2026-10-15T00:00:00Z","btc":{"netLongPct":3.47,"longUsd":9618130.64,"shortUsd":267281284.25,"netUsd":-257663153.61,"accounts":{"long":6,"short":16,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792108800000,"iso":"2026-10-16T00:00:00Z","btc":{"netLongPct":2.18,"longUsd":6031887.8,"shortUsd":270815716.41,"netUsd":-264783828.62,"accounts":{"long":2,"short":19,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792195200000,"iso":"2026-10-17T00:00:00Z","btc":{"netLongPct":4.0,"longUsd":11037668.3,"shortUsd":265155489.58,"netUsd":-254117821.28,"accounts":{"long":3,"short":17,"flat":10},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792281600000,"iso":"2026-10-18T00:00:00Z","btc":{"netLongPct":5.57,"longUsd":15048645.18,"shortUsd":254980895.16,"netUsd":-239932249.98,"accounts":{"long":3,"short":18,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792368000000,"iso":"2026-10-19T00:00:00Z","btc":{"netLongPct":16.89,"longUsd":45447545.3,"shortUsd":223614146.45,"netUsd":-178166601.15,"accounts":{"long":3,"short":18,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792454400000,"iso":"2026-10-20T00:00:00Z","btc":{"netLongPct":12.87,"longUsd":38329682.5,"shortUsd":259473098.08,"netUsd":-221143415.58,"accounts":{"long":4,"short":18,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792540800000,"iso":"2026-10-21T00:00:00Z","btc":{"netLongPct":8.99,"longUsd":26532069.1,"shortUsd":268613570.1,"netUsd":-242081501.0,"accounts":{"long":4,"short":18,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792627200000,"iso":"2026-10-22T00:00:00Z","btc":{"netLongPct":4.37,"longUsd":12798565.52,"shortUsd":280338657.66,"netUsd":-267540092.14,"accounts":{"long":3,"short":19,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792713600000,"iso":"2026-10-23T00:00:00Z","btc":{"netLongPct":4.03,"longUsd":13982151.26,"shortUsd":332982224.53,"netUsd":-319000073.27,"accounts":{"long":4,"short":18,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792800000000,"iso":"2026-10-24T00:00:00Z","btc":{"netLongPct":5.04,"longUsd":18503410.31,"shortUsd":348290060.62,"netUsd":-329786650.31,"accounts":{"long":5,"short":17,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792886400000,"iso":"2026-10-25T00:00:00Z","btc":{"netLongPct":7.39,"longUsd":25693497.48,"shortUsd":322170410.23,"netUsd":-296476912.76,"accounts":{"long":5,"short":16,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1792972800000,"iso":"2026-10-26T00:00:00Z","btc":{"netLongPct":8.84,"longUsd":29827152.15,"shortUsd":307446392.42,"netUsd":-277619240.27,"accounts":{"long":5,"short":17,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793059200000,"iso":"2026-10-27T00:00:00Z","btc":{"netLongPct":6.87,"longUsd":23159147.54,"shortUsd":313930425.07,"netUsd":-290771277.53,"accounts":{"long":5,"short":17,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793145600000,"iso":"2026-10-28T00:00:00Z","btc":{"netLongPct":7.74,"longUsd":26801802.44,"shortUsd":319384789.99,"netUsd":-292582987.55,"accounts":{"long":5,"short":17,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793232000000,"iso":"2026-10-29T00:00:00Z","btc":{"netLongPct":4.96,"longUsd":17584331.43,"shortUsd":336978685.32,"netUsd":-319394353.89,"accounts":{"long":4,"short":17,"flat":9},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793318400000,"iso":"2026-10-30T00:00:00Z","btc":{"netLongPct":10.24,"longUsd":36814893.83,"shortUsd":322543417.85,"netUsd":-285728524.02,"accounts":{"long":7,"short":17,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793404800000,"iso":"2026-10-31T00:00:00Z","btc":{"netLongPct":7.38,"longUsd":28517451.78,"shortUsd":358146577.3,"netUsd":-329629125.52,"accounts":{"long":3,"short":20,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793491200000,"iso":"2026-11-01T00:00:00Z","btc":{"netLongPct":7.52,"longUsd":28270101.8,"shortUsd":347615787.27,"netUsd":-319345685.47,"accounts":{"long":3,"short":19,"flat":8},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793577600000,"iso":"2026-11-02T00:00:00Z","btc":{"netLongPct":8.04,"longUsd":28159291.45,"shortUsd":322225639.59,"netUsd":-294066348.14,"accounts":{"long":4,"short":19,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793664000000,"iso":"2026-11-03T00:00:00Z","btc":{"netLongPct":13.09,"longUsd":44707751.14,"shortUsd":296779152.0,"netUsd":-252071400.86,"accounts":{"long":6,"short":17,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793750400000,"iso":"2026-11-04T00:00:00Z","btc":{"netLongPct":18.08,"longUsd":58041980.69,"shortUsd":263001812.76,"netUsd":-204959832.07,"accounts":{"long":8,"short":15,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793836800000,"iso":"2026-11-05T00:00:00Z","btc":{"netLongPct":9.55,"longUsd":27514841.77,"shortUsd":260512736.95,"netUsd":-232997895.18,"accounts":{"long":6,"short":17,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1793923200000,"iso":"2026-11-06T00:00:00Z","btc":{"netLongPct":6.48,"longUsd":23830186.42,"shortUsd":343749935.54,"netUsd":-319919749.12,"accounts":{"long":6,"short":19,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794009600000,"iso":"2026-11-07T00:00:00Z","btc":{"netLongPct":6.85,"longUsd":25272574.08,"shortUsd":343508897.46,"netUsd":-318236323.38,"accounts":{"long":6,"short":19,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794096000000,"iso":"2026-11-08T00:00:00Z","btc":{"netLongPct":6.18,"longUsd":22230112.19,"shortUsd":337613359.82,"netUsd":-315383247.62,"accounts":{"long":5,"short":20,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794182400000,"iso":"2026-11-09T00:00:00Z","btc":{"netLongPct":6.5,"longUsd":22431954.07,"shortUsd":322470751.26,"netUsd":-300038797.19,"accounts":{"long":6,"short":19,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794268800000,"iso":"2026-11-10T00:00:00Z","btc":{"netLongPct":7.04,"longUsd":23415567.34,"shortUsd":309085404.78,"netUsd":-285669837.44,"accounts":{"long":7,"short":18,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794355200000,"iso":"2026-11-11T00:00:00Z","btc":{"netLongPct":8.24,"longUsd":26485200.24,"shortUsd":294776414.76,"netUsd":-268291214.51,"accounts":{"long":8,"short":17,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794441600000,"iso":"2026-11-12T00:00:00Z","btc":{"netLongPct":10.92,"longUsd":33913528.26,"shortUsd":276787450.51,"netUsd":-242873922.26,"accounts":{"long":8,"short":17,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794528000000,"iso":"2026-11-13T00:00:00Z","btc":{"netLongPct":9.33,"longUsd":27325151.66,"shortUsd":265430142.3,"netUsd":-238104990.63,"accounts":{"long":8,"short":17,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794614400000,"iso":"2026-11-14T00:00:00Z","btc":{"netLongPct":9.99,"longUsd":30692769.85,"shortUsd":276502969.5,"netUsd":-245810199.65,"accounts":{"long":9,"short":16,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794700800000,"iso":"2026-11-15T00:00:00Z","btc":{"netLongPct":13.27,"longUsd":45195773.37,"shortUsd":295446789.7,"netUsd":-250251016.33,"accounts":{"long":8,"short":19,"flat":3},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794787200000,"iso":"2026-11-16T00:00:00Z","btc":{"netLongPct":11.77,"longUsd":39223837.93,"shortUsd":294072675.31,"netUsd":-254848837.38,"accounts":{"long":9,"short":16,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794873600000,"iso":"2026-11-17T00:00:00Z","btc":{"netLongPct":11.47,"longUsd":38598367.96,"shortUsd":298024604.68,"netUsd":-259426236.72,"accounts":{"long":7,"short":18,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1794960000000,"iso":"2026-11-18T00:00:00Z","btc":{"netLongPct":11.65,"longUsd":42216926.24,"shortUsd":320006454.04,"netUsd":-277789527.8,"accounts":{"long":6,"short":19,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795046400000,"iso":"2026-11-19T00:00:00Z","btc":{"netLongPct":11.29,"longUsd":39460306.67,"shortUsd":310171239.97,"netUsd":-270710933.3,"accounts":{"long":9,"short":16,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795132800000,"iso":"2026-11-20T00:00:00Z","btc":{"netLongPct":14.14,"longUsd":48273525.14,"shortUsd":293004490.81,"netUsd":-244730965.67,"accounts":{"long":10,"short":16,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795219200000,"iso":"2026-11-21T00:00:00Z","btc":{"netLongPct":22.92,"longUsd":85279591.25,"shortUsd":286726638.19,"netUsd":-201447046.94,"accounts":{"long":8,"short":18,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795305600000,"iso":"2026-11-22T00:00:00Z","btc":{"netLongPct":23.23,"longUsd":89838111.94,"shortUsd":296818690.25,"netUsd":-206980578.31,"accounts":{"long":8,"short":18,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795392000000,"iso":"2026-11-23T00:00:00Z","btc":{"netLongPct":23.25,"longUsd":90848073.1,"shortUsd":299846015.43,"netUsd":-208997942.33,"accounts":{"long":6,"short":20,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795478400000,"iso":"2026-11-24T00:00:00Z","btc":{"netLongPct":21.28,"longUsd":76813250.97,"shortUsd":284187971.69,"netUsd":-207374720.72,"accounts":{"long":5,"short":18,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795564800000,"iso":"2026-11-25T00:00:00Z","btc":{"netLongPct":26.24,"longUsd":74648632.91,"shortUsd":209857249.84,"netUsd":-135208616.94,"accounts":{"long":7,"short":18,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795651200000,"iso":"2026-11-26T00:00:00Z","btc":{"netLongPct":21.65,"longUsd":60715541.99,"shortUsd":219664961.8,"netUsd":-158949419.81,"accounts":{"long":7,"short":18,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795737600000,"iso":"2026-11-27T00:00:00Z","btc":{"netLongPct":18.57,"longUsd":56371708.61,"shortUsd":247120044.82,"netUsd":-190748336.21,"accounts":{"long":4,"short":20,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795824000000,"iso":"2026-11-28T00:00:00Z","btc":{"netLongPct":20.23,"longUsd":62461478.5,"shortUsd":246281290.52,"netUsd":-183819812.01,"accounts":{"long":6,"short":18,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795910400000,"iso":"2026-11-29T00:00:00Z","btc":{"netLongPct":21.23,"longUsd":60779305.64,"shortUsd":225502262.12,"netUsd":-164722956.47,"accounts":{"long":6,"short":18,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1795996800000,"iso":"2026-11-30T00:00:00Z","btc":{"netLongPct":18.34,"longUsd":57309723.53,"shortUsd":255202569.29,"netUsd":-197892845.77,"accounts":{"long":4,"short":20,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796083200000,"iso":"2026-12-01T00:00:00Z","btc":{"netLongPct":16.79,"longUsd":56902384.76,"shortUsd":281906381.95,"netUsd":-225003997.19,"accounts":{"long":4,"short":20,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796169600000,"iso":"2026-12-02T00:00:00Z","btc":{"netLongPct":18.8,"longUsd":56618866.99,"shortUsd":244525035.88,"netUsd":-187906168.9,"accounts":{"long":5,"short":19,"flat":6},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796256000000,"iso":"2026-12-03T00:00:00Z","btc":{"netLongPct":28.1,"longUsd":113341196.48,"shortUsd":289941144.53,"netUsd":-176599948.05,"accounts":{"long":7,"short":22,"flat":1},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796342400000,"iso":"2026-12-04T00:00:00Z","btc":{"netLongPct":23.22,"longUsd":85840503.45,"shortUsd":283895409.77,"netUsd":-198054906.33,"accounts":{"long":9,"short":20,"flat":1},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796428800000,"iso":"2026-12-05T00:00:00Z","btc":{"netLongPct":24.25,"longUsd":93120050.28,"shortUsd":290924204.34,"netUsd":-197804154.06,"accounts":{"long":12,"short":17,"flat":1},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796515200000,"iso":"2026-12-06T00:00:00Z","btc":{"netLongPct":14.25,"longUsd":51177956.34,"shortUsd":307925464.16,"netUsd":-256747507.82,"accounts":{"long":10,"short":19,"flat":1},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796601600000,"iso":"2026-12-07T00:00:00Z","btc":{"netLongPct":12.89,"longUsd":49698126.24,"shortUsd":335944039.62,"netUsd":-286245913.38,"accounts":{"long":8,"short":20,"flat":2},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796688000000,"iso":"2026-12-08T00:00:00Z","btc":{"netLongPct":13.71,"longUsd":43311343.39,"shortUsd":272635948.8,"netUsd":-229324605.4,"accounts":{"long":8,"short":17,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796774400000,"iso":"2026-12-09T00:00:00Z","btc":{"netLongPct":13.85,"longUsd":43582601.87,"shortUsd":271032012.71,"netUsd":-227449410.84,"accounts":{"long":9,"short":16,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796860800000,"iso":"2026-12-10T00:00:00Z","btc":{"netLongPct":14.12,"longUsd":40455503.34,"shortUsd":245988540.21,"netUsd":-205533036.88,"accounts":{"long":7,"short":18,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1796947200000,"iso":"2026-12-11T00:00:00Z","btc":{"netLongPct":10.56,"longUsd":21101509.31,"shortUsd":178707902.39,"netUsd":-157606393.08,"accounts":{"long":7,"short":16,"flat":7},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1797033600000,"iso":"2026-12-12T00:00:00Z","btc":{"netLongPct":9.15,"longUsd":22435406.3,"shortUsd":222875008.37,"netUsd":-200439602.06,"accounts":{"long":6,"short":20,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1797120000000,"iso":"2026-12-13T00:00:00Z","btc":{"netLongPct":9.0,"longUsd":22915196.47,"shortUsd":231728580.69,"netUsd":-208813384.22,"accounts":{"long":6,"short":19,"flat":5},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1797206400000,"iso":"2026-12-14T00:00:00Z","btc":{"netLongPct":13.24,"longUsd":30100869.4,"shortUsd":197275368.97,"netUsd":-167174499.57,"accounts":{"long":8,"short":18,"flat":4},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"},{"ts":1797292800000,"iso":"2026-12-15T00:00:00Z","btc":{"netLongPct":13.18,"longUsd":34578000.98,"shortUsd":227754008.0,"netUsd":-193176007.02,"accounts":{"long":9,"short":20,"flat":1},"coverage":{"ok":30,"total":30}},"xf":true,"src":"funding"}]}
+{
+  "version": 1,
+  "updated": "2026-12-15T01:52:39.104Z",
+  "wallets": [
+    "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
+    "0xfc667adba8d4837586078f4fdcdc29804337ca06",
+    "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
+    "0x856c35038594767646266bc7fd68dc26480e910d",
+    "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
+    "0x484bc1608211d0604bf70bae72792a56884562f8",
+    "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+    "0x7fdafde5cfb5465924316eced2d3715494c517d1",
+    "0xfc27136e42af1732ddc9ce2605ea9bff1b959d9d",
+    "0x64b766b07362405a9cc19c2226490f3015929da9",
+    "0xc26cbb6483229e0d0f9a1cab675271eda535b8f4",
+    "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+    "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
+    "0x960b6c2c4b1498681b8422eb572a8b3a6aa3f0fc",
+    "0xebe126adabe1a8f08d3ce53b45e7cc994ca14070",
+    "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+    "0xb8ebd6ed57f4102be5b1caf60d01dd1c9f270f94",
+    "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
+    "0x007d76eec0ba411ce873a8819df50dd443d967a0",
+    "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
+    "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
+    "0x77662182fbcc368f94a1dcfd55cacffc1ec10471",
+    "0x03ef8f736498047c3349bb2c18311d1bb4a79054",
+    "0xec85bc052ec5b6d6cb2b40f5caa45e39b61a77fe",
+    "0x31dea2516beee92135b96f464eeec3cf292a13f2",
+    "0x92cbb22a9b9fc01da9914c9b39ed904dd61b859c",
+    "0x7a8dcc5e6f70afe4d710fdc270224971088dacf4",
+    "0x17c3c8fdbcb7d1b240ce08965e09b1fc91cba868",
+    "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+    "0xdd53c5297309130ab5fe5623dc905752e3342b13"
+  ],
+  "scope": "BTC",
+  "snapshots": [
+    {
+      "ts": 1788220800000,
+      "iso": "2026-09-01T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.88,
+        "longUsd": 23538906.4,
+        "shortUsd": 159208157.88,
+        "netUsd": -135669251.48,
+        "accounts": {
+          "long": 4,
+          "short": 14,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788307200000,
+      "iso": "2026-09-02T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.56,
+        "longUsd": 29342474.12,
+        "shortUsd": 172235990.45,
+        "netUsd": -142893516.33,
+        "accounts": {
+          "long": 4,
+          "short": 14,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788393600000,
+      "iso": "2026-09-03T00:00:00Z",
+      "btc": {
+        "netLongPct": 16.32,
+        "longUsd": 27525327.26,
+        "shortUsd": 141168306.11,
+        "netUsd": -113642978.85,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788480000000,
+      "iso": "2026-09-04T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.88,
+        "longUsd": 18359496.46,
+        "shortUsd": 105017344.41,
+        "netUsd": -86657847.95,
+        "accounts": {
+          "long": 5,
+          "short": 13,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788566400000,
+      "iso": "2026-09-05T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.5,
+        "longUsd": 11196716.53,
+        "shortUsd": 120460893.68,
+        "netUsd": -109264177.15,
+        "accounts": {
+          "long": 3,
+          "short": 15,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788652800000,
+      "iso": "2026-09-06T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.09,
+        "longUsd": 9943611.33,
+        "shortUsd": 130207640.94,
+        "netUsd": -120264029.62,
+        "accounts": {
+          "long": 2,
+          "short": 16,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788739200000,
+      "iso": "2026-09-07T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.82,
+        "longUsd": 21774230.64,
+        "shortUsd": 125174227.02,
+        "netUsd": -103399996.38,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788825600000,
+      "iso": "2026-09-08T00:00:00Z",
+      "btc": {
+        "netLongPct": 25.02,
+        "longUsd": 34877326.3,
+        "shortUsd": 104505911.51,
+        "netUsd": -69628585.2,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788912000000,
+      "iso": "2026-09-09T00:00:00Z",
+      "btc": {
+        "netLongPct": 20.35,
+        "longUsd": 28550834.72,
+        "shortUsd": 111722737.06,
+        "netUsd": -83171902.34,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1788998400000,
+      "iso": "2026-09-10T00:00:00Z",
+      "btc": {
+        "netLongPct": 21.33,
+        "longUsd": 34441416.99,
+        "shortUsd": 127016440.63,
+        "netUsd": -92575023.64,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789084800000,
+      "iso": "2026-09-11T00:00:00Z",
+      "btc": {
+        "netLongPct": 19.31,
+        "longUsd": 30840174.37,
+        "shortUsd": 128872657.22,
+        "netUsd": -98032482.85,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789171200000,
+      "iso": "2026-09-12T00:00:00Z",
+      "btc": {
+        "netLongPct": 29.78,
+        "longUsd": 56582145.73,
+        "shortUsd": 133393557.72,
+        "netUsd": -76811411.99,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789257600000,
+      "iso": "2026-09-13T00:00:00Z",
+      "btc": {
+        "netLongPct": 32.16,
+        "longUsd": 64125744.52,
+        "shortUsd": 135271259.61,
+        "netUsd": -71145515.08,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789344000000,
+      "iso": "2026-09-14T00:00:00Z",
+      "btc": {
+        "netLongPct": 17.96,
+        "longUsd": 29261574.55,
+        "shortUsd": 133631921.13,
+        "netUsd": -104370346.58,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789430400000,
+      "iso": "2026-09-15T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.44,
+        "longUsd": 22725005.72,
+        "shortUsd": 175877928.77,
+        "netUsd": -153152923.05,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789516800000,
+      "iso": "2026-09-16T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.54,
+        "longUsd": 18829940.72,
+        "shortUsd": 201617631.38,
+        "netUsd": -182787690.65,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789603200000,
+      "iso": "2026-09-17T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.29,
+        "longUsd": 26982655.24,
+        "shortUsd": 192539140.89,
+        "netUsd": -165556485.65,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789689600000,
+      "iso": "2026-09-18T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.79,
+        "longUsd": 26912220.33,
+        "shortUsd": 183562747.8,
+        "netUsd": -156650527.48,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789776000000,
+      "iso": "2026-09-19T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.51,
+        "longUsd": 34066856.75,
+        "shortUsd": 324294231.48,
+        "netUsd": -290227374.73,
+        "accounts": {
+          "long": 3,
+          "short": 16,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789862400000,
+      "iso": "2026-09-20T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.29,
+        "longUsd": 52003041.66,
+        "shortUsd": 311805605.32,
+        "netUsd": -259802563.66,
+        "accounts": {
+          "long": 3,
+          "short": 16,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1789948800000,
+      "iso": "2026-09-21T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.93,
+        "longUsd": 41726997.15,
+        "shortUsd": 378623572.17,
+        "netUsd": -336896575.03,
+        "accounts": {
+          "long": 3,
+          "short": 15,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790035200000,
+      "iso": "2026-09-22T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.54,
+        "longUsd": 27210458.45,
+        "shortUsd": 388595751.69,
+        "netUsd": -361385293.24,
+        "accounts": {
+          "long": 3,
+          "short": 15,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790121600000,
+      "iso": "2026-09-23T00:00:00Z",
+      "btc": {
+        "netLongPct": 3.16,
+        "longUsd": 10091047.33,
+        "shortUsd": 308813992.38,
+        "netUsd": -298722945.05,
+        "accounts": {
+          "long": 2,
+          "short": 16,
+          "flat": 12
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790208000000,
+      "iso": "2026-09-24T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.72,
+        "longUsd": 23523668.17,
+        "shortUsd": 161466725.94,
+        "netUsd": -137943057.77,
+        "accounts": {
+          "long": 6,
+          "short": 13,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790294400000,
+      "iso": "2026-09-25T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.04,
+        "longUsd": 12590771.15,
+        "shortUsd": 195911423.36,
+        "netUsd": -183320652.21,
+        "accounts": {
+          "long": 4,
+          "short": 16,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790380800000,
+      "iso": "2026-09-26T00:00:00Z",
+      "btc": {
+        "netLongPct": 10.03,
+        "longUsd": 20556267.59,
+        "shortUsd": 184364946.58,
+        "netUsd": -163808679.0,
+        "accounts": {
+          "long": 5,
+          "short": 14,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790467200000,
+      "iso": "2026-09-27T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.09,
+        "longUsd": 12858800.89,
+        "shortUsd": 198389038.88,
+        "netUsd": -185530237.98,
+        "accounts": {
+          "long": 4,
+          "short": 15,
+          "flat": 11
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790553600000,
+      "iso": "2026-09-28T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.72,
+        "longUsd": 21380092.02,
+        "shortUsd": 198520015.06,
+        "netUsd": -177139923.03,
+        "accounts": {
+          "long": 5,
+          "short": 15,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790640000000,
+      "iso": "2026-09-29T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.19,
+        "longUsd": 23507349.32,
+        "shortUsd": 186544154.36,
+        "netUsd": -163036805.04,
+        "accounts": {
+          "long": 6,
+          "short": 14,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790726400000,
+      "iso": "2026-09-30T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.53,
+        "longUsd": 14419598.15,
+        "shortUsd": 206244643.07,
+        "netUsd": -191825044.92,
+        "accounts": {
+          "long": 4,
+          "short": 17,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790812800000,
+      "iso": "2026-10-01T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.93,
+        "longUsd": 21076804.91,
+        "shortUsd": 215066136.71,
+        "netUsd": -193989331.8,
+        "accounts": {
+          "long": 5,
+          "short": 15,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790899200000,
+      "iso": "2026-10-02T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.9,
+        "longUsd": 22290159.82,
+        "shortUsd": 202769979.59,
+        "netUsd": -180479819.77,
+        "accounts": {
+          "long": 6,
+          "short": 14,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1790985600000,
+      "iso": "2026-10-03T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.75,
+        "longUsd": 17011756.75,
+        "shortUsd": 202616598.78,
+        "netUsd": -185604842.03,
+        "accounts": {
+          "long": 5,
+          "short": 15,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791072000000,
+      "iso": "2026-10-04T00:00:00Z",
+      "btc": {
+        "netLongPct": 5.85,
+        "longUsd": 13912577.44,
+        "shortUsd": 223748991.69,
+        "netUsd": -209836414.25,
+        "accounts": {
+          "long": 6,
+          "short": 15,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791158400000,
+      "iso": "2026-10-05T00:00:00Z",
+      "btc": {
+        "netLongPct": 5.53,
+        "longUsd": 14741630.76,
+        "shortUsd": 251863464.54,
+        "netUsd": -237121833.79,
+        "accounts": {
+          "long": 4,
+          "short": 16,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791244800000,
+      "iso": "2026-10-06T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.72,
+        "longUsd": 13667368.76,
+        "shortUsd": 275655262.49,
+        "netUsd": -261987893.73,
+        "accounts": {
+          "long": 4,
+          "short": 16,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791331200000,
+      "iso": "2026-10-07T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.45,
+        "longUsd": 12504155.79,
+        "shortUsd": 268275563.48,
+        "netUsd": -255771407.69,
+        "accounts": {
+          "long": 3,
+          "short": 18,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791417600000,
+      "iso": "2026-10-08T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.77,
+        "longUsd": 17754140.44,
+        "shortUsd": 210726692.26,
+        "netUsd": -192972551.82,
+        "accounts": {
+          "long": 6,
+          "short": 15,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791504000000,
+      "iso": "2026-10-09T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.81,
+        "longUsd": 31151558.38,
+        "shortUsd": 194458188.69,
+        "netUsd": -163306630.31,
+        "accounts": {
+          "long": 8,
+          "short": 14,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791590400000,
+      "iso": "2026-10-10T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.45,
+        "longUsd": 20294975.66,
+        "shortUsd": 194432127.71,
+        "netUsd": -174137152.05,
+        "accounts": {
+          "long": 6,
+          "short": 14,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791676800000,
+      "iso": "2026-10-11T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.85,
+        "longUsd": 21697872.93,
+        "shortUsd": 198560531.56,
+        "netUsd": -176862658.62,
+        "accounts": {
+          "long": 7,
+          "short": 14,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791763200000,
+      "iso": "2026-10-12T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.7,
+        "longUsd": 10860541.56,
+        "shortUsd": 220185651.2,
+        "netUsd": -209325109.64,
+        "accounts": {
+          "long": 6,
+          "short": 17,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791849600000,
+      "iso": "2026-10-13T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.8,
+        "longUsd": 17035472.58,
+        "shortUsd": 201454856.04,
+        "netUsd": -184419383.46,
+        "accounts": {
+          "long": 6,
+          "short": 16,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1791936000000,
+      "iso": "2026-10-14T00:00:00Z",
+      "btc": {
+        "netLongPct": 2.93,
+        "longUsd": 7544518.25,
+        "shortUsd": 249632067.53,
+        "netUsd": -242087549.28,
+        "accounts": {
+          "long": 3,
+          "short": 19,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792022400000,
+      "iso": "2026-10-15T00:00:00Z",
+      "btc": {
+        "netLongPct": 3.47,
+        "longUsd": 9618130.64,
+        "shortUsd": 267281284.25,
+        "netUsd": -257663153.61,
+        "accounts": {
+          "long": 6,
+          "short": 16,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792108800000,
+      "iso": "2026-10-16T00:00:00Z",
+      "btc": {
+        "netLongPct": 2.18,
+        "longUsd": 6031887.8,
+        "shortUsd": 270815716.41,
+        "netUsd": -264783828.62,
+        "accounts": {
+          "long": 2,
+          "short": 19,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792195200000,
+      "iso": "2026-10-17T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.0,
+        "longUsd": 11037668.3,
+        "shortUsd": 265155489.58,
+        "netUsd": -254117821.28,
+        "accounts": {
+          "long": 3,
+          "short": 17,
+          "flat": 10
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792281600000,
+      "iso": "2026-10-18T00:00:00Z",
+      "btc": {
+        "netLongPct": 5.57,
+        "longUsd": 15048645.18,
+        "shortUsd": 254980895.16,
+        "netUsd": -239932249.98,
+        "accounts": {
+          "long": 3,
+          "short": 18,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792368000000,
+      "iso": "2026-10-19T00:00:00Z",
+      "btc": {
+        "netLongPct": 16.89,
+        "longUsd": 45447545.3,
+        "shortUsd": 223614146.45,
+        "netUsd": -178166601.15,
+        "accounts": {
+          "long": 3,
+          "short": 18,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792454400000,
+      "iso": "2026-10-20T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.87,
+        "longUsd": 38329682.5,
+        "shortUsd": 259473098.08,
+        "netUsd": -221143415.58,
+        "accounts": {
+          "long": 4,
+          "short": 18,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792540800000,
+      "iso": "2026-10-21T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.99,
+        "longUsd": 26532069.1,
+        "shortUsd": 268613570.1,
+        "netUsd": -242081501.0,
+        "accounts": {
+          "long": 4,
+          "short": 18,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792627200000,
+      "iso": "2026-10-22T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.37,
+        "longUsd": 12798565.52,
+        "shortUsd": 280338657.66,
+        "netUsd": -267540092.14,
+        "accounts": {
+          "long": 3,
+          "short": 19,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792713600000,
+      "iso": "2026-10-23T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.03,
+        "longUsd": 13982151.26,
+        "shortUsd": 332982224.53,
+        "netUsd": -319000073.27,
+        "accounts": {
+          "long": 4,
+          "short": 18,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792800000000,
+      "iso": "2026-10-24T00:00:00Z",
+      "btc": {
+        "netLongPct": 5.04,
+        "longUsd": 18503410.31,
+        "shortUsd": 348290060.62,
+        "netUsd": -329786650.31,
+        "accounts": {
+          "long": 5,
+          "short": 17,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792886400000,
+      "iso": "2026-10-25T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.39,
+        "longUsd": 25693497.48,
+        "shortUsd": 322170410.23,
+        "netUsd": -296476912.76,
+        "accounts": {
+          "long": 5,
+          "short": 16,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1792972800000,
+      "iso": "2026-10-26T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.84,
+        "longUsd": 29827152.15,
+        "shortUsd": 307446392.42,
+        "netUsd": -277619240.27,
+        "accounts": {
+          "long": 5,
+          "short": 17,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793059200000,
+      "iso": "2026-10-27T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.87,
+        "longUsd": 23159147.54,
+        "shortUsd": 313930425.07,
+        "netUsd": -290771277.53,
+        "accounts": {
+          "long": 5,
+          "short": 17,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793145600000,
+      "iso": "2026-10-28T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.74,
+        "longUsd": 26801802.44,
+        "shortUsd": 319384789.99,
+        "netUsd": -292582987.55,
+        "accounts": {
+          "long": 5,
+          "short": 17,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793232000000,
+      "iso": "2026-10-29T00:00:00Z",
+      "btc": {
+        "netLongPct": 4.96,
+        "longUsd": 17584331.43,
+        "shortUsd": 336978685.32,
+        "netUsd": -319394353.89,
+        "accounts": {
+          "long": 4,
+          "short": 17,
+          "flat": 9
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793318400000,
+      "iso": "2026-10-30T00:00:00Z",
+      "btc": {
+        "netLongPct": 10.24,
+        "longUsd": 36814893.83,
+        "shortUsd": 322543417.85,
+        "netUsd": -285728524.02,
+        "accounts": {
+          "long": 7,
+          "short": 17,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793404800000,
+      "iso": "2026-10-31T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.38,
+        "longUsd": 28517451.78,
+        "shortUsd": 358146577.3,
+        "netUsd": -329629125.52,
+        "accounts": {
+          "long": 3,
+          "short": 20,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793491200000,
+      "iso": "2026-11-01T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.52,
+        "longUsd": 28270101.8,
+        "shortUsd": 347615787.27,
+        "netUsd": -319345685.47,
+        "accounts": {
+          "long": 3,
+          "short": 19,
+          "flat": 8
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793577600000,
+      "iso": "2026-11-02T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.04,
+        "longUsd": 28159291.45,
+        "shortUsd": 322225639.59,
+        "netUsd": -294066348.14,
+        "accounts": {
+          "long": 4,
+          "short": 19,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793664000000,
+      "iso": "2026-11-03T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.09,
+        "longUsd": 44707751.14,
+        "shortUsd": 296779152.0,
+        "netUsd": -252071400.86,
+        "accounts": {
+          "long": 6,
+          "short": 17,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793750400000,
+      "iso": "2026-11-04T00:00:00Z",
+      "btc": {
+        "netLongPct": 18.08,
+        "longUsd": 58041980.69,
+        "shortUsd": 263001812.76,
+        "netUsd": -204959832.07,
+        "accounts": {
+          "long": 8,
+          "short": 15,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793836800000,
+      "iso": "2026-11-05T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.55,
+        "longUsd": 27514841.77,
+        "shortUsd": 260512736.95,
+        "netUsd": -232997895.18,
+        "accounts": {
+          "long": 6,
+          "short": 17,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1793923200000,
+      "iso": "2026-11-06T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.48,
+        "longUsd": 23830186.42,
+        "shortUsd": 343749935.54,
+        "netUsd": -319919749.12,
+        "accounts": {
+          "long": 6,
+          "short": 19,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794009600000,
+      "iso": "2026-11-07T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.85,
+        "longUsd": 25272574.08,
+        "shortUsd": 343508897.46,
+        "netUsd": -318236323.38,
+        "accounts": {
+          "long": 6,
+          "short": 19,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794096000000,
+      "iso": "2026-11-08T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.18,
+        "longUsd": 22230112.19,
+        "shortUsd": 337613359.82,
+        "netUsd": -315383247.62,
+        "accounts": {
+          "long": 5,
+          "short": 20,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794182400000,
+      "iso": "2026-11-09T00:00:00Z",
+      "btc": {
+        "netLongPct": 6.5,
+        "longUsd": 22431954.07,
+        "shortUsd": 322470751.26,
+        "netUsd": -300038797.19,
+        "accounts": {
+          "long": 6,
+          "short": 19,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794268800000,
+      "iso": "2026-11-10T00:00:00Z",
+      "btc": {
+        "netLongPct": 7.04,
+        "longUsd": 23415567.34,
+        "shortUsd": 309085404.78,
+        "netUsd": -285669837.44,
+        "accounts": {
+          "long": 7,
+          "short": 18,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794355200000,
+      "iso": "2026-11-11T00:00:00Z",
+      "btc": {
+        "netLongPct": 8.24,
+        "longUsd": 26485200.24,
+        "shortUsd": 294776414.76,
+        "netUsd": -268291214.51,
+        "accounts": {
+          "long": 8,
+          "short": 17,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794441600000,
+      "iso": "2026-11-12T00:00:00Z",
+      "btc": {
+        "netLongPct": 10.92,
+        "longUsd": 33913528.26,
+        "shortUsd": 276787450.51,
+        "netUsd": -242873922.26,
+        "accounts": {
+          "long": 8,
+          "short": 17,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794528000000,
+      "iso": "2026-11-13T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.33,
+        "longUsd": 27325151.66,
+        "shortUsd": 265430142.3,
+        "netUsd": -238104990.63,
+        "accounts": {
+          "long": 8,
+          "short": 17,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794614400000,
+      "iso": "2026-11-14T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.99,
+        "longUsd": 30692769.85,
+        "shortUsd": 276502969.5,
+        "netUsd": -245810199.65,
+        "accounts": {
+          "long": 9,
+          "short": 16,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794700800000,
+      "iso": "2026-11-15T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.27,
+        "longUsd": 45195773.37,
+        "shortUsd": 295446789.7,
+        "netUsd": -250251016.33,
+        "accounts": {
+          "long": 8,
+          "short": 19,
+          "flat": 3
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794787200000,
+      "iso": "2026-11-16T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.77,
+        "longUsd": 39223837.93,
+        "shortUsd": 294072675.31,
+        "netUsd": -254848837.38,
+        "accounts": {
+          "long": 9,
+          "short": 16,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794873600000,
+      "iso": "2026-11-17T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.47,
+        "longUsd": 38598367.96,
+        "shortUsd": 298024604.68,
+        "netUsd": -259426236.72,
+        "accounts": {
+          "long": 7,
+          "short": 18,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1794960000000,
+      "iso": "2026-11-18T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.65,
+        "longUsd": 42216926.24,
+        "shortUsd": 320006454.04,
+        "netUsd": -277789527.8,
+        "accounts": {
+          "long": 6,
+          "short": 19,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795046400000,
+      "iso": "2026-11-19T00:00:00Z",
+      "btc": {
+        "netLongPct": 11.29,
+        "longUsd": 39460306.67,
+        "shortUsd": 310171239.97,
+        "netUsd": -270710933.3,
+        "accounts": {
+          "long": 9,
+          "short": 16,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795132800000,
+      "iso": "2026-11-20T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.14,
+        "longUsd": 48273525.14,
+        "shortUsd": 293004490.81,
+        "netUsd": -244730965.67,
+        "accounts": {
+          "long": 10,
+          "short": 16,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795219200000,
+      "iso": "2026-11-21T00:00:00Z",
+      "btc": {
+        "netLongPct": 22.92,
+        "longUsd": 85279591.25,
+        "shortUsd": 286726638.19,
+        "netUsd": -201447046.94,
+        "accounts": {
+          "long": 8,
+          "short": 18,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795305600000,
+      "iso": "2026-11-22T00:00:00Z",
+      "btc": {
+        "netLongPct": 23.23,
+        "longUsd": 89838111.94,
+        "shortUsd": 296818690.25,
+        "netUsd": -206980578.31,
+        "accounts": {
+          "long": 8,
+          "short": 18,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795392000000,
+      "iso": "2026-11-23T00:00:00Z",
+      "btc": {
+        "netLongPct": 23.25,
+        "longUsd": 90848073.1,
+        "shortUsd": 299846015.43,
+        "netUsd": -208997942.33,
+        "accounts": {
+          "long": 6,
+          "short": 20,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795478400000,
+      "iso": "2026-11-24T00:00:00Z",
+      "btc": {
+        "netLongPct": 21.28,
+        "longUsd": 76813250.97,
+        "shortUsd": 284187971.69,
+        "netUsd": -207374720.72,
+        "accounts": {
+          "long": 5,
+          "short": 18,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795564800000,
+      "iso": "2026-11-25T00:00:00Z",
+      "btc": {
+        "netLongPct": 26.24,
+        "longUsd": 74648632.91,
+        "shortUsd": 209857249.84,
+        "netUsd": -135208616.94,
+        "accounts": {
+          "long": 7,
+          "short": 18,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795651200000,
+      "iso": "2026-11-26T00:00:00Z",
+      "btc": {
+        "netLongPct": 21.65,
+        "longUsd": 60715541.99,
+        "shortUsd": 219664961.8,
+        "netUsd": -158949419.81,
+        "accounts": {
+          "long": 7,
+          "short": 18,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795737600000,
+      "iso": "2026-11-27T00:00:00Z",
+      "btc": {
+        "netLongPct": 18.57,
+        "longUsd": 56371708.61,
+        "shortUsd": 247120044.82,
+        "netUsd": -190748336.21,
+        "accounts": {
+          "long": 4,
+          "short": 20,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795824000000,
+      "iso": "2026-11-28T00:00:00Z",
+      "btc": {
+        "netLongPct": 20.23,
+        "longUsd": 62461478.5,
+        "shortUsd": 246281290.52,
+        "netUsd": -183819812.01,
+        "accounts": {
+          "long": 6,
+          "short": 18,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795910400000,
+      "iso": "2026-11-29T00:00:00Z",
+      "btc": {
+        "netLongPct": 21.23,
+        "longUsd": 60779305.64,
+        "shortUsd": 225502262.12,
+        "netUsd": -164722956.47,
+        "accounts": {
+          "long": 6,
+          "short": 18,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1795996800000,
+      "iso": "2026-11-30T00:00:00Z",
+      "btc": {
+        "netLongPct": 18.34,
+        "longUsd": 57309723.53,
+        "shortUsd": 255202569.29,
+        "netUsd": -197892845.77,
+        "accounts": {
+          "long": 4,
+          "short": 20,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796083200000,
+      "iso": "2026-12-01T00:00:00Z",
+      "btc": {
+        "netLongPct": 16.79,
+        "longUsd": 56902384.76,
+        "shortUsd": 281906381.95,
+        "netUsd": -225003997.19,
+        "accounts": {
+          "long": 4,
+          "short": 20,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796169600000,
+      "iso": "2026-12-02T00:00:00Z",
+      "btc": {
+        "netLongPct": 18.8,
+        "longUsd": 56618866.99,
+        "shortUsd": 244525035.88,
+        "netUsd": -187906168.9,
+        "accounts": {
+          "long": 5,
+          "short": 19,
+          "flat": 6
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796256000000,
+      "iso": "2026-12-03T00:00:00Z",
+      "btc": {
+        "netLongPct": 28.1,
+        "longUsd": 113341196.48,
+        "shortUsd": 289941144.53,
+        "netUsd": -176599948.05,
+        "accounts": {
+          "long": 7,
+          "short": 22,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796342400000,
+      "iso": "2026-12-04T00:00:00Z",
+      "btc": {
+        "netLongPct": 23.22,
+        "longUsd": 85840503.45,
+        "shortUsd": 283895409.77,
+        "netUsd": -198054906.33,
+        "accounts": {
+          "long": 9,
+          "short": 20,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796428800000,
+      "iso": "2026-12-05T00:00:00Z",
+      "btc": {
+        "netLongPct": 24.25,
+        "longUsd": 93120050.28,
+        "shortUsd": 290924204.34,
+        "netUsd": -197804154.06,
+        "accounts": {
+          "long": 12,
+          "short": 17,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796515200000,
+      "iso": "2026-12-06T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.25,
+        "longUsd": 51177956.34,
+        "shortUsd": 307925464.16,
+        "netUsd": -256747507.82,
+        "accounts": {
+          "long": 10,
+          "short": 19,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796601600000,
+      "iso": "2026-12-07T00:00:00Z",
+      "btc": {
+        "netLongPct": 12.89,
+        "longUsd": 49698126.24,
+        "shortUsd": 335944039.62,
+        "netUsd": -286245913.38,
+        "accounts": {
+          "long": 8,
+          "short": 20,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796688000000,
+      "iso": "2026-12-08T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.71,
+        "longUsd": 43311343.39,
+        "shortUsd": 272635948.8,
+        "netUsd": -229324605.4,
+        "accounts": {
+          "long": 8,
+          "short": 17,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796774400000,
+      "iso": "2026-12-09T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.85,
+        "longUsd": 43582601.87,
+        "shortUsd": 271032012.71,
+        "netUsd": -227449410.84,
+        "accounts": {
+          "long": 9,
+          "short": 16,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796860800000,
+      "iso": "2026-12-10T00:00:00Z",
+      "btc": {
+        "netLongPct": 14.12,
+        "longUsd": 40455503.34,
+        "shortUsd": 245988540.21,
+        "netUsd": -205533036.88,
+        "accounts": {
+          "long": 7,
+          "short": 18,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1796947200000,
+      "iso": "2026-12-11T00:00:00Z",
+      "btc": {
+        "netLongPct": 10.56,
+        "longUsd": 21101509.31,
+        "shortUsd": 178707902.39,
+        "netUsd": -157606393.08,
+        "accounts": {
+          "long": 7,
+          "short": 16,
+          "flat": 7
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1797033600000,
+      "iso": "2026-12-12T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.15,
+        "longUsd": 22435406.3,
+        "shortUsd": 222875008.37,
+        "netUsd": -200439602.06,
+        "accounts": {
+          "long": 6,
+          "short": 20,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1797120000000,
+      "iso": "2026-12-13T00:00:00Z",
+      "btc": {
+        "netLongPct": 9.0,
+        "longUsd": 22915196.47,
+        "shortUsd": 231728580.69,
+        "netUsd": -208813384.22,
+        "accounts": {
+          "long": 6,
+          "short": 19,
+          "flat": 5
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1797206400000,
+      "iso": "2026-12-14T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.24,
+        "longUsd": 30100869.4,
+        "shortUsd": 197275368.97,
+        "netUsd": -167174499.57,
+        "accounts": {
+          "long": 8,
+          "short": 18,
+          "flat": 4
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1797292800000,
+      "iso": "2026-12-15T00:00:00Z",
+      "btc": {
+        "netLongPct": 13.18,
+        "longUsd": 34578000.98,
+        "shortUsd": 227754008.0,
+        "netUsd": -193176007.02,
+        "accounts": {
+          "long": 9,
+          "short": 20,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "funding"
+    },
+    {
+      "ts": 1797299559104,
+      "iso": "2026-12-15T01:52:39.104Z",
+      "btc": {
+        "netLongPct": 13.23,
+        "longUsd": 34526592.09,
+        "shortUsd": 226522052.33,
+        "netUsd": -191995460.24,
+        "accounts": {
+          "long": 9,
+          "short": 20,
+          "flat": 1
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "snapshot"
+    }
+  ],
+  "rule": "24h 거래량 $100K 이상 활성 트레이더 중 계좌가치 상위에서 BTC 무기한 포지션 $10K 이상 보유 30곳(2026-12-15 고정)",
+  "source": {
+    "history": "userFunding 일별 정산 복원 (2026-09-01~, 매일 00:00 UTC = 09:00 KST)",
+    "live": "scripts/snapshot.py 가 매시간 실행하며 같은 목록의 실측 스냅샷을 덧붙임"
+  },
+  "count": 107
+}
