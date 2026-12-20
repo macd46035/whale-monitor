@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T21:21:10.021Z",
+  "updated": "2026-12-20T22:48:11.019Z",
   "wallets": [
     "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
     "0xfc667adba8d4837586078f4fdcdc29804337ca06",
@@ -5095,6 +5095,27 @@
       },
       "xf": true,
       "src": "snapshot"
+    },
+    {
+      "ts": 1797806891019,
+      "iso": "2026-12-20T22:48:11.019Z",
+      "btc": {
+        "netLongPct": 18.54,
+        "longUsd": 55115489.32,
+        "shortUsd": 242106855.25,
+        "netUsd": -186991365.92,
+        "accounts": {
+          "long": 9,
+          "short": 19,
+          "flat": 2
+        },
+        "coverage": {
+          "ok": 30,
+          "total": 30
+        }
+      },
+      "xf": true,
+      "src": "snapshot"
     }
   ],
   "rule": "24h 거래량 $100K 이상 활성 트레이더 중 계좌가치 상위에서 BTC 무기한 포지션 $10K 이상 보유 30곳(2026-12-15 고정)",
@@ -5102,5 +5123,5 @@
     "history": "userFunding 일별 정산 복원 (2026-09-01~, 매일 00:00 UTC = 09:00 KST)",
     "live": "scripts/snapshot.py 가 매시간 실행하며 같은 목록의 실측 스냅샷을 덧붙임"
   },
-  "count": 241
+  "count": 242
 }
